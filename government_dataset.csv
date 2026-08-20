@@ -1,0 +1,1435 @@
+url,title,description,primary_category,secondary_category,country,gov_level
+gov.uk/government/organisations/department-for-education,Department for Education,Responsible for children's services and education in England,Education,,UK,federal
+gov.uk/government/organisations/department-for-transport,Department for Transport,Responsible for the English transport network,RoadTransport,,UK,federal
+gov.uk/government/organisations/department-for-work-pensions,Department for Work and Pensions,Responsible for welfare and pension policy,SocialWelfare,,UK,federal
+gov.uk/government/organisations/ministry-of-defence,Ministry of Defence,Responsible for UK defence and armed forces,Defence,,UK,federal
+gov.uk/government/organisations/foreign-commonwealth-development-office,Foreign Commonwealth and Development Office,Responsible for foreign affairs and overseas development,ExternalAffairs,,UK,federal
+gov.uk/government/organisations/department-of-health-and-social-care,Department of Health and Social Care,Responsible for health and adult social care policy,Health,,UK,federal
+gov.uk/government/organisations/home-office,Home Office,Responsible for immigration security and law and order,Immigration,,UK,federal
+gov.uk/government/organisations/ministry-of-justice,Ministry of Justice,Responsible for courts prisons and justice policy,Judiciary,,UK,federal
+gov.uk/government/organisations/hm-treasury,HM Treasury,Responsible for UK economic and financial policy,Finance,,UK,federal
+gov.uk/government/organisations/hm-revenue-customs,HM Revenue and Customs,Responsible for tax collection and customs,Revenue,,UK,federal
+gov.uk/government/organisations/department-for-business-and-trade,Department for Business and Trade,Responsible for business growth and trade policy,Trade,,UK,federal
+gov.uk/government/organisations/department-for-digital-culture-media-sport,Department for Digital Culture Media and Sport,Responsible for digital media and cultural sectors,Culture,,UK,federal
+gov.uk/government/organisations/department-for-environment-food-rural-affairs,Department for Environment Food and Rural Affairs,Responsible for environmental protection and farming,Environment,,UK,federal
+gov.uk/government/organisations/department-for-energy-security-and-net-zero,Department for Energy Security and Net Zero,Responsible for energy policy and net zero transition,Energy,,UK,federal
+gov.uk/government/organisations/department-for-levelling-up-housing-communities,Department for Levelling Up Housing and Communities,Responsible for housing communities and local government,Housing,,UK,federal
+gov.uk/government/organisations/department-for-science-innovation-technology,Department for Science Innovation and Technology,Responsible for science innovation and technology policy,Science,,UK,federal
+gov.uk/government/organisations/cabinet-office,Cabinet Office,Supports the Prime Minister cabinet and constitution,Interior,,UK,federal
+gov.uk/government/organisations/attorney-generals-office,Attorney General's Office,Provides legal advice to UK government,LegalAffairs,,UK,federal
+gov.uk/government/organisations/uk-export-finance,UK Export Finance,UK government export credit agency,Finance,,UK,federal
+gov.uk/government/organisations/government-equalities-office,Government Equalities Office,Responsible for equality and discrimination policy,SocialWelfare,,UK,federal
+gov.scot,Scottish Government,Devolved government of Scotland,Interior,,UK,devolved
+gov.wales,Welsh Government,Devolved government of Wales (Llywodraeth Cymru),Interior,,UK,devolved
+northernireland.gov.uk,Northern Ireland Executive,Devolved government of Northern Ireland,Interior,,UK,devolved
+niassembly.gov.uk,Northern Ireland Assembly,Devolved legislature of Northern Ireland,Legislature,,UK,devolved
+parliament.scot,Scottish Parliament,Devolved legislature of Scotland (Pàrlamaid na h-Alba),Legislature,,UK,devolved
+senedd.wales,Welsh Parliament,Devolved legislature of Wales (Senedd Cymru),Legislature,,UK,devolved
+nhs.uk,NHS Website,UK National Health Service online portal,Health,,UK,independent
+england.nhs.uk,NHS England,National commissioning board for NHS England,Health,,UK,independent
+nhsggc.scot.nhs.uk,NHS Greater Glasgow and Clyde,NHS health board serving greater Glasgow,Health,,UK,devolved
+nwlh.nhs.uk,London North West University Healthcare NHS Trust,NHS trust for north west London,Health,,UK,local
+gstt.nhs.uk,Guy's and St Thomas' NHS Foundation Trust,NHS trust in central London,Health,,UK,local
+uhs.nhs.uk,University Hospital Southampton NHS Foundation Trust,NHS trust in Southampton,Health,,UK,local
+nca.nhs.uk,NHS England Cancer Programme,NHS cancer services and treatment,Health,,UK,independent
+nice.org.uk,NICE,National Institute for Health and Care Excellence,Health,,UK,independent
+health.org.uk,The Health Foundation,Independent health care charity and research,Health,,UK,independent
+kingsfund.org.uk,The King's Fund,Health care policy think tank and research,Health,,UK,independent
+nuffieldtrust.org.uk,Nuffield Trust,Independent health care research charity,Health,,UK,independent
+healthwatch.co.uk,Healthwatch England,Health and social care consumer champion,Health,,UK,independent
+cqc.org.uk,Care Quality Commission,Health and social care regulator in England,Health,,UK,regulatory
+parliament.uk,UK Parliament,UK Parliament official website including Lords and Commons,Legislature,,UK,independent
+parliamentlive.tv,Parliament Live TV,Live and archived video of UK Parliament proceedings,Legislature,,UK,independent
+parliamentary-standards.org.uk,Parliamentary Commissioner for Standards,Oversight of standards in UK Parliament,Legislature,,UK,independent
+lordslibrary.parliament.uk,House of Lords Library,Research and library services for the House of Lords,Legislature,,UK,independent
+supremecourt.uk,UK Supreme Court,Highest court of appeal in the UK,Judiciary,,UK,independent
+judiciary.uk,Judiciary of England and Wales,Courts and judiciary information for England and Wales,Judiciary,,UK,independent
+courts-tribunals.gov.uk,HM Courts and Tribunals Service,Provides administrative support for courts and tribunals,Judiciary,,UK,independent
+judicialappointments.gov.uk,Judicial Appointments Commission,Selects candidates for judicial office in England and Wales,Judiciary,,UK,independent
+jcpc.uk,Judicial Committee of the Privy Council,Highest court of appeal for certain Commonwealth countries,Judiciary,,UK,independent
+bbc.co.uk,British Broadcasting Corporation,UK public service broadcaster under royal charter,Culture,,UK,crown
+bbc.com,BBC News,International news service from the BBC,Culture,,UK,crown
+bbc.co.uk/sport,BBC Sport,BBC sports division covering major events,Sports,,UK,crown
+ofcom.org.uk,Ofcom,UK communications and broadcasting regulator,Telecom,,UK,regulatory
+ofgem.gov.uk,Ofgem,UK gas and electricity markets regulator,Energy,,UK,regulatory
+ofwat.gov.uk,Ofwat,UK water and wastewater services regulator,WaterResources,,UK,regulatory
+fca.org.uk,Financial Conduct Authority,UK financial services regulator,Finance,,UK,regulatory
+bankofengland.co.uk,Bank of England,UK central bank and monetary authority,Finance,,UK,independent
+pensionsregulator.gov.uk,The Pensions Regulator,UK occupational pension schemes regulator,SocialWelfare,,UK,regulatory
+ukri.org,UK Research and Innovation,UK non-departmental body funding research and innovation,Science,,UK,independent
+epsrc.ukri.org,Engineering and Physical Sciences Research Council,EPSRC funds engineering and physical sciences research,Science,,UK,independent
+esrc.ukri.org,ESRC,Economic and Social Research Council funding social science research,Science,,UK,independent
+mrc.ukri.org,MRC,Medical Research Council funding medical science research,Science,,UK,independent
+nerc.ukri.org,NERC,Natural Environment Research Council funding environmental science,Environment,,UK,independent
+stfc.ukri.org,STFC,Science and Technology Facilities Council funding particle physics and astronomy,Science,,UK,independent
+ahrc.ukri.org,AHRC,Arts and Humanities Research Council funding arts and humanities,Science,,UK,independent
+britishacademy.ac.uk,British Academy,UK national academy for humanities and social sciences,Science,,UK,independent
+royalsociety.org,Royal Society,UK national academy of sciences founded in 1660,Science,,UK,independent
+ukri.org/councils/innovate-uk,Innovate UK,UK innovation agency supporting business-led innovation,Science,,UK,independent
+cityoflondon.gov.uk,City of London Corporation,Local government authority for the City of London,Municipal,,UK,local
+westminster.gov.uk,Westminster City Council,Local council for the City of Westminster,Municipal,,UK,local
+birmingham.gov.uk,Birmingham City Council,Local council for Birmingham,Municipal,,UK,local
+manchester.gov.uk,Manchester City Council,Local council for Manchester,Municipal,,UK,local
+leeds.gov.uk,Leeds City Council,Local council for Leeds,Municipal,,UK,local
+edinburgh.gov.uk,City of Edinburgh Council,Local council for Edinburgh,Municipal,,UK,local
+glasgow.gov.uk,Glasgow City Council,Local council for Glasgow,Municipal,,UK,local
+cardiff.gov.uk,Cardiff Council,Local council for Cardiff,Municipal,,UK,local
+liverpool.gov.uk,Liverpool City Council,Local council for Liverpool,Municipal,,UK,local
+sheffield.gov.uk,Sheffield City Council,Local council for Sheffield,Municipal,,UK,local
+bristol.gov.uk,Bristol City Council,Local council for Bristol,Municipal,,UK,local
+nottinghamcity.gov.uk,Nottingham City Council,Local council for Nottingham,Municipal,,UK,local
+leicester.gov.uk,Leicester City Council,Local council for Leicester,Municipal,,UK,local
+coventry.gov.uk,Coventry City Council,Local council for Coventry,Municipal,,UK,local
+kent.gov.uk,Kent County Council,County council for Kent,Municipal,,UK,local
+surreycc.gov.uk,Surrey County Council,County council for Surrey,Municipal,,UK,local
+essex.gov.uk,Essex County Council,County council for Essex,Municipal,,UK,local
+lancashire.gov.uk,Lancashire County Council,County council for Lancashire,Municipal,,UK,local
+hampshire.gov.uk,Hampshire County Council,County council for Hampshire,Municipal,,UK,local
+tfl.gov.uk,Transport for London,London integrated transport authority,RoadTransport,,UK,federal
+networkrail.co.uk,Network Rail,UK railway infrastructure owner and operator,Railways,,UK,crown
+nationalhighways.co.uk,National Highways,UK strategic road network operator,RoadTransport,,UK,federal
+orrukrb.gov.uk,Office of Rail and Road,UK rail and road economic regulator,Railways,,UK,regulatory
+transportscotland.gov.uk,Transport Scotland,Scottish transport agency,RoadTransport,,UK,devolved
+trafficengland.com,Traffic England,Real-time traffic information for English roads,RoadTransport,,UK,federal
+mi5.gov.uk,MI5 Security Service,UK domestic security and counter-intelligence service,Intelligence,,UK,federal
+sis.gov.uk,MI6 Secret Intelligence Service,UK foreign intelligence service,Intelligence,,UK,federal
+gchq.gov.uk,GCHQ,UK signals intelligence and cyber security agency,Intelligence,,UK,federal
+police.uk,Police UK,National policing portal for England and Wales,LawEnforcement,,UK,federal
+met.police.uk,Metropolitan Police,London metropolitan police service,LawEnforcement,,UK,federal
+nationalcrimeagency.gov.uk,National Crime Agency,UK law enforcement agency tackling organised crime,LawEnforcement,,UK,federal
+actionfraud.police.uk,Action Fraud,UK national fraud and cyber crime reporting centre,LawEnforcement,,UK,federal
+counterterrorism.police.uk,Counter Terrorism Policing,UK national counter terrorism policing network,LawEnforcement,,UK,federal
+gov.uk/government/organisations/hm-passport-office,HM Passport Office,UK passport issuing authority and civil registration,Immigration,,UK,federal
+gov.uk/government/organisations/uk-visas-and-immigration,UK Visas and Immigration,UK visa sponsorship and immigration system,Immigration,,UK,federal
+justice.gov.uk/courts,HM Courts and Tribunals Service courts,Crown and county court service for England and Wales,Judiciary,,UK,federal
+employmenttribunals.service.gov.uk,Employment Tribunals,UK employment tribunal claims and hearings,Labour,,UK,federal
+gov.uk/government/organisations/legal-aid-agency,Legal Aid Agency,Legal aid funding and administration in England and Wales,LegalAffairs,,UK,federal
+nationalarchives.gov.uk,The National Archives,UK government archive and historical records,Culture,,UK,independent
+bl.uk,British Library,UK national library holding over 150 million items,Culture,,UK,independent
+britishmuseum.org,British Museum,UK national museum of human history and culture,Culture,,UK,independent
+vam.ac.uk,Victoria and Albert Museum,Worlds largest museum of decorative arts and design,Culture,,UK,independent
+nhm.ac.uk,Natural History Museum,Natural history museum with scientific specimen collections,Science,,UK,independent
+tate.org.uk,Tate,Network of four modern and contemporary art galleries,Culture,,UK,independent
+nationalgallery.org.uk,National Gallery,UK national art gallery on Trafalgar Square,Culture,,UK,independent
+nationalportraitgallery.org.uk,National Portrait Gallery,Portrait art gallery housing famous British portraits,Culture,,UK,independent
+sciencemuseum.org.uk,Science Museum,Science and technology museum in London,Science,,UK,independent
+royalmint.com,Royal Mint,UK coin manufacturer producing circulating and commemorative coins,Finance,,UK,crown
+royal.uk,The Royal Family,Official website of the British Royal Family,Culture,,UK,crown
+gov.uk/government/organisations/uk-space-agency,UK Space Agency,UK government space exploration and policy agency,Space,,UK,federal
+gov.uk/government/organisations/maritime-and-coastguard-agency,Maritime and Coastguard Agency,UK maritime safety search and rescue,PublicWorks,,UK,federal
+gov.uk/government/organisations/environment-agency,Environment Agency,UK environmental protection and flood management,Environment,,UK,federal
+gov.uk/government/organisations/natural-england,Natural England,UK nature conservation and biodiversity advisory body,Environment,,UK,federal
+gov.uk/government/organisations/food-standards-agency,Food Standards Agency,UK food safety and hygiene regulator,FoodCivilSupplies,,UK,federal
+gov.uk/government/organisations/animal-and-plant-health-agency,Animal and Plant Health Agency,UK animal health plant health and biosecurity,Agriculture,,UK,federal
+gov.uk/government/organisations/uk-health-security-agency,UK Health Security Agency,UK public health protection and infectious disease control,Health,,UK,federal
+gov.uk/government/organisations/office-for-national-statistics,Office for National Statistics,UK statistics and census authority,Statistics,,UK,independent
+gov.uk/government/organisations/competition-and-markets-authority,Competition and Markets Authority,UK competition and consumer protection regulator,ConsumerAffairs,,UK,regulatory
+gov.uk/government/organisations/land-registry,HM Land Registry,UK land registration and property rights,Housing,,UK,federal
+gov.uk/government/organisations/uk-border-force,UK Border Force,UK border security port and immigration control,Immigration,,UK,federal
+gov.uk/government/organisations/skills-funding-agency,Skills Funding Agency,Further education skills and apprenticeships funding,Education,,UK,federal
+gov.uk/government/organisations/student-loans-company,Student Loans Company,UK student loan disbursement and repayment,Education,,UK,independent
+gov.uk/government/organisations/ofsted,Ofsted,Office for Standards in Education children's services and skills,Education,,UK,regulatory
+gov.uk/government/organisations/office-of-qualifications-and-examinations-regulation,Ofqual,Qualifications examinations and assessments regulator,Education,,UK,regulatory
+gov.uk/government/organisations/office-for-students,Office for Students,Higher education regulator in England,Education,,UK,regulatory
+gov.uk/government/organisations/uk-statistics-authority,UK Statistics Authority,Statistical governance oversight authority,Statistics,,UK,independent
+gov.uk/government/organisations/gro,General Register Office,UK civil registration of births deaths and marriages,Interior,,UK,federal
+gov.uk/government/organisations/national-police-improvement-agency,National Police Improvement Agency,Police training and professional standards,LawEnforcement,,UK,federal
+gov.uk/government/organisations/health-and-safety-executive,Health and Safety Executive,UK workplace health and safety regulator,Labour,,UK,federal
+gov.uk/government/organisations/insolvency-service,The Insolvency Service,UK insolvency and bankruptcy administration,Finance,,UK,federal
+gov.uk/government/organisations/driver-and-vehicle-licensing-agency,DVLA,Driver and Vehicle Licensing Agency for England Scotland and Wales,RoadTransport,,UK,federal
+gov.uk/government/organisations/driver-and-vehicle-standards-agency,DVSA,Driver and Vehicle Standards Agency vehicle testing,RoadTransport,,UK,federal
+gov.uk/government/organisations/single-source-regulations-commissioner,SSRO,Single Source Regulations Office for defence procurement,Defence,,UK,regulatory
+gov.uk/government/organisations/government-actuarys-department,Government Actuary's Department,Actuarial analysis for UK government,Finance,,UK,federal
+gov.uk/government/organisations/national-savings-and-investments,NS&I,National Savings and Investments government savings bank,Finance,,UK,federal
+gov.uk/government/organisations/companies-house,Companies House,UK company registration and incorporation,Finance,,UK,federal
+gov.uk/government/organisations/intellectual-property-office,Intellectual Property Office,UK patents trade marks and designs,Trade,,UK,federal
+gov.uk/government/organisations/uk-hydrographic-office,UK Hydrographic Office,UK maritime charting and hydrography,PublicWorks,,UK,federal
+gov.uk/government/organisations/uk-parliament-constituencies-and-electoral-regions,UK Parliament constituencies,Constituency and electoral region boundaries,Legislature,,UK,independent
+gov.uk/government/organisations/valuation-office-agency,Valuation Office Agency,UK property valuation for taxation,Housing,,UK,federal
+gov.uk/government/organisations/uk-debt-management-office,UK Debt Management Office,UK government debt and cash management,Finance,,UK,federal
+governmentbusiness.royalmail.com,Royal Mail Government Services,Official postal services for UK government,Postal,,UK,crown
+royalmailgroup.com,Royal Mail Group,UK designated universal postal service provider,Postal,,UK,crown
+britishcouncil.org,British Council,UK cultural relations and educational opportunities abroad,Culture,,UK,independent
+britishcouncil.org/english,LearnEnglish,British Council English language learning resources,Education,,UK,independent
+britishcouncil.org/scholarships,Study UK,British Council UK education promotion,Education,,UK,independent
+homeoffice.gov.uk,Home Office official site,UK Home Office immigration passports and security policy,Immigration,,UK,federal
+justice.gov.uk,Justice UK,UK Ministry of Justice policy and services,Judiciary,,UK,federal
+gov.uk/government/organisations/ministry-of-housing-communities-and-local-government,Ministry of Housing Communities and Local Government,Housing planning and local government policy,Housing,,UK,federal
+gov.uk/government/organisations/ministry-of-justice/justice,Justice policy,UK criminal law family law and legal aid policy,LegalAffairs,,UK,federal
+legislation.gov.uk,Legislation.gov.uk,UK legislation and statutory instruments official database,LegalAffairs,,UK,independent
+gov.uk/government/organisations/sport-england,Sport England,Public body promoting grassroots sport in England,Sports,,UK,federal
+uksport.gov.uk,UK Sport,UK elite sports funding and high performance sport,Sports,,UK,federal
+sportscotland.org.uk,sportscotland,National agency for sport in Scotland,Sports,,UK,devolved
+sport.wales,Sport Wales,National organisation for sport in Wales,Sports,,UK,devolved
+gov.uk/government/organisations/the-national-lottery-heritage-fund,National Lottery Heritage Fund,Heritage conservation and preservation funding,Culture,,UK,independent
+historicengland.org.uk,Historic England,Heritage conservation for historic buildings and sites,Culture,,UK,federal
+english-heritage.org.uk,English Heritage,England national heritage visitor attractions,Culture,,UK,independent
+historicenvironment.scot,Historic Environment Scotland,Scotland heritage conservation agency,Culture,,UK,devolved
+cadw.gov.wales,Cadw,Wales historic environment service,Culture,,UK,devolved
+forestryengland.uk,Forestry England,English forest management and public forests,Environment,,UK,federal
+forestryandland.gov.scot,Forestry and Land Scotland,Scottish forest management agency,Environment,,UK,devolved
+naturalresources.wales,Natural Resources Wales,Welsh environment and natural resources agency,Environment,,UK,devolved
+gov.uk/government/organisations/rural-payments-agency,Rural Payments Agency,UK farm subsidies and rural payments,Agriculture,,UK,federal
+gov.uk/government/organisations/veterinary-medicines-directorate,Veterinary Medicines Directorate,UK veterinary medicines regulation and safety,Agriculture,,UK,federal
+gov.uk/government/organisations/office-for-environmental-protection,Office for Environmental Protection,UK environmental law compliance watchdog,Environment,,UK,independent
+gcse.edexcel.com,Edexcel Pearson,UK examination board and qualifications,Education,,UK,semi_government
+aqa.org.uk,AQA,UK examination board and qualification provider,Education,,UK,semi_government
+ocr.org.uk,OCR,Oxford Cambridge and RSA Examinations,Education,,UK,semi_government
+cityandguilds.com,City and Guilds,UK vocational and technical education awarding body,Education,,UK,semi_government
+ucas.com,UCAS,Universities and Colleges Admissions Service for UK higher education,Education,,UK,independent
+hefce.ac.uk,HEFCE,Higher Education Funding Council for England (archived),Education,,UK,federal
+officeforstudents.org.uk,Office for Students,Higher education regulator and oversight body,Education,,UK,regulatory
+esfa.gov.uk,Education and Skills Funding Agency,Education funding for schools and further education,Education,,UK,federal
+gov.uk/government/organisations/ofqual,Ofqual,Qualifications and examinations regulation body,Education,,UK,regulatory
+education.gov.scot,Education Scotland,Scottish education improvement agency,Education,,UK,devolved
+hwb.gov.wales,Hwb,Welsh government education digital platform,Education,,UK,devolved
+ccea.org.uk,CCEA,Council for Curriculum Examinations and Assessment Northern Ireland,Education,,UK,devolved
+deni.gov.uk,Department of Education NI,Northern Ireland education department,Education,,UK,devolved
+economy-ni.gov.uk,Department for the Economy NI,Northern Ireland economy and skills department,Employment,,UK,devolved
+homeaffairs.gov.au,Department of Home Affairs Australia,Immigration citizenship and border security,Immigration,,Australia,federal
+defence.gov.au,Department of Defence Australia,Australian Defence Force and defence policy,Defence,,Australia,federal
+education.gov.au,Department of Education Australia,Australian education policy and programs,Education,,Australia,federal
+health.gov.au,Department of Health and Aged Care Australia,Australian health system and aged care policy,Health,,Australia,federal
+treasury.gov.au,The Treasury Australia,Australian government economic and fiscal policy,Treasury,,Australia,federal
+dfat.gov.au,Department of Foreign Affairs and Trade Australia,Foreign policy trade and international aid,ExternalAffairs,,Australia,federal
+industry.gov.au,Department of Industry Science and Resources Australia,Industry science and resources policy,Trade,,Australia,federal
+ag.gov.au,Attorney-General's Department Australia,Legal policy law enforcement and national security,LegalAffairs,,Australia,federal
+infrastructure.gov.au,Department of Infrastructure Transport Regional Development Communications and the Arts,Infrastructure transport and communications policy,Infrastructure,,Australia,federal
+agriculture.gov.au,Department of Agriculture Fisheries and Forestry Australia,Agriculture fisheries and forestry policy,Agriculture,,Australia,federal
+climatechange.gov.au,Department of Climate Change Energy the Environment and Water Australia,Climate energy and environment policy,Environment,,Australia,federal
+employment.gov.au,Department of Employment and Workplace Relations Australia,Employment and workplace relations policy,Employment,,Australia,federal
+socialservices.gov.au,Department of Social Services Australia,Social welfare and community support policy,SocialWelfare,,Australia,federal
+finance.gov.au,Department of Finance Australia,Government financial management and procurement,Finance,,Australia,federal
+pmc.gov.au,Department of the Prime Minister and Cabinet Australia,Policy coordination and cabinet support,Interior,,Australia,federal
+dva.gov.au,Department of Veterans' Affairs Australia,Veteran support and commemorations,SocialWelfare,,Australia,federal
+servicesaustralia.gov.au,Services Australia,Government service delivery including Centrelink and Medicare,SocialWelfare,,Australia,federal
+my.gov.au,myGov,Australian government digital services portal,IT,,Australia,federal
+centrelink.gov.au,Centrelink,Australian social security and welfare payments,SocialWelfare,,Australia,federal
+medicare.gov.au,Medicare Australia,Australian universal public health insurance scheme,Health,,Australia,federal
+ndis.gov.au,NDIS,National Disability Insurance Scheme Australia,SocialWelfare,,Australia,federal
+ato.gov.au,ATO,Australian Taxation Office tax collection and administration,Revenue,,Australia,federal
+abs.gov.au,ABS,Australian Bureau of Statistics national statistical agency,Statistics,,Australia,federal
+rba.gov.au,RBA,Reserve Bank of Australia central bank and monetary policy,Finance,,Australia,federal
+asic.gov.au,ASIC,Australian Securities and Investments Commission corporate regulator,Finance,,Australia,regulatory
+apra.gov.au,APRA,Australian Prudential Regulation Authority financial regulator,Finance,,Australia,regulatory
+accc.gov.au,ACCC,Australian Competition and Consumer Commission market regulator,ConsumerAffairs,,Australia,regulatory
+fairwork.gov.au,Fair Work Ombudsman,Australian workplace relations compliance agency,Labour,,Australia,regulatory
+austrade.gov.au,Austrade,Australian Trade and Investment Commission promoting trade,Trade,,Australia,federal
+australianjobs.gov.au,Australian Jobs,National jobs and skills information service,Employment,,Australia,federal
+nsw.gov.au,NSW Government,New South Wales state government portal,Municipal,,Australia,state
+vic.gov.au,VicGov,Victoria state government portal,Municipal,,Australia,state
+qld.gov.au,Queensland Government,Queensland state government portal,Municipal,,Australia,state
+wa.gov.au,WA Government,Western Australia state government portal,Municipal,,Australia,state
+sa.gov.au,SA Government,South Australia state government portal,Municipal,,Australia,state
+tas.gov.au,Tasmanian Government,Tasmania state government portal,Municipal,,Australia,state
+nt.gov.au,NT Government,Northern Territory government portal,Municipal,,Australia,state
+act.gov.au,ACT Government,Australian Capital Territory government portal,Municipal,,Australia,state
+csiro.au,CSIRO,Commonwealth Scientific and Industrial Research Organisation,Science,,Australia,federal
+arpansa.gov.au,ARPANSA,Australian Radiation Protection and Nuclear Safety Agency,Health,,Australia,federal
+ansto.gov.au,ANSTO,Australian Nuclear Science and Technology Organisation,Science,,Australia,federal
+ga.gov.au,Geoscience Australia,Australian geological survey and geospatial data,Science,,Australia,federal
+bom.gov.au,Bureau of Meteorology,Australian weather climate and oceanographic agency,Science,,Australia,federal
+anu.edu.au,ANU,Australian National University national research university,Education,,Australia,federal
+hcourt.gov.au,High Court of Australia,Highest court in the Australian judicial system,Judiciary,,Australia,independent
+fedcourt.gov.au,Federal Court of Australia,Australia federal trial and appellate court,Judiciary,,Australia,independent
+familycourt.gov.au,Federal Circuit and Family Court of Australia,Family law court in Australia,Judiciary,,Australia,independent
+austlii.edu.au,AustLII,Australian Legal Information Institute open access law,LegalAffairs,,Australia,independent
+ip.gov.au,IP Australia,Australian intellectual property office patents trade marks,Trade,,Australia,federal
+legislation.gov.au,Federal Register of Legislation,Australian Commonwealth legislation official register,LegalAffairs,,Australia,federal
+australia.gov.au,Australia Government,Official Australian government information portal,Interior,,Australia,federal
+pm.gov.au,Prime Minister of Australia,Australian Prime Minister official website,Interior,,Australia,federal
+gg.gov.au,Governor-General of Australia,Australian Governor-General official website,Interior,,Australia,federal
+nla.gov.au,National Library of Australia,Australia national library and document repository,Culture,,Australia,independent
+nma.gov.au,National Museum of Australia,Australia national museum of social history,Culture,,Australia,federal
+nga.gov.au,National Gallery of Australia,Australia national art gallery,Culture,,Australia,federal
+australianmuseum.net.au,Australian Museum,Natural history and culture museum Sydney,Culture,,Australia,state
+afp.gov.au,AFP,Australian Federal Police national law enforcement,LawEnforcement,,Australia,federal
+border.gov.au,Australian Border Force,Australia customs and border enforcement,Immigration,,Australia,federal
+casa.gov.au,CASA,Civil Aviation Safety Authority Australia,Aviation,,Australia,regulatory
+airservicesaustralia.com,Airservices Australia,Australian air navigation service provider,Aviation,,Australia,federal
+atrf.info,ATRF,Australian Transport Research Forum,RoadTransport,,Australia,independent
+acic.gov.au,ACIC,Australian Criminal Intelligence Commission,Intelligence,,Australia,federal
+atsb.gov.au,ATSB,Australian Transport Safety Bureau transport accident investigation,RoadTransport,,Australia,federal
+austroads.com.au,Austroads,Australian and New Zealand road transport agency,RoadTransport,,Australia,federal
+ncc.gov.au,NCC,National Construction Code building standards Australia,Housing,,Australia,federal
+screenaustralia.gov.au,Screen Australia,Australian film and television production funding,Culture,,Australia,federal
+artscouncil.com.au,Australia Council for the Arts,Australian government arts funding body,Culture,,Australia,federal
+humanrights.gov.au,Australian Human Rights Commission,National human rights institution compliance,LegalAffairs,,Australia,independent
+oaic.gov.au,Office of the Australian Information Commissioner,Privacy and freedom of information regulation,IT,,Australia,federal
+austrac.gov.au,AUSTRAC,Australian financial intelligence and anti-money laundering,Finance,,Australia,federal
+asd.gov.au,Australian Signals Directorate,Signals intelligence and cyber security agency,Intelligence,,Australia,federal
+ona.gov.au,Office of National Assessments Australia,Australian national intelligence assessment agency,Intelligence,,Australia,federal
+education.govt.nz,Ministry of Education New Zealand,Education policy and school system oversight,Education,,NewZealand,federal
+health.govt.nz,Ministry of Health New Zealand,Health policy and public health system oversight,Health,,NewZealand,federal
+defence.govt.nz,Ministry of Defence New Zealand,Defence policy and armed forces oversight,Defence,,NewZealand,federal
+justice.govt.nz,Ministry of Justice New Zealand,Justice policy courts and legal system,Judiciary,,NewZealand,federal
+mbie.govt.nz,MBIE,Ministry of Business Innovation and Employment,Trade,,NewZealand,federal
+mfat.govt.nz,MFAT,Ministry of Foreign Affairs and Trade New Zealand,ExternalAffairs,,NewZealand,federal
+treasury.govt.nz,The Treasury New Zealand,New Zealand economic and financial policy,Treasury,,NewZealand,federal
+moh.govt.nz,Ministry of Health New Zealand,New Zealand public health system,Health,,NewZealand,federal
+tewhatuora.govt.nz,Te Whatu Ora,Health New Zealand national health service,Health,,NewZealand,federal
+ird.govt.nz,IRD,Inland Revenue Department New Zealand tax collection,Revenue,,NewZealand,federal
+stats.govt.nz,Stats NZ,Statistics New Zealand official statistical agency,Statistics,,NewZealand,independent
+police.govt.nz,New Zealand Police,National police service for New Zealand,LawEnforcement,,NewZealand,federal
+worksafe.govt.nz,WorkSafe New Zealand,Workplace health and safety regulator,Labour,,NewZealand,federal
+msd.govt.nz,MSD,Ministry of Social Development New Zealand,SocialWelfare,,NewZealand,federal
+doc.govt.nz,DOC,Department of Conservation New Zealand,Environment,,NewZealand,federal
+nzta.govt.nz,Waka Kotahi NZ Transport Agency,Road transport and vehicle regulation,RoadTransport,,NewZealand,federal
+mpi.govt.nz,MPI,Ministry for Primary Industries New Zealand,Agriculture,,NewZealand,federal
+mfe.govt.nz,MFE,Ministry for the Environment New Zealand,Environment,,NewZealand,federal
+transport.govt.nz,Ministry of Transport New Zealand,Transport policy and regulation,RoadTransport,,NewZealand,federal
+housing.govt.nz,Ministry of Housing and Urban Development New Zealand,Housing policy and urban development,Housing,,NewZealand,federal
+dia.govt.nz,DIA,Department of Internal Affairs New Zealand,Interior,,NewZealand,federal
+immigration.govt.nz,Immigration New Zealand,Visa and immigration services,Immigration,,NewZealand,federal
+careers.govt.nz,Careers New Zealand,Work and career information service,Employment,,NewZealand,federal
+tki.org.nz,TKI,Te Kete Ipurangi online education portal,Education,,NewZealand,federal
+nzqa.govt.nz,NZQA,New Zealand Qualifications Authority,Education,,NewZealand,independent
+tec.govt.nz,TEC,New Zealand Tertiary Education Commission,Education,,NewZealand,federal
+parliament.nz,New Zealand Parliament,New Zealand parliamentary website,Legislature,,NewZealand,independent
+justice.govt.nz/courts,Courts of New Zealand,New Zealand court system and judiciary,Judiciary,,NewZealand,federal
+courtsofnz.govt.nz,Courts of New Zealand,New Zealand courts official website,Judiciary,,NewZealand,federal
+rbnz.govt.nz,RBNZ,Reserve Bank of New Zealand central bank,Finance,,NewZealand,independent
+teara.govt.nz,Te Ara,New Zealand encyclopedia and cultural heritage,Culture,,NewZealand,federal
+tepapa.govt.nz,Te Papa,National Museum of New Zealand,Culture,,NewZealand,federal
+nzonscreen.com,NZ On Screen,New Zealand screen archive and culture,Culture,,NewZealand,independent
+linz.govt.nz,LINZ,Land Information New Zealand geospatial and property,Housing,,NewZealand,federal
+maritimenz.govt.nz,Maritime New Zealand,Maritime safety and transport regulation,RoadTransport,,NewZealand,federal
+fireandemergency.nz,Fire and Emergency New Zealand,National fire and emergency services,LawEnforcement,,NewZealand,federal
+nzdf.mil.nz,New Zealand Defence Force,New Zealand armed forces official website,Defence,,NewZealand,federal
+gov.sg,Gov.sg,Singapore Government official portal,Interior,,Singapore,federal
+mom.gov.sg,MOM,Ministry of Manpower Singapore employment and labour,Employment,,Singapore,federal
+moe.gov.sg,MOE,Ministry of Education Singapore education policy,Education,,Singapore,federal
+moh.gov.sg,MOH,Ministry of Health Singapore health policy,Health,,Singapore,federal
+mindef.gov.sg,MINDEF,Ministry of Defence Singapore defence policy,Defence,,Singapore,federal
+mfa.gov.sg,MFA,Ministry of Foreign Affairs Singapore diplomacy,ExternalAffairs,,Singapore,federal
+mci.gov.sg,MCI,Ministry of Communications and Information Singapore,Telecom,,Singapore,federal
+mtc.gov.sg,MTC,Ministry of Transport Singapore transport policy,RoadTransport,,Singapore,federal
+mse.gov.sg,MSE,Ministry of Sustainability and the Environment Singapore,Environment,,Singapore,federal
+cpf.gov.sg,CPF Board,Central Provident Fund Board Singapore social security,SocialWelfare,,Singapore,federal
+hdb.gov.sg,HDB,Housing and Development Board Singapore public housing,Housing,,Singapore,federal
+lta.gov.sg,LTA,Land Transport Authority Singapore transport regulation,RoadTransport,,Singapore,federal
+mas.gov.sg,MAS,Monetary Authority of Singapore central bank and regulator,Finance,,Singapore,federal
+iras.gov.sg,IRAS,Inland Revenue Authority of Singapore tax collection,Revenue,,Singapore,federal
+nparks.gov.sg,NParks,National Parks Board Singapore greenery and conservation,Environment,,Singapore,federal
+pub.gov.sg,PUB,Singapore National Water Agency water supply,WaterResources,,Singapore,federal
+nea.gov.sg,NEA,National Environment Agency Singapore environmental protection,Environment,,Singapore,federal
+sfa.gov.sg,SFA,Singapore Food Agency food safety and security,FoodCivilSupplies,,Singapore,federal
+ica.gov.sg,ICA,Immigration and Checkpoints Authority Singapore border control,Immigration,,Singapore,federal
+singaporebudget.gov.sg,Budget Singapore,Singapore government annual budget,Finance,,Singapore,federal
+data.gov.sg,DataGov.sg,Singapore open government data portal,IT,,Singapore,federal
+singpass.gov.sg,Singpass,Singapore national digital identity platform,IT,,Singapore,federal
+corp-pass.gov.sg,CorpPass,Singapore corporate digital identity for businesses,IT,,Singapore,federal
+govbenefits.gov.sg,GovBenefits,Singapore government benefits and grants portal,SocialWelfare,,Singapore,federal
+career.gov.sg,MyCareersFuture,Singapore jobs portal and career platform,Employment,,Singapore,federal
+skillsfuture.gov.sg,SkillsFuture Singapore,Skills development and lifelong learning agency,Education,,Singapore,federal
+sso.agc.gov.sg,Singapore Statutes Online,Singapore legislation and statutes database,LegalAffairs,,Singapore,federal
+eld.gov.sg,ELD,Elections Department Singapore election management,Election,,Singapore,federal
+eservices.ica.gov.sg,ICA e-Services,ICA online immigration and identity services,Immigration,,Singapore,federal
+customs.gov.sg,Singapore Customs,Trade facilitation and customs enforcement,Trade,,Singapore,federal
+gov.za,South Africa Government,South Africa government portal and information,Interior,,SouthAfrica,federal
+education.gov.za,Department of Basic Education South Africa,Basic education policy and curriculum,Education,,SouthAfrica,federal
+health.gov.za,Department of Health South Africa,Public health policy and hospital oversight,Health,,SouthAfrica,federal
+sars.gov.za,SARS,South African Revenue Service tax and customs,Revenue,,SouthAfrica,federal
+statssa.gov.za,Stats SA,Statistics South Africa national statistics,Statistics,,SouthAfrica,federal
+thepresidency.gov.za,The Presidency South Africa,South Africa presidency office,Interior,,SouthAfrica,federal
+justice.gov.za,Department of Justice South Africa,Justice and constitutional development,Judiciary,,SouthAfrica,federal
+dha.gov.za,Department of Home Affairs South Africa,Civil registration and immigration,Immigration,,SouthAfrica,federal
+dod.mil.za,Department of Defence South Africa,South Africa defence and military,Defence,,SouthAfrica,federal
+dtic.gov.za,DTIC,Department of Trade Industry and Competition South Africa,Trade,,SouthAfrica,federal
+dbe.gov.za,DBE,Department of Basic Education South Africa,Education,,SouthAfrica,federal
+dhed.gov.za,DHET,Department of Higher Education and Training South Africa,Education,,SouthAfrica,federal
+dws.gov.za,DWS,Department of Water and Sanitation South Africa,WaterResources,,SouthAfrica,federal
+dffe.gov.za,DFFE,Department of Forestry Fisheries and the Environment South Africa,Environment,,SouthAfrica,federal
+doh.gov.za,Department of Health South Africa,Health department South Africa,Health,,SouthAfrica,federal
+dpw.gov.za,DPW,Department of Public Works South Africa,PublicWorks,,SouthAfrica,federal
+dot.gov.za,Department of Transport South Africa,Transport policy and regulation,RoadTransport,,SouthAfrica,federal
+dsd.gov.za,DSD,Department of Social Development South Africa,SocialWelfare,,SouthAfrica,federal
+parliament.gov.za,Parliament of South Africa,South Africa parliamentary website,Legislature,,SouthAfrica,federal
+concourt.org.za,Constitutional Court South Africa,Highest court on constitutional matters,Judiciary,,SouthAfrica,independent
+safili.org,SALII,Southern African Legal Information Institute,LegalAffairs,,SouthAfrica,independent
+sahra.org.za,SAHRA,South African Heritage Resources Agency,Culture,,SouthAfrica,federal
+kenya.go.ke,Kenya Government,Kenya government portal and information,Interior,,Kenya,federal
+education.go.ke,Ministry of Education Kenya,Education policy and school system,Education,,Kenya,federal
+health.go.ke,Ministry of Health Kenya,Public health policy and services,Health,,Kenya,federal
+kra.go.ke,KRA,Kenya Revenue Authority tax collection,Revenue,,Kenya,federal
+knbs.or.ke,KNBS,Kenya National Bureau of Statistics,Statistics,,Kenya,federal
+kenyalaw.org,Kenya Law,Kenya legal information and case law,LegalAffairs,,Kenya,independent
+parliament.go.ke,Parliament of Kenya,Kenya National Assembly and Senate,Legislature,,Kenya,federal
+judiciary.go.ke,Judiciary of Kenya,Kenya court system and judiciary,Judiciary,,Kenya,federal
+mod.go.ke,Ministry of Defence Kenya,Kenya defence and military,Defence,,Kenya,federal
+interior.go.ke,Ministry of Interior Kenya,Interior and national government coordination,Interior,,Kenya,federal
+nigeria.gov.ng,Nigeria Government,Nigeria government portal and information,Interior,,Nigeria,federal
+education.gov.ng,Ministry of Education Nigeria,Education policy in Nigeria,Education,,Nigeria,federal
+health.gov.ng,Ministry of Health Nigeria,Health policy in Nigeria,Health,,Nigeria,federal
+firs.gov.ng,FIRS,Federal Inland Revenue Service Nigeria tax,Revenue,,Nigeria,federal
+nigerianstat.gov.ng,NBS,National Bureau of Statistics Nigeria,Statistics,,Nigeria,federal
+nass.gov.ng,National Assembly Nigeria,Nigeria bicameral legislature,Legislature,,Nigeria,federal
+nassnig.org,National Assembly Nigeria official,Nigeria National Assembly official website,Legislature,,Nigeria,federal
+supremecourt.gov.ng,Supreme Court Nigeria,Nigeria highest court of appeal,Judiciary,,Nigeria,federal
+defence.gov.ng,Ministry of Defence Nigeria,Nigeria defence and armed forces,Defence,,Nigeria,federal
+immigration.gov.ng,Nigeria Immigration Service,Immigration and border control Nigeria,Immigration,,Nigeria,federal
+ncdc.gov.ng,NCDC,Nigeria Centre for Disease Control and Prevention,Health,,Nigeria,federal
+ncc.gov.ng,NCC,Nigerian Communications Commission telecom regulator,Telecom,,Nigeria,regulatory
+canada.ca,Government of Canada,Canada government portal and services,Interior,,Canada,federal
+canada.ca/en/immigration-refugees-citizenship,Immigration Refugees and Citizenship Canada,Immigration and visa services for Canada,Immigration,,Canada,federal
+canada.ca/en/department-national-defence,National Defence Canada,Canadian armed forces and defence policy,Defence,,Canada,federal
+canada.ca/en/health-canada,Health Canada,Canadian federal health policy and regulation,Health,,Canada,federal
+canada.ca/en/employment-social-development,Employment and Social Development Canada,Labour and social development programs,Employment,,Canada,federal
+canada.ca/en/department-finance,Department of Finance Canada,Canadian federal economic and fiscal policy,Finance,,Canada,federal
+canada.ca/en/revenue-agency,CRA,Canada Revenue Agency tax collection and benefits,Revenue,,Canada,federal
+statcan.gc.ca,Statistics Canada,Canadian national statistical agency,Statistics,,Canada,federal
+bankofcanada.ca,Bank of Canada,Canadian central bank and monetary policy,Finance,,Canada,independent
+crtc.gc.ca,CRTC,Canadian Radio-television and Telecommunications Commission,Telecom,,Canada,regulatory
+pm.gc.ca,Prime Minister of Canada,Canadian Prime Minister official website,Interior,,Canada,federal
+parl.ca,Parliament of Canada,Canadian Parliament official website,Legislature,,Canada,federal
+scc-csc.ca,Supreme Court of Canada,Highest court in Canada,Judiciary,,Canada,independent
+gov.in,Government of India,India government portal and services,Interior,,India,federal
+india.gov.in,India National Portal,Indian citizen services and information portal,IT,,India,federal
+education.gov.in,Ministry of Education India,Education policy and school system India,Education,,India,federal
+mohfw.gov.in,Ministry of Health and Family Welfare India,Health policy and family welfare India,Health,,India,federal
+finmin.nic.in,Ministry of Finance India,Indian finance and economic policy,Finance,,India,federal
+incometaxindia.gov.in,Income Tax Department India,Indian income tax assessment and collection,Revenue,,India,federal
+mospi.gov.in,MoSPI,Ministry of Statistics and Programme Implementation India,Statistics,,India,federal
+mea.gov.in,Ministry of External Affairs India,Indian diplomacy and foreign policy,ExternalAffairs,,India,federal
+mod.gov.in,Ministry of Defence India,Indian defence and armed forces,Defence,,India,federal
+home.gov.in,Ministry of Home Affairs India,Indian internal security and domestic policy,Interior,,India,federal
+lawmin.gov.in,Ministry of Law and Justice India,Indian legal affairs and justice,LegalAffairs,,India,federal
+rbiorg.in,RBI,Reserve Bank of India central bank,Finance,,India,independent
+parliamentofindia.nic.in,Parliament of India,Indian Parliament Lok Sabha and Rajya Sabha,Legislature,,India,federal
+sci.gov.in,Supreme Court of India,Highest court in India,Judiciary,,India,independent
+isro.gov.in,ISRO,Indian Space Research Organisation space agency,Space,,India,federal
+niti.gov.in,NITI Aayog,Indian policy think tank and government innovation,Interior,,India,federal
+pakistan.gov.pk,Pakistan Government,Pakistan government portal and services,Interior,,Pakistan,federal
+finance.gov.pk,Ministry of Finance Pakistan,Pakistan economic and fiscal policy,Finance,,Pakistan,federal
+education.gov.pk,Ministry of Education Pakistan,Education policy in Pakistan,Education,,Pakistan,federal
+health.gov.pk,Ministry of Health Pakistan,Health policy in Pakistan,Health,,Pakistan,federal
+mod.gov.pk,Ministry of Defence Pakistan,Pakistan defence and armed forces,Defence,,Pakistan,federal
+mofa.gov.pk,Ministry of Foreign Affairs Pakistan,Pakistan diplomacy and foreign policy,ExternalAffairs,,Pakistan,federal
+sbp.org.pk,State Bank of Pakistan,Pakistan central bank and monetary authority,Finance,,Pakistan,independent
+fbr.gov.pk,FBR,Federal Board of Revenue Pakistan tax collection,Revenue,,Pakistan,federal
+pbs.gov.pk,PBS,Pakistan Bureau of Statistics,Statistics,,Pakistan,federal
+supremecourt.gov.pk,Supreme Court of Pakistan,Highest court in Pakistan,Judiciary,,Pakistan,independent
+na.gov.pk,National Assembly Pakistan,Pakistan lower house of parliament,Legislature,,Pakistan,federal
+gov.lk,Sri Lanka Government,Sri Lanka government portal and services,Interior,,SriLanka,federal
+moe.gov.lk,Ministry of Education Sri Lanka,Education policy in Sri Lanka,Education,,SriLanka,federal
+health.gov.lk,Ministry of Health Sri Lanka,Health policy in Sri Lanka,Health,,SriLanka,federal
+defence.lk,Ministry of Defence Sri Lanka,Sri Lanka defence and security,Defence,,SriLanka,federal
+mfa.gov.lk,Ministry of Foreign Affairs Sri Lanka,Sri Lanka diplomacy and foreign policy,ExternalAffairs,,SriLanka,federal
+treasury.gov.lk,Ministry of Finance Sri Lanka,Sri Lanka economic and fiscal policy,Finance,,SriLanka,federal
+ir.lk,IRD Sri Lanka,Inland Revenue Department Sri Lanka tax collection,Revenue,,SriLanka,federal
+statistics.gov.lk,DCS Sri Lanka,Department of Census and Statistics Sri Lanka,Statistics,,SriLanka,federal
+parliament.lk,Parliament of Sri Lanka,Sri Lanka parliamentary website,Legislature,,SriLanka,federal
+supremecourt.lk,Supreme Court of Sri Lanka,Highest court in Sri Lanka,Judiciary,,SriLanka,independent
+bangladesh.gov.bd,Bangladesh Government,Bangladesh government portal and services,Interior,,Bangladesh,federal
+moe.gov.bd,Ministry of Education Bangladesh,Education policy in Bangladesh,Education,,Bangladesh,federal
+mohfw.gov.bd,Ministry of Health Bangladesh,Health policy in Bangladesh,Health,,Bangladesh,federal
+mof.gov.bd,Ministry of Finance Bangladesh,Bangladesh economic and fiscal policy,Finance,,Bangladesh,federal
+mod.gov.bd,Ministry of Defence Bangladesh,Bangladesh defence and armed forces,Defence,,Bangladesh,federal
+mofa.gov.bd,Ministry of Foreign Affairs Bangladesh,Bangladesh diplomacy and foreign policy,ExternalAffairs,,Bangladesh,federal
+nbr.gov.bd,NBR,National Board of Revenue Bangladesh tax collection,Revenue,,Bangladesh,federal
+bbs.gov.bd,BBS,Bangladesh Bureau of Statistics,Statistics,,Bangladesh,federal
+parliament.gov.bd,Parliament of Bangladesh,Jatiya Sangsad Bangladesh legislature,Legislature,,Bangladesh,federal
+supremecourt.gov.bd,Supreme Court of Bangladesh,Bangladesh highest court of appeal,Judiciary,,Bangladesh,independent
+gov.mt,Government of Malta,Malta government portal and services,Interior,,Malta,federal
+education.gov.mt,Ministry for Education Malta,Education policy in Malta,Education,,Malta,federal
+health.gov.mt,Ministry for Health Malta,Health policy in Malta,Health,,Malta,federal
+parliament.mt,Parliament of Malta,Malta parliamentary website,Legislature,,Malta,federal
+justice.gov.mt,Ministry for Justice Malta,Justice policy and courts Malta,Judiciary,,Malta,federal
+mfin.gov.mt,Ministry for Finance Malta,Malta economic and fiscal policy,Finance,,Malta,federal
+foreign.gov.mt,Ministry for Foreign Affairs Malta,Malta diplomacy and foreign policy,ExternalAffairs,,Malta,federal
+gov.cy,Government of Cyprus,Cyprus government portal and services,Interior,,Cyprus,federal
+moec.gov.cy,Ministry of Education Cyprus,Education policy in Cyprus,Education,,Cyprus,federal
+moh.gov.cy,Ministry of Health Cyprus,Health policy in Cyprus,Health,,Cyprus,federal
+mof.gov.cy,Ministry of Finance Cyprus,Cyprus economic and fiscal policy,Finance,,Cyprus,federal
+mod.gov.cy,Ministry of Defence Cyprus,Cyprus defence and armed forces,Defence,,Cyprus,federal
+mfa.gov.cy,Ministry of Foreign Affairs Cyprus,Cyprus diplomacy and foreign policy,ExternalAffairs,,Cyprus,federal
+parliament.cy,Parliament of Cyprus,Cyprus House of Representatives,Legislature,,Cyprus,federal
+supremecourt.gov.cy,Supreme Court of Cyprus,Cyprus highest court of appeal,Judiciary,,Cyprus,independent
+gov.bn,Brunei Government,Brunei government portal and information,Interior,,Brunei,federal
+moe.gov.bn,Ministry of Education Brunei,Education policy in Brunei,Education,,Brunei,federal
+moh.gov.bn,Ministry of Health Brunei,Health policy in Brunei,Health,,Brunei,federal
+mofe.gov.bn,Ministry of Finance and Economy Brunei,Brunei economic and fiscal policy,Finance,,Brunei,federal
+mod.gov.bn,Ministry of Defence Brunei,Brunei defence and armed forces,Defence,,Brunei,federal
+mfa.gov.bn,Ministry of Foreign Affairs Brunei,Brunei diplomacy and foreign policy,ExternalAffairs,,Brunei,federal
+judiciary.gov.bn,Judiciary Brunei,Brunei court system and judiciary,Judiciary,,Brunei,federal
+parliament.gov.bn,Parliament of Brunei,Brunei Legislative Council,Legislature,,Brunei,federal
+gov.tt,Government of Trinidad and Tobago,Trinidad and Tobago government portal,Interior,,TrinidadAndTobago,federal
+moe.gov.tt,Ministry of Education Trinidad and Tobago,Education policy in Trinidad and Tobago,Education,,TrinidadAndTobago,federal
+health.gov.tt,Ministry of Health Trinidad and Tobago,Health policy in Trinidad and Tobago,Health,,TrinidadAndTobago,federal
+finance.gov.tt,Ministry of Finance Trinidad and Tobago,Fiscal and economic policy Trinidad and Tobago,Finance,,TrinidadAndTobago,federal
+foreign.gov.tt,Ministry of Foreign Affairs Trinidad and Tobago,Diplomacy and foreign policy Trinidad and Tobago,ExternalAffairs,,TrinidadAndTobago,federal
+parliament.gov.tt,Parliament of Trinidad and Tobago,Trinidad and Tobago legislature,Legislature,,TrinidadAndTobago,federal
+ttlawcourts.org,Judiciary Trinidad and Tobago,Court system and judiciary Trinidad and Tobago,Judiciary,,TrinidadAndTobago,independent
+gov.jm,Government of Jamaica,Jamaica government portal and services,Interior,,Jamaica,federal
+moe.gov.jm,Ministry of Education Jamaica,Education policy in Jamaica,Education,,Jamaica,federal
+moh.gov.jm,Ministry of Health Jamaica,Health policy in Jamaica,Health,,Jamaica,federal
+mof.gov.jm,Ministry of Finance Jamaica,Jamaica economic and fiscal policy,Finance,,Jamaica,federal
+mod.gov.jm,Ministry of Defence Jamaica,Jamaica defence and security,Defence,,Jamaica,federal
+mfaft.gov.jm,Ministry of Foreign Affairs Jamaica,Jamaica diplomacy and foreign policy,ExternalAffairs,,Jamaica,federal
+parliament.gov.jm,Parliament of Jamaica,Jamaica legislature,Legislature,,Jamaica,federal
+supremecourt.gov.jm,Supreme Court of Jamaica,Jamaica highest court,Judiciary,,Jamaica,independent
+gov.fj,Government of Fiji,Fiji government portal and services,Interior,,Fiji,federal
+education.gov.fj,Ministry of Education Fiji,Education policy in Fiji,Education,,Fiji,federal
+health.gov.fj,Ministry of Health Fiji,Health policy in Fiji,Health,,Fiji,federal
+finance.gov.fj,Ministry of Finance Fiji,Fiji economic and fiscal policy,Finance,,Fiji,federal
+foreignaffairs.gov.fj,Ministry of Foreign Affairs Fiji,Fiji diplomacy and foreign policy,ExternalAffairs,,Fiji,federal
+mod.gov.fj,Ministry of Defence Fiji,Fiji defence and armed forces,Defence,,Fiji,federal
+parliament.gov.fj,Parliament of Fiji,Fiji parliamentary website,Legislature,,Fiji,federal
+govmu.org,Government of Mauritius,Mauritius government portal and services,Interior,,Mauritius,federal
+education.govmu.org,Ministry of Education Mauritius,Education policy in Mauritius,Education,,Mauritius,federal
+health.govmu.org,Ministry of Health Mauritius,Health policy in Mauritius,Health,,Mauritius,federal
+mof.govmu.org,Ministry of Finance Mauritius,Mauritius economic and fiscal policy,Finance,,Mauritius,federal
+foreign.govmu.org,Ministry of Foreign Affairs Mauritius,Mauritius diplomacy and foreign policy,ExternalAffairs,,Mauritius,federal
+defence.govmu.org,Ministry of Defence Mauritius,Mauritius defence and security,Defence,,Mauritius,federal
+mra.govmu.org,MRA,Mauritius Revenue Authority tax collection,Revenue,,Mauritius,federal
+statsmauritius.govmu.org,Statistics Mauritius,National statistical office Mauritius,Statistics,,Mauritius,federal
+mauritiusparliament.com,Parliament of Mauritius,Mauritius National Assembly,Legislature,,Mauritius,federal
+supremecourt.govmu.org,Supreme Court Mauritius,Mauritius highest court of appeal,Judiciary,,Mauritius,independent
+mod.gov.in,Ministry of Defence,Indian defence ministry portal,Defence,Interior,India,central
+mea.gov.in,Ministry of External Affairs,Indian external affairs ministry,ExternalAffairs,Interior,India,central
+mha.gov.in,Ministry of Home Affairs,Indian home ministry portal,Interior,LawEnforcement,India,central
+finmin.nic.in,Ministry of Finance,Indian finance ministry portal,Finance,Treasury,India,central
+education.gov.in,Ministry of Education,Indian education ministry portal,Education,Science,India,central
+mohfw.gov.in,Ministry of Health and Family Welfare,Indian health ministry portal,Health,SocialWelfare,India,central
+agriculture.gov.in,Ministry of Agriculture,Indian agriculture ministry portal,Agriculture,Environment,India,central
+railways.gov.in,Ministry of Railways,Indian railways ministry portal,Railways,Transport,India,central
+civilaviation.gov.in,Ministry of Civil Aviation,Indian civil aviation ministry portal,CivilAviation,Aviation,India,central
+lawmin.gov.in,Ministry of Law and Justice,Indian law ministry portal,LegalAffairs,Judiciary,India,central
+minorityaffairs.gov.in,Ministry of Minority Affairs,Indian minority affairs ministry portal,MinorityAffairs,SocialWelfare,India,central
+tribal.gov.in,Ministry of Tribal Affairs,Indian tribal affairs ministry portal,TribalAffairs,SocialWelfare,India,central
+socialjustice.gov.in,Ministry of Social Justice,Indian social justice ministry portal,SocialWelfare,Labour,India,central
+labour.gov.in,Ministry of Labour and Employment,Indian labour ministry portal,Labour,Employment,India,central
+power.gov.in,Ministry of Power,Indian power ministry portal,Energy,Infrastructure,India,central
+coal.gov.in,Ministry of Coal,Indian coal ministry portal,Mining,Energy,India,central
+petroleum.nic.in,Ministry of Petroleum,Indian petroleum ministry portal,Energy,Mining,India,central
+steel.gov.in,Ministry of Steel,Indian steel ministry portal,Infrastructure,Mining,India,central
+mines.gov.in,Ministry of Mines,Indian mines ministry portal,Mining,Infrastructure,India,central
+commerce.gov.in,Ministry of Commerce and Industry,Indian commerce ministry portal,Trade,CorporateAffairs,India,central
+textiles.gov.in,Ministry of Textiles,Indian textiles ministry portal,Trade,Commerce,India,central
+rural.nic.in,Ministry of Rural Development,Indian rural development ministry portal,PublicWorks,SocialWelfare,India,central
+mohua.gov.in,Ministry of Housing and Urban Affairs,Indian housing ministry portal,Housing,UrbanDevelopment,India,central
+jalshakti-dowr.gov.in,Ministry of Jal Shakti,Indian water resources ministry portal,WaterResources,Environment,India,central
+envfor.nic.in,Ministry of Environment Forest and Climate Change,Indian environment ministry portal,Environment,Agriculture,India,central
+mib.gov.in,Ministry of Information and Broadcasting,Indian information ministry portal,InformationBroadcasting,Culture,India,central
+dot.gov.in,Department of Telecommunications,Indian telecom department portal,Telecom,IT,India,central
+culture.gov.in,Ministry of Culture,Indian culture ministry portal,Culture,Tourism,India,central
+tourism.gov.in,Ministry of Tourism,Indian tourism ministry portal,Tourism,Culture,India,central
+yas.gov.in,Ministry of Youth Affairs and Sports,Indian youth affairs ministry portal,YouthAffairs,Sports,India,central
+isro.gov.in,Indian Space Research Organisation,Indian space research agency,Space,Science,India,autonomous
+drdo.gov.in,Defence Research and Development Organisation,Indian defence research agency,Defence,Science,India,autonomous
+csir.res.in,Council of Scientific and Industrial Research,Indian scientific research body,Science,Biotechnology,India,autonomous
+icar.org.in,Indian Council of Agricultural Research,Indian agricultural research body,Agriculture,Science,India,autonomous
+icmr.nic.in,Indian Council of Medical Research,Indian medical research body,Health,Science,India,autonomous
+dae.gov.in,Department of Atomic Energy,Indian atomic energy department,Energy,Science,India,central
+dst.gov.in,Department of Science and Technology,Indian science and technology department,Science,IT,India,central
+dbtindia.gov.in,Department of Biotechnology,Indian biotechnology department,Biotechnology,Science,India,central
+mygov.in,MyGov India,Citizen engagement platform,IT,PublicGrievances,India,central
+rbi.org.in,Reserve Bank of India,Indian central bank,Banking,Finance,India,regulatory
+sebi.gov.in,Securities and Exchange Board of India,Indian securities market regulator,Finance,Banking,India,regulatory
+trai.gov.in,Telecom Regulatory Authority of India,Indian telecom regulator,Telecom,IT,India,regulatory
+irdai.gov.in,Insurance Regulatory and Development Authority of India,Indian insurance regulator,Insurance,Finance,India,regulatory
+cci.gov.in,Competition Commission of India,Indian competition regulator,Trade,Finance,India,regulatory
+nabard.org,National Bank for Agriculture and Rural Development,Indian agricultural bank,Banking,Agriculture,India,regulatory
+sidbi.in,Small Industries Development Bank of India,Indian small industries bank,Banking,Finance,India,regulatory
+ibbi.gov.in,Insolvency and Bankruptcy Board of India,Indian insolvency regulator,CorporateAffairs,Finance,India,regulatory
+pfrda.org.in,Pension Fund Regulatory and Development Authority,Indian pension regulator,Finance,SocialWelfare,India,regulatory
+fssai.gov.in,Food Safety and Standards Authority of India,Indian food safety regulator,FoodCivilSupplies,Health,India,regulatory
+bhel.com,Bharat Heavy Electricals Limited,Indian heavy electrical equipment PSU,Energy,Infrastructure,India,psu
+ongcindia.com,Oil and Natural Gas Corporation,Indian oil and gas PSU,Energy,Mining,India,psu
+sail.co.in,Steel Authority of India Limited,Indian steel PSU,Infrastructure,Mining,India,psu
+ntpc.co.in,NTPC Limited,Indian power generation PSU,Energy,Infrastructure,India,psu
+coalindia.in,Coal India Limited,Indian coal mining PSU,Mining,Energy,India,psu
+gailonline.com,GAIL India Limited,Indian natural gas PSU,Energy,Infrastructure,India,psu
+iocl.com,Indian Oil Corporation Limited,Indian oil marketing PSU,Energy,Trade,India,psu
+hal-india.co.in,Hindustan Aeronautics Limited,Indian aerospace defence PSU,Defence,Aviation,India,psu
+bel-india.com,Bharat Electronics Limited,Indian defence electronics PSU,Defence,IT,India,psu
+bsnl.co.in,Bharat Sanchar Nigam Limited,Indian telecom PSU,Telecom,IT,India,psu
+mtnl.net.in,Mahanagar Telephone Nigam Limited,Indian telecom PSU Mumbai Delhi,Telecom,IT,India,psu
+powergrid.in,Power Grid Corporation of India Limited,Indian power transmission PSU,Energy,Infrastructure,India,psu
+nhpcindia.com,NHPC Limited,Indian hydropower PSU,Energy,WaterResources,India,psu
+nlcindia.com,NLC India Limited,Indian lignite mining and power PSU,Energy,Mining,India,psu
+bpcl.co.in,Bharat Petroleum Corporation Limited,Indian oil marketing PSU,Energy,Trade,India,psu
+hpcl.com,Hindustan Petroleum Corporation Limited,Indian oil marketing PSU,Energy,Trade,India,psu
+oil-india.com,Oil India Limited,Indian oil exploration PSU,Energy,Mining,India,psu
+mdlindia.com,Mazagon Dock Shipbuilders Limited,Indian shipbuilding defence PSU,Defence,Ports,India,psu
+grse.nic.in,Garden Reach Shipbuilders and Engineers,Indian shipbuilding PSU,Defence,Ports,India,psu
+bemlindia.com,BEML Limited,Indian defence and mining equipment PSU,Defence,Infrastructure,India,psu
+concorindia.com,Container Corporation of India Limited,Indian logistics PSU,Railways,Trade,India,psu
+railtelindia.com,RailTel Corporation of India Limited,Indian telecom PSU,Railways,Telecom,India,psu
+nmdc.co.in,National Mineral Development Corporation Limited,Indian iron ore mining PSU,Mining,Infrastructure,India,psu
+moil.nic.in,MOIL Limited,Indian manganese mining PSU,Mining,Infrastructure,India,psu
+rinl.co.in,Rashtriya Ispat Nigam Limited,Indian steel PSU,Infrastructure,Mining,India,psu
+nbccindia.gov.in,National Buildings Construction Corporation Limited,Indian construction PSU,Housing,PublicWorks,India,psu
+hudco.org,Housing and Urban Development Corporation Limited,Indian housing finance PSU,Housing,UrbanDevelopment,India,psu
+ap.gov.in,Andhra Pradesh Government Portal,Andhra Pradesh state government portal,Planning,UrbanDevelopment,India,state
+arunachalpradesh.gov.in,Arunachal Pradesh Government Portal,Arunachal Pradesh state government portal,Planning,UrbanDevelopment,India,state
+assam.gov.in,Assam Government Portal,Assam state government portal,Planning,UrbanDevelopment,India,state
+bihar.gov.in,Bihar Government Portal,Bihar state government portal,Planning,UrbanDevelopment,India,state
+cg.gov.in,Chhattisgarh Government Portal,Chhattisgarh state government portal,Planning,UrbanDevelopment,India,state
+goa.gov.in,Goa Government Portal,Goa state government portal,Planning,UrbanDevelopment,India,state
+gujarat.gov.in,Gujarat Government Portal,Gujarat state government portal,Planning,UrbanDevelopment,India,state
+haryana.gov.in,Haryana Government Portal,Haryana state government portal,Planning,UrbanDevelopment,India,state
+himachal.nic.in,Himachal Pradesh Government Portal,Himachal Pradesh state government portal,Planning,UrbanDevelopment,India,state
+jharkhand.gov.in,Jharkhand Government Portal,Jharkhand state government portal,Planning,UrbanDevelopment,India,state
+karnataka.gov.in,Karnataka Government Portal,Karnataka state government portal,Planning,UrbanDevelopment,India,state
+kerala.gov.in,Kerala Government Portal,Kerala state government portal,Planning,UrbanDevelopment,India,state
+mp.gov.in,Madhya Pradesh Government Portal,Madhya Pradesh state government portal,Planning,UrbanDevelopment,India,state
+maharashtra.gov.in,Maharashtra Government Portal,Maharashtra state government portal,Planning,UrbanDevelopment,India,state
+manipur.gov.in,Manipur Government Portal,Manipur state government portal,Planning,UrbanDevelopment,India,state
+meghalaya.gov.in,Meghalaya Government Portal,Meghalaya state government portal,Planning,UrbanDevelopment,India,state
+mizoram.gov.in,Mizoram Government Portal,Mizoram state government portal,Planning,UrbanDevelopment,India,state
+nagaland.gov.in,Nagaland Government Portal,Nagaland state government portal,Planning,UrbanDevelopment,India,state
+odisha.gov.in,Odisha Government Portal,Odisha state government portal,Planning,UrbanDevelopment,India,state
+punjab.gov.in,Punjab Government Portal,Punjab state government portal,Planning,UrbanDevelopment,India,state
+rajasthan.gov.in,Rajasthan Government Portal,Rajasthan state government portal,Planning,UrbanDevelopment,India,state
+sikkim.gov.in,Sikkim Government Portal,Sikkim state government portal,Planning,UrbanDevelopment,India,state
+tn.gov.in,Tamil Nadu Government Portal,Tamil Nadu state government portal,Planning,UrbanDevelopment,India,state
+telangana.gov.in,Telangana Government Portal,Telangana state government portal,Planning,UrbanDevelopment,India,state
+tripura.gov.in,Tripura Government Portal,Tripura state government portal,Planning,UrbanDevelopment,India,state
+up.gov.in,Uttar Pradesh Government Portal,Uttar Pradesh state government portal,Planning,UrbanDevelopment,India,state
+uk.gov.in,Uttarakhand Government Portal,Uttarakhand state government portal,Planning,UrbanDevelopment,India,state
+wb.gov.in,West Bengal Government Portal,West Bengal state government portal,Planning,UrbanDevelopment,India,state
+and.nic.in,Andaman and Nicobar Administration,Andaman and Nicobar UT portal,Planning,UrbanDevelopment,India,local
+chandigarh.gov.in,Chandigarh Administration,Chandigarh UT portal,Planning,UrbanDevelopment,India,local
+ddd.gov.in,DNH and DD Administration,Dadra Nagar Haveli and Daman Diu UT portal,Planning,UrbanDevelopment,India,local
+delhi.gov.in,Government of NCT of Delhi,Delhi government portal,Planning,UrbanDevelopment,India,state
+jk.gov.in,Jammu and Kashmir Government,Jammu and Kashmir UT portal,Planning,UrbanDevelopment,India,state
+ladakh.nic.in,Ladakh Administration,Ladakh UT portal,Planning,UrbanDevelopment,India,local
+lakshadweep.gov.in,Lakshadweep Administration,Lakshadweep UT portal,Planning,UrbanDevelopment,India,local
+py.gov.in,Puducherry Government,Puducherry UT portal,Planning,UrbanDevelopment,India,local
+supremecourtofindia.nic.in,Supreme Court of India,Indian supreme court portal,Judiciary,LegalAffairs,India,central
+allahabadhighcourt.in,Allahabad High Court,Allahabad high court portal,Judiciary,LegalAffairs,India,statutory
+bombayhighcourt.nic.in,Bombay High Court,Bombay high court portal,Judiciary,LegalAffairs,India,statutory
+calcuttahighcourt.gov.in,Calcutta High Court,Calcutta high court portal,Judiciary,LegalAffairs,India,statutory
+delhihighcourt.nic.in,Delhi High Court,Delhi high court portal,Judiciary,LegalAffairs,India,statutory
+hcmadras.tn.nic.in,Madras High Court,Madras high court portal,Judiciary,LegalAffairs,India,statutory
+karnatakajudiciary.kar.nic.in,Karnataka High Court,Karnataka high court portal,Judiciary,LegalAffairs,India,statutory
+ghconline.gov.in,Gujarat High Court,Gujarat high court portal,Judiciary,LegalAffairs,India,statutory
+mpbhighcourt.nic.in,Madhya Pradesh High Court,MP high court portal,Judiciary,LegalAffairs,India,statutory
+rajasthanhighcourt.nic.in,Rajasthan High Court,Rajasthan high court portal,Judiciary,LegalAffairs,India,statutory
+pbhihighcourt.gov.in,Punjab and Haryana High Court,Punjab and Haryana high court portal,Judiciary,LegalAffairs,India,statutory
+hckerala.gov.in,Kerala High Court,Kerala high court portal,Judiciary,LegalAffairs,India,statutory
+odishahighcourt.nic.in,Odisha High Court,Odisha high court portal,Judiciary,LegalAffairs,India,statutory
+patnahighcourt.gov.in,Patna High Court,Patna high court portal,Judiciary,LegalAffairs,India,statutory
+tshc.gov.in,Telangana High Court,Telangana high court portal,Judiciary,LegalAffairs,India,statutory
+jhr.nic.in,Jharkhand High Court,Jharkhand high court portal,Judiciary,LegalAffairs,India,statutory
+hphighcourt.nic.in,Himachal Pradesh High Court,HP high court portal,Judiciary,LegalAffairs,India,statutory
+eci.gov.in,Election Commission of India,Indian election commission portal,Election,Legislature,India,statutory
+uidai.gov.in,Unique Identification Authority of India,Aadhaar issuing authority,IT,SocialWelfare,India,autonomous
+digilocker.gov.in,DigiLocker,Indian digital document wallet,IT,Education,India,autonomous
+niti.gov.in,NITI Aayog,Indian national policy think tank,Planning,Statistics,India,central
+censusindia.gov.in,Census of India,Indian census organization,Statistics,Planning,India,central
+mospi.gov.in,Ministry of Statistics and Programme Implementation,Indian statistics ministry,Statistics,Planning,India,central
+prasarbharati.gov.in,Prasar Bharati,Indian public service broadcaster,InformationBroadcasting,Culture,India,autonomous
+ddindia.gov.in,Doordarshan,Indian public television broadcaster,InformationBroadcasting,Culture,India,statutory
+newsonair.gov.in,All India Radio,Indian public radio broadcaster,InformationBroadcasting,Culture,India,statutory
+nhrc.nic.in,National Human Rights Commission,Indian human rights body,LegalAffairs,SocialWelfare,India,statutory
+ncw.nic.in,National Commission for Women,Indian women rights body,SocialWelfare,LegalAffairs,India,statutory
+ncsc.nic.in,National Commission for Scheduled Castes,Indian SC rights body,SocialWelfare,LegalAffairs,India,statutory
+ncbc.nic.in,National Commission for Backward Classes,Indian OBC rights body,SocialWelfare,LegalAffairs,India,statutory
+ncm.nic.in,National Commission for Minorities,Indian minority rights body,MinorityAffairs,SocialWelfare,India,statutory
+ncpcr.gov.in,National Commission for Protection of Child Rights,Indian child rights body,SocialWelfare,LegalAffairs,India,statutory
+cbi.gov.in,Central Bureau of Investigation,Indian federal investigation agency,LawEnforcement,LegalAffairs,India,central
+nia.gov.in,National Investigation Agency,Indian anti-terror agency,LawEnforcement,Interior,India,central
+cisf.gov.in,Central Industrial Security Force,Indian industrial security force,LawEnforcement,Interior,India,central
+bsf.gov.in,Border Security Force,Indian border guarding force,LawEnforcement,Defence,India,central
+crpf.gov.in,Central Reserve Police Force,Indian central police force,LawEnforcement,Interior,India,central
+itbp.gov.in,Indo Tibetan Border Police,Indian border police force,LawEnforcement,Defence,India,central
+nsg.gov.in,National Security Guard,Indian special forces unit,LawEnforcement,Defence,India,central
+ncb.nic.in,Narcotics Control Bureau,Indian drug control agency,LawEnforcement,Health,India,central
+assamrifles.gov.in,Assam Rifles,Indian paramilitary force,LawEnforcement,Defence,India,central
+ssb.nic.in,Sashastra Seema Bal,Indian border security force,LawEnforcement,Interior,India,central
+mahapolice.gov.in,Maharashtra Police,Maharashtra state police,LawEnforcement,Interior,India,state
+tamilnadupolice.gov.in,Tamil Nadu Police,Tamil Nadu state police,LawEnforcement,Interior,India,state
+uppolice.gov.in,Uttar Pradesh Police,UP state police,LawEnforcement,Interior,India,state
+karnatakapolice.gov.in,Karnataka Police,Karnataka state police,LawEnforcement,Interior,India,state
+keralapolice.gov.in,Kerala Police,Kerala state police,LawEnforcement,Interior,India,state
+delhipolice.nic.in,Delhi Police,Delhi police force,LawEnforcement,Interior,India,state
+appolice.gov.in,Andhra Pradesh Police,AP state police,LawEnforcement,Interior,India,state
+biharpolice.bihar.gov.in,Bihar Police,Bihar state police,LawEnforcement,Interior,India,state
+bprd.nic.in,Bureau of Police Research and Development,Indian police research body,LawEnforcement,Science,India,central
+ncrb.gov.in,National Crime Records Bureau,Indian crime statistics agency,LawEnforcement,Statistics,India,central
+iitb.ac.in,IIT Bombay,Indian Institute of Technology Bombay,Education,Science,India,autonomous
+iitd.ac.in,IIT Delhi,Indian Institute of Technology Delhi,Education,Science,India,autonomous
+iitk.ac.in,IIT Kanpur,Indian Institute of Technology Kanpur,Education,Science,India,autonomous
+iitm.ac.in,IIT Madras,Indian Institute of Technology Madras,Education,Science,India,autonomous
+iitkgp.ac.in,IIT Kharagpur,Indian Institute of Technology Kharagpur,Education,Science,India,autonomous
+iitr.ac.in,IIT Roorkee,Indian Institute of Technology Roorkee,Education,Science,India,autonomous
+iitg.ac.in,IIT Guwahati,Indian Institute of Technology Guwahati,Education,Science,India,autonomous
+iith.ac.in,IIT Hyderabad,Indian Institute of Technology Hyderabad,Education,Science,India,autonomous
+iitj.ac.in,IIT Jodhpur,Indian Institute of Technology Jodhpur,Education,Science,India,autonomous
+iitp.ac.in,IIT Patna,Indian Institute of Technology Patna,Education,Science,India,autonomous
+iitbhu.ac.in,IIT BHU Varanasi,Indian Institute of Technology BHU Varanasi,Education,Science,India,autonomous
+iiti.ac.in,IIT Indore,Indian Institute of Technology Indore,Education,Science,India,autonomous
+iitmandi.ac.in,IIT Mandi,Indian Institute of Technology Mandi,Education,Science,India,autonomous
+iitpal.ac.in,IIT Palakkad,Indian Institute of Technology Palakkad,Education,Science,India,autonomous
+iittp.ac.in,IIT Tirupati,Indian Institute of Technology Tirupati,Education,Science,India,autonomous
+iitdh.ac.in,IIT Dharwad,Indian Institute of Technology Dharwad,Education,Science,India,autonomous
+iitbbs.ac.in,IIT Bhubaneswar,Indian Institute of Technology Bhubaneswar,Education,Science,India,autonomous
+iitism.ac.in,IIT ISM Dhanbad,Indian Institute of Technology ISM Dhanbad,Education,Mining,India,autonomous
+iimahd.ernet.in,IIM Ahmedabad,Indian Institute of Management Ahmedabad,Education,CorporateAffairs,India,autonomous
+iimb.ac.in,IIM Bangalore,Indian Institute of Management Bangalore,Education,CorporateAffairs,India,autonomous
+iimcal.ac.in,IIM Calcutta,Indian Institute of Management Calcutta,Education,CorporateAffairs,India,autonomous
+iiml.ac.in,IIM Lucknow,Indian Institute of Management Lucknow,Education,CorporateAffairs,India,autonomous
+iimk.ac.in,IIM Kozhikode,Indian Institute of Management Kozhikode,Education,CorporateAffairs,India,autonomous
+iimindore.ac.in,IIM Indore,Indian Institute of Management Indore,Education,CorporateAffairs,India,autonomous
+iimshillong.ac.in,IIM Shillong,Indian Institute of Management Shillong,Education,CorporateAffairs,India,autonomous
+iimraipur.ac.in,IIM Raipur,Indian Institute of Management Raipur,Education,CorporateAffairs,India,autonomous
+iimtrichy.ac.in,IIM Trichy,Indian Institute of Management Tiruchirappalli,Education,CorporateAffairs,India,autonomous
+iimkashipur.ac.in,IIM Kashipur,Indian Institute of Management Kashipur,Education,CorporateAffairs,India,autonomous
+iimu.ac.in,IIM Udaipur,Indian Institute of Management Udaipur,Education,CorporateAffairs,India,autonomous
+iimranchi.ac.in,IIM Ranchi,Indian Institute of Management Ranchi,Education,CorporateAffairs,India,autonomous
+iimnagpur.ac.in,IIM Nagpur,Indian Institute of Management Nagpur,Education,CorporateAffairs,India,autonomous
+iimsirmaur.ac.in,IIM Sirmaur,Indian Institute of Management Sirmaur,Education,CorporateAffairs,India,autonomous
+iimjammu.ac.in,IIM Jammu,Indian Institute of Management Jammu,Education,CorporateAffairs,India,autonomous
+aiims.edu,AIIMS New Delhi,All India Institute of Medical Sciences Delhi,Health,Education,India,autonomous
+aiimsbhopal.edu.in,AIIMS Bhopal,All India Institute of Medical Sciences Bhopal,Health,Education,India,autonomous
+aiimspatna.edu.in,AIIMS Patna,All India Institute of Medical Sciences Patna,Health,Education,India,autonomous
+aiimsbhubaneswar.edu.in,AIIMS Bhubaneswar,All India Institute of Medical Sciences Bhubaneswar,Health,Education,India,autonomous
+aiimsjodhpur.edu.in,AIIMS Jodhpur,All India Institute of Medical Sciences Jodhpur,Health,Education,India,autonomous
+aiimsraipur.edu.in,AIIMS Raipur,All India Institute of Medical Sciences Raipur,Health,Education,India,autonomous
+aiimsrishikesh.edu.in,AIIMS Rishikesh,All India Institute of Medical Sciences Rishikesh,Health,Education,India,autonomous
+aiimsnagpur.edu.in,AIIMS Nagpur,All India Institute of Medical Sciences Nagpur,Health,Education,India,autonomous
+nitw.ac.in,NIT Warangal,National Institute of Technology Warangal,Education,Science,India,autonomous
+nitt.edu,NIT Trichy,National Institute of Technology Tiruchirappalli,Education,Science,India,autonomous
+nitk.ac.in,NIT Surathkal,National Institute of Technology Karnataka,Education,Science,India,autonomous
+nitc.ac.in,NIT Calicut,National Institute of Technology Calicut,Education,Science,India,autonomous
+nitrkl.ac.in,NIT Rourkela,National Institute of Technology Rourkela,Education,Science,India,autonomous
+mnnit.ac.in,MNNIT Allahabad,Motilal Nehru National Institute of Technology Allahabad,Education,Science,India,autonomous
+nits.ac.in,NIT Silchar,National Institute of Technology Silchar,Education,Science,India,autonomous
+nitp.ac.in,NIT Patna,National Institute of Technology Patna,Education,Science,India,autonomous
+nitj.ac.in,NIT Jalandhar,NIT Jalandhar,Education,Science,India,autonomous
+nitsrinagar.ac.in,NIT Srinagar,National Institute of Technology Srinagar,Education,Science,India,autonomous
+nitgoa.ac.in,NIT Goa,National Institute of Technology Goa,Education,Science,India,autonomous
+nitpuducherry.ac.in,NIT Puducherry,National Institute of Technology Puducherry,Education,Science,India,autonomous
+nitdelhi.ac.in,NIT Delhi,National Institute of Technology Delhi,Education,Science,India,autonomous
+nitmanipur.ac.in,NIT Manipur,National Institute of Technology Manipur,Education,Science,India,autonomous
+nitmeghalaya.ac.in,NIT Meghalaya,National Institute of Technology Meghalaya,Education,Science,India,autonomous
+nitsikkim.ac.in,NIT Sikkim,National Institute of Technology Sikkim,Education,Science,India,autonomous
+nitmz.ac.in,NIT Mizoram,National Institute of Technology Mizoram,Education,Science,India,autonomous
+nitap.ac.in,NIT Arunachal Pradesh,National Institute of Technology Arunachal Pradesh,Education,Science,India,autonomous
+jnu.ac.in,Jawaharlal Nehru University,JNU Delhi central university,Education,Science,India,autonomous
+du.ac.in,University of Delhi,Delhi University central university,Education,Science,India,autonomous
+bhu.ac.in,Banaras Hindu University,BHU central university,Education,Science,India,autonomous
+amu.ac.in,Aligarh Muslim University,AMU central university,Education,Science,India,autonomous
+jmi.ac.in,Jamia Millia Islamia,Jamia central university,Education,Science,India,autonomous
+uohyd.ac.in,University of Hyderabad,HCU central university,Education,Science,India,autonomous
+tezu.ernet.in,Tezpur University,Tezpur central university,Education,Science,India,autonomous
+iisc.ac.in,Indian Institute of Science,IISc Bangalore premier research institute,Education,Science,India,autonomous
+niser.ac.in,National Institute of Science Education and Research,NISER Bhubaneswar,Education,Science,India,autonomous
+iiserpune.ac.in,IISER Pune,Indian Institute of Science Education and Research Pune,Education,Science,India,autonomous
+iiserkol.ac.in,IISER Kolkata,Indian Institute of Science Education and Research Kolkata,Education,Science,India,autonomous
+iisermohali.ac.in,IISER Mohali,Indian Institute of Science Education and Research Mohali,Education,Science,India,autonomous
+iiserb.ac.in,IISER Bhopal,Indian Institute of Science Education and Research Bhopal,Education,Science,India,autonomous
+iisertvm.ac.in,IISER Thiruvananthapuram,IISER Trivandrum,Education,Science,India,autonomous
+cbse.gov.in,Central Board of Secondary Education,CBSE Indian school board,Education,Legislature,India,autonomous
+ncert.nic.in,National Council of Educational Research and Training,NCERT Indian education research,Education,Science,India,autonomous
+nios.ac.in,National Institute of Open Schooling,NIOS Indian open school board,Education,Legislature,India,autonomous
+barc.gov.in,Bhabha Atomic Research Centre,Indian nuclear research centre,Energy,Science,India,autonomous
+igcar.gov.in,Indira Gandhi Centre for Atomic Research,Indian atomic research centre,Energy,Science,India,autonomous
+vssc.gov.in,Vikram Sarabhai Space Centre,ISRO space research centre,Space,Science,India,autonomous
+sac.gov.in,Space Applications Centre,ISRO applications centre,Space,IT,India,autonomous
+nrsc.gov.in,National Remote Sensing Centre,Indian remote sensing centre,Space,Environment,India,autonomous
+shar.gov.in,Satish Dhawan Space Centre,ISRO launch centre,Space,Science,India,autonomous
+cag.gov.in,Comptroller and Auditor General of India,Indian audit authority,Finance,Treasury,India,central
+cvc.gov.in,Central Vigilance Commission,Indian anti-corruption body,LawEnforcement,LegalAffairs,India,central
+lokpal.gov.in,Lokpal of India,Indian ombudsman,LegalAffairs,LawEnforcement,India,central
+parliamentofindia.nic.in,Parliament of India,Indian parliament portal,Legislature,Judiciary,India,central
+loksabha.nic.in,Lok Sabha,Indian lower house of parliament,Legislature,Election,India,central
+rajyasabha.nic.in,Rajya Sabha,Indian upper house of parliament,Legislature,Election,India,central
+upsc.gov.in,Union Public Service Commission,Indian civil services exam body,Employment,Education,India,statutory
+sbi.co.in,State Bank of India,Indian largest public sector bank,Banking,Finance,India,psu
+pnbindia.in,Punjab National Bank,Indian public sector bank,Banking,Finance,India,psu
+bankofbaroda.in,Bank of Baroda,Indian public sector bank,Banking,Finance,India,psu
+canarabank.com,Canara Bank,Indian public sector bank,Banking,Finance,India,psu
+unionbankofindia.co.in,Union Bank of India,Indian public sector bank,Banking,Finance,India,psu
+indianbank.in,Indian Bank,Indian public sector bank,Banking,Finance,India,psu
+iob.in,Indian Overseas Bank,Indian public sector bank,Banking,Finance,India,psu
+centralbankofindia.co.in,Central Bank of India,Indian public sector bank,Banking,Finance,India,psu
+bankofmaharashtra.in,Bank of Maharashtra,Indian public sector bank,Banking,Finance,India,psu
+licindia.in,Life Insurance Corporation of India,Indian life insurance PSU,Insurance,Finance,India,psu
+gicre.in,General Insurance Corporation of India,Indian reinsurance PSU,Insurance,Finance,India,psu
+newindia.co.in,New India Assurance Company,Indian general insurance PSU,Insurance,Finance,India,psu
+niacl.com,National Insurance Company Limited,Indian general insurance PSU,Insurance,Finance,India,psu
+orientalinsurance.org.in,Oriental Insurance Company,Indian general insurance PSU,Insurance,Finance,India,psu
+uiic.co.in,United India Insurance Company,Indian general insurance PSU,Insurance,Finance,India,psu
+indianrailways.gov.in,Indian Railways Portal,Indian railways official portal,Railways,Transport,India,central
+irctc.co.in,IRCTC,Indian railway ticketing portal,Railways,Tourism,India,psu
+irctc.com,IRCTC Corporate,Indian railway ticketing corporate,Railways,Tourism,India,psu
+aai.aero,Airports Authority of India,Indian airport management PSU,CivilAviation,Aviation,India,psu
+dial.co.in,Delhi International Airport Limited,Delhi airport operator,CivilAviation,Aviation,India,psu
+mial.in,Mumbai International Airport Limited,Mumbai airport operator,CivilAviation,Aviation,India,psu
+indiapost.gov.in,India Post,Indian postal service,Postal,IT,India,central
+cbic.gov.in,Central Board of Indirect Taxes and Customs,Indian indirect tax authority,Revenue,Finance,India,central
+gst.gov.in,Goods and Services Tax Portal,Indian GST portal,Revenue,Trade,India,central
+incometax.gov.in,Income Tax Department,Indian income tax portal,Revenue,Finance,India,central
+epfindia.gov.in,Employees Provident Fund Organisation,Indian EPF organization,Labour,SocialWelfare,India,statutory
+esic.nic.in,Employees State Insurance Corporation,Indian ESI organization,Health,Labour,India,statutory
+nic.in,National Informatics Centre,Indian IT organization,IT,Science,India,central
+nhm.gov.in,National Health Mission,Indian national health mission,Health,SocialWelfare,India,central
+nhp.gov.in,National Health Portal,Indian health information portal,Health,IT,India,central
+fci.gov.in,Food Corporation of India,Indian food grain distribution PSU,FoodCivilSupplies,Agriculture,India,psu
+dgft.gov.in,Directorate General of Foreign Trade,Indian foreign trade authority,Trade,Revenue,India,central
+apeda.gov.in,Agricultural and Processed Food Products Export Development Authority,Indian agri export authority,Trade,Agriculture,India,statutory
+teaboard.gov.in,Tea Board of India,Indian tea industry regulator,Trade,Agriculture,India,statutory
+coffeeboard.gov.in,Coffee Board of India,Indian coffee industry regulator,Trade,Agriculture,India,statutory
+rubberboard.org.in,Rubber Board of India,Indian rubber industry regulator,Trade,Agriculture,India,statutory
+spiceindia.gov.in,Spices Board of India,Indian spice industry regulator,Trade,Agriculture,India,statutory
+coconutboard.gov.in,Coconut Development Board,Indian coconut industry regulator,Trade,Agriculture,India,statutory
+sezindia.nic.in,Special Economic Zones India,Indian SEZ authority,Trade,Infrastructure,India,central
+mca.gov.in,Ministry of Corporate Affairs,Indian corporate affairs ministry,CorporateAffairs,Finance,India,central
+nclat.nic.in,National Company Law Appellate Tribunal,Indian corporate law tribunal,CorporateAffairs,LegalAffairs,India,statutory
+nclt.gov.in,National Company Law Tribunal,Indian corporate law tribunal,CorporateAffairs,LegalAffairs,India,statutory
+consumeraffairs.nic.in,Department of Consumer Affairs,Indian consumer affairs department,ConsumerAffairs,Trade,India,central
+wcd.nic.in,Ministry of Women and Child Development,Indian women and child development ministry,SocialWelfare,Health,India,central
+ayush.gov.in,Ministry of AYUSH,Indian traditional medicine ministry,Health,Education,India,central
+skilldevelopment.gov.in,Ministry of Skill Development,Indian skill development ministry,Employment,Education,India,central
+msme.gov.in,Ministry of Micro Small and Medium Enterprises,Indian MSME ministry,Trade,Employment,India,central
+mofpi.gov.in,Ministry of Food Processing Industries,Indian food processing ministry,FoodCivilSupplies,Agriculture,India,central
+dof.gov.in,Department of Fisheries,Indian fisheries department,Fisheries,Agriculture,India,central
+dahd.nic.in,Department of Animal Husbandry and Dairying,Indian animal husbandry department,Agriculture,Fisheries,India,central
+chemicals.nic.in,Department of Chemicals and Petrochemicals,Indian chemicals department,Energy,Trade,India,central
+mnre.gov.in,Ministry of New and Renewable Energy,Indian renewable energy ministry,Energy,Environment,India,central
+panchayat.gov.in,Ministry of Panchayati Raj,Indian panchayati raj ministry,Local,UrbanDevelopment,India,central
+moes.gov.in,Ministry of Earth Sciences,Indian earth sciences ministry,Science,Environment,India,central
+indiabudget.gov.in,India Budget Portal,Indian union budget portal,Finance,Revenue,India,central
+cbdt.gov.in,Central Board of Direct Taxes,Indian direct tax authority,Revenue,Finance,India,central
+pgportal.gov.in,CPGRAMS,Indian public grievance portal,PublicGrievances,IT,India,central
+mcgm.gov.in,Municipal Corporation of Greater Mumbai,Mumbai municipal corporation,Municipal,UrbanDevelopment,India,local
+ghmc.gov.in,Greater Hyderabad Municipal Corporation,Hyderabad municipal corporation,Municipal,UrbanDevelopment,India,local
+bbmp.gov.in,Bruhat Bengaluru Mahanagara Palike,Bangalore municipal corporation,Municipal,UrbanDevelopment,India,local
+kmcgov.in,Kolkata Municipal Corporation,Kolkata municipal corporation,Municipal,UrbanDevelopment,India,local
+chennaicorporation.gov.in,Greater Chennai Corporation,Chennai municipal corporation,Municipal,UrbanDevelopment,India,local
+ahmedabadcity.gov.in,Ahmedabad Municipal Corporation,Ahmedabad municipal corporation,Municipal,UrbanDevelopment,India,local
+punecorporation.org,Pune Municipal Corporation,Pune municipal corporation,Municipal,UrbanDevelopment,India,local
+nagpurcorporation.gov.in,Nagpur Municipal Corporation,Nagpur municipal corporation,Municipal,UrbanDevelopment,India,local
+suratmunicipal.gov.in,Surat Municipal Corporation,Surat municipal corporation,Municipal,UrbanDevelopment,India,local
+jaipurmc.org,Jaipur Municipal Corporation,Jaipur municipal corporation,Municipal,UrbanDevelopment,India,local
+lko.nic.in,Lucknow Municipal Corporation,Lucknow municipal corporation,Municipal,UrbanDevelopment,India,local
+patnanagarnigam.in,Patna Municipal Corporation,Patna municipal corporation,Municipal,UrbanDevelopment,India,local
+bhopalmunicipal.com,Bhopal Municipal Corporation,Bhopal municipal corporation,Municipal,UrbanDevelopment,India,local
+indoremunicipalcorporation.in,Indore Municipal Corporation,Indore municipal corporation,Municipal,UrbanDevelopment,India,local
+vadodaracity.com,Vadodara Municipal Corporation,Vadodara municipal corporation,Municipal,UrbanDevelopment,India,local
+kochicorporation.in,Kochi Municipal Corporation,Kochi municipal corporation,Municipal,UrbanDevelopment,India,local
+trivandrumcorporation.in,Thiruvananthapuram Municipal Corporation,Thiruvananthapuram municipal corporation,Municipal,UrbanDevelopment,India,local
+coimbatorecorporation.com,Coimbatore Municipal Corporation,Coimbatore municipal corporation,Municipal,UrbanDevelopment,India,local
+mumbaiport.gov.in,Mumbai Port Trust,Mumbai port authority,Ports,Infrastructure,India,psu
+chennaiport.gov.in,Chennai Port Trust,Chennai port authority,Ports,Infrastructure,India,psu
+kolkataporttrust.gov.in,Kolkata Port Trust,Kolkata port authority,Ports,Infrastructure,India,psu
+jnport.gov.in,Jawaharlal Nehru Port Trust,Mumbai Nhava Sheva port authority,Ports,Infrastructure,India,psu
+paradipport.gov.in,Paradip Port Trust,Paradip port authority,Ports,Infrastructure,India,psu
+vizagport.com,Visakhapatnam Port Trust,Visakhapatnam port authority,Ports,Infrastructure,India,psu
+keralaports.in,Kerala Ports Department,Kerala state ports,Ports,Infrastructure,India,state
+newmangaloreport.gov.in,New Mangalore Port Authority,Mangalore port authority,Ports,Infrastructure,India,psu
+vocport.gov.in,VO Chidambaranar Port Trust,Tuticorin port authority,Ports,Infrastructure,India,psu
+mormugao.gov.in,Mormugao Port Trust,Goa port authority,Ports,Infrastructure,India,psu
+nhai.gov.in,National Highways Authority of India,Indian highway authority,RoadTransport,Infrastructure,India,central
+cwc.gov.in,Central Water Commission,Indian water resources body,WaterResources,Agriculture,India,central
+surveyofindia.gov.in,Survey of India,Indian mapping agency,Science,Infrastructure,India,central
+cpwd.gov.in,Central Public Works Department,Indian public works department,PublicWorks,Infrastructure,India,central
+startupindia.gov.in,Startup India Portal,Indian startup ecosystem platform,IT,Trade,India,central
+pmjay.gov.in,Ayushman Bharat PMJAY,Indian health insurance scheme,Health,SocialWelfare,India,central
+dbtbharat.gov.in,Direct Benefit Transfer Portal,Indian DBT platform,Finance,SocialWelfare,India,central
+keralatourism.org,Kerala Tourism,Kerala tourism department portal,Tourism,Culture,India,state
+tamilnadutourism.org,Tamil Nadu Tourism,Tamil Nadu tourism department portal,Tourism,Culture,India,state
+maharashtratourism.gov.in,Maharashtra Tourism,Maharashtra tourism department portal,Tourism,Culture,India,state
+rajasthantourism.gov.in,Rajasthan Tourism,Rajasthan tourism department portal,Tourism,Culture,India,state
+gujarattourism.com,Gujarat Tourism,Gujarat tourism department portal,Tourism,Culture,India,state
+wbtourism.gov.in,West Bengal Tourism,West Bengal tourism department portal,Tourism,Culture,India,state
+uptourism.gov.in,Uttar Pradesh Tourism,UP tourism department portal,Tourism,Culture,India,state
+mptourism.com,Madhya Pradesh Tourism,MP tourism department portal,Tourism,Culture,India,state
+goatourism.gov.in,Goa Tourism,Goa tourism department portal,Tourism,Culture,India,state
+hptourism.gov.in,Himachal Pradesh Tourism,HP tourism department portal,Tourism,Culture,India,state
+upsc.gov.in,Union Public Service Commission,Indian civil services exam body,Employment,Education,India,statutory
+mpsc.gov.in,Maharashtra Public Service Commission,Maharashtra PSC,Employment,Education,India,state
+tnpsc.gov.in,Tamil Nadu Public Service Commission,Tamil Nadu PSC,Employment,Education,India,state
+kpsc.ac.in,Karnataka Public Service Commission,Karnataka PSC,Employment,Education,India,state
+apspsc.gov.in,Andhra Pradesh Public Service Commission,AP PSC,Employment,Education,India,state
+rpsc.gov.in,Rajasthan Public Service Commission,Rajasthan PSC,Employment,Education,India,state
+bpsc.bih.nic.in,Bihar Public Service Commission,Bihar PSC,Employment,Education,India,state
+uppsc.ac.in,Uttar Pradesh Public Service Commission,UP PSC,Employment,Education,India,state
+gpsc.gujarat.gov.in,Gujarat Public Service Commission,Gujarat PSC,Employment,Education,India,state
+wbpsc.gov.in,West Bengal Public Service Commission,West Bengal PSC,Employment,Education,India,state
+psc.pb.gov.in,Punjab Public Service Commission,Punjab PSC,Employment,Education,India,state
+hpsc.gov.in,Haryana Public Service Commission,Haryana PSC,Employment,Education,India,state
+ssc.nic.in,Staff Selection Commission,Indian government recruitment body,Employment,Education,India,statutory
+cuk.ac.in,Central University of Karnataka,Central University of Karnataka,Education,Science,India,autonomous
+cujammu.ac.in,Central University of Jammu,Central University of Jammu,Education,Science,India,autonomous
+cutn.ac.in,Central University of Tamil Nadu,Central University of Tamil Nadu,Education,Science,India,autonomous
+curaj.ac.in,Central University of Rajasthan,Central University of Rajasthan,Education,Science,India,autonomous
+cug.ac.in,Central University of Gujarat,Central University of Gujarat,Education,Science,India,autonomous
+cuh.ac.in,Central University of Haryana,Central University of Haryana,Education,Science,India,autonomous
+cukashmir.ac.in,Central University of Kashmir,Central University of Kashmir,Education,Science,India,autonomous
+cuet.ac.in,Central University of English and Foreign Languages,Central University of English and Foreign Languages,Education,Science,India,autonomous
+cup.edu.in,Central University of Punjab,Central University of Punjab,Education,Science,India,autonomous
+investindia.gov.in,Invest India,Indian investment promotion agency,Trade,Finance,India,statutory
+dipp.gov.in,Department for Promotion of Industry and Internal Trade,Indian industry promotion department,Trade,CorporateAffairs,India,central
+mponline.gov.in,MP Online,Madhya Pradesh online services portal,IT,PublicGrievances,India,state
+aponline.gov.in,AP Online,Andhra Pradesh online services portal,IT,PublicGrievances,India,state
+msbte.org.in,Maharashtra State Board of Technical Education,Maharashtra technical education board,Education,Employment,India,state
+unipune.ac.in,Savitribai Phule Pune University,Pune university Maharashtra,Education,Science,India,state
+mu.ac.in,University of Mumbai,Mumbai university Maharashtra,Education,Science,India,state
+caluniv.ac.in,University of Calcutta,Calcutta university West Bengal,Education,Science,India,state
+pgimer.edu.in,PGIMER Chandigarh,Post Graduate Institute Chandigarh,Health,Education,India,autonomous
+jipmer.edu.in,JIPMER Puducherry,Jawaharlal Institute Puducherry,Health,Education,India,autonomous
+nift.ac.in,National Institute of Fashion Technology,Indian fashion design institute,Education,Trade,India,autonomous
+nid.edu,National Institute of Design,Indian design institute,Education,Culture,India,autonomous
+spa.ac.in,School of Planning and Architecture,Indian planning and architecture institute,Education,Housing,India,autonomous
+sanskrit.nic.in,Rashtriya Sanskrit Sansthan,Indian Sanskrit education institute,Education,Culture,India,autonomous
+ignou.ac.in,Indira Gandhi National Open University,IGNOU distance education university,Education,Culture,India,autonomous
+rgukt.ac.in,Rajiv Gandhi University of Knowledge Technologies,IIIT Andhra Pradesh,Education,Science,India,state
+iiit.ac.in,IIIT Hyderabad,IIIT Hyderabad,Education,IT,India,autonomous
+iiitb.ac.in,IIIT Bangalore,IIIT Bangalore,Education,IT,India,autonomous
+iiitm.ac.in,ABV IIITM Gwalior,ABV IIITM Gwalior,Education,IT,India,autonomous
+iiita.ac.in,IIIT Allahabad,IIIT Allahabad,Education,IT,India,autonomous
+iiitdm.ac.in,IIITDM Kancheepuram,IIITDM Kancheepuram,Education,IT,India,autonomous
+iiitdmj.ac.in,IIITDM Jabalpur,IIITDM Jabalpur,Education,IT,India,autonomous
+iiitkottayam.ac.in,IIIT Kottayam,IIIT Kottayam,Education,IT,India,autonomous
+iiitmanipur.ac.in,IIIT Manipur,IIIT Manipur,Education,IT,India,autonomous
+iiitsricity.ac.in,IIIT Sri City,IIIT Sri City,Education,IT,India,autonomous
+iiitvadodara.ac.in,IIIT Vadodara,IIIT Vadodara,Education,IT,India,autonomous
+iiitkalyani.ac.in,IIIT Kalyani,IIIT Kalyani,Education,IT,India,autonomous
+iiitlucknow.ac.in,IIIT Lucknow,IIIT Lucknow,Education,IT,India,autonomous
+iiitpune.ac.in,IIIT Pune,IIIT Pune,Education,IT,India,autonomous
+iiitranchi.ac.in,IIIT Ranchi,IIIT Ranchi,Education,IT,India,autonomous
+iiitnagpur.ac.in,IIIT Nagpur,IIIT Nagpur,Education,IT,India,autonomous
+iiseratirupati.ac.in,IISER Tirupati,IISER Tirupati,Education,Science,India,autonomous
+iiserbpr.ac.in,IISER Berhampur,IISER Berhampur,Education,Science,India,autonomous
+https://www.state.gov,United States Department of State,Diplomatic agency managing foreign relations and international affairs,ExternalAffairs,,USA,federal
+https://www.defense.gov,United States Department of Defense,Military department overseeing armed forces,Defence,,USA,federal
+https://www.treasury.gov,United States Department of the Treasury,Financial management and economic policy,Treasury,Finance,USA,federal
+https://www.justice.gov,United States Department of Justice,Legal affairs and law enforcement,Judiciary,LawEnforcement,USA,federal
+https://www.commerce.gov,United States Department of Commerce,Economic growth and business development,Trade,,USA,federal
+https://www.labor.gov,United States Department of Labor,Workplace standards and employment,Labour,Employment,USA,federal
+https://www.hhs.gov,United States Department of Health and Human Services,Public health and social services,Health,SocialWelfare,USA,federal
+https://www.ed.gov,United States Department of Education,Education policy and federal funding,Education,,USA,federal
+https://www.energy.gov,United States Department of Energy,Energy policy and nuclear security,Energy,Science,USA,federal
+https://www.transportation.gov,United States Department of Transportation,Transportation infrastructure and safety,RoadTransport,Infrastructure,USA,federal
+https://www.usda.gov,United States Department of Agriculture,Agriculture food and nutrition,Agriculture,FoodCivilSupplies,USA,federal
+https://www.doi.gov,United States Department of the Interior,Natural resources and public lands,Interior,Environment,USA,federal
+https://www.dhs.gov,United States Department of Homeland Security,National security and border protection,LawEnforcement,Immigration,USA,federal
+https://www.va.gov,United States Department of Veterans Affairs,Veterans benefits and healthcare,Health,SocialWelfare,USA,federal
+https://www.hud.gov,United States Department of Housing and Urban Development,Housing and community development,Housing,UrbanDevelopment,USA,federal
+https://www.nasa.gov,National Aeronautics and Space Administration,Space exploration and research,Space,Science,USA,federal
+https://www.epa.gov,Environmental Protection Agency,Environmental protection and regulation,Environment,,USA,federal
+https://www.cia.gov,Central Intelligence Agency,Foreign intelligence gathering,Intelligence,ExternalAffairs,USA,federal
+https://www.fbi.gov,Federal Bureau of Investigation,National security and law enforcement,LawEnforcement,Intelligence,USA,federal
+https://www.sec.gov,Securities and Exchange Commission,Securities market regulation,Finance,Banking,USA,federal
+https://www.fcc.gov,Federal Communications Commission,Communications regulation,Telecom,IT,USA,federal
+https://www.ftc.gov,Federal Trade Commission,Consumer protection and antitrust,ConsumerAffairs,Trade,USA,federal
+https://www.fec.gov,Federal Election Commission,Election campaign finance regulation,Election,,USA,federal
+https://www.ntsb.gov,National Transportation Safety Board,Transportation accident investigation,RoadTransport,Aviation,USA,federal
+https://www.nlrb.gov,National Labor Relations Board,Labor relations and collective bargaining,Labour,,USA,federal
+https://www.ssa.gov,Social Security Administration,Social security benefits,SocialWelfare,,USA,federal
+https://www.usaid.gov,United States Agency for International Development,International development and aid,ExternalAffairs,,USA,federal
+https://www.nsf.gov,National Science Foundation,Scientific research funding,Science,Education,USA,federal
+https://www.nih.gov,National Institutes of Health,Medical research,Health,Science,USA,federal
+https://www.cdc.gov,Centers for Disease Control and Prevention,Disease control and public health,Health,,USA,federal
+https://www.fda.gov,Food and Drug Administration,Food and drug regulation,Health,FoodCivilSupplies,USA,federal
+https://www.fema.gov,Federal Emergency Management Agency,Disaster response and recovery,LawEnforcement,,USA,federal
+https://www.noaa.gov,National Oceanic and Atmospheric Administration,Oceanic and atmospheric research,Environment,Science,USA,federal
+https://www.usgs.gov,United States Geological Survey,Geological mapping and natural hazards,Science,Environment,USA,federal
+https://www.nist.gov,National Institute of Standards and Technology,Standards and technology research,Science,IT,USA,federal
+https://www.nrc.gov,Nuclear Regulatory Commission,Nuclear power regulation,Energy,,USA,federal
+https://www.sba.gov,Small Business Administration,Small business support,Trade,Finance,USA,federal
+https://www.consumerfinance.gov,Consumer Financial Protection Bureau,Consumer financial protection,ConsumerAffairs,Banking,USA,federal
+https://www.cftc.gov,Commodity Futures Trading Commission,Futures and options market regulation,Finance,Agriculture,USA,federal
+https://www.eac.gov,Election Assistance Commission,Election administration assistance,Election,,USA,federal
+https://www.usmint.gov,United States Mint,Coin production and numismatics,Treasury,Finance,USA,federal
+https://www.opm.gov,Office of Personnel Management,Federal workforce management,Employment,Labour,USA,federal
+https://www.peacecorps.gov,Peace Corps,International volunteer service,ExternalAffairs,Education,USA,federal
+https://www.neh.gov,National Endowment for the Humanities,Humanities grant funding,Culture,Education,USA,federal
+https://www.arts.gov,National Endowment for the Arts,Arts grant funding,Culture,,USA,federal
+https://www.imls.gov,Institute of Museum and Library Services,Museum and library support,Culture,Education,USA,federal
+https://www.eeoc.gov,Equal Employment Opportunity Commission,Employment discrimination enforcement,Employment,Labour,USA,federal
+https://www.osha.gov,Occupational Safety and Health Administration,Workplace safety regulation,Labour,Employment,USA,federal
+https://www.msha.gov,Mine Safety and Health Administration,Mine safety regulation,Mining,Labour,USA,federal
+https://www.atf.gov,Bureau of Alcohol Tobacco Firearms and Explosives,Alcohol tobacco firearms regulation,LawEnforcement,,USA,federal
+https://www.dea.gov,Drug Enforcement Administration,Drug enforcement and regulation,LawEnforcement,Health,USA,federal
+https://www.usmarshals.gov,United States Marshals Service,Judicial security and witness protection,LawEnforcement,Judiciary,USA,federal
+https://www.tsa.gov,Transportation Security Administration,Transportation security,Aviation,Infrastructure,USA,federal
+https://www.cbp.gov,Customs and Border Protection,Border security and customs,LawEnforcement,Immigration,USA,federal
+https://www.ice.gov,Immigration and Customs Enforcement,Immigration enforcement,Immigration,LawEnforcement,USA,federal
+https://www.uscis.gov,US Citizenship and Immigration Services,Immigration and naturalization services,Immigration,,USA,federal
+https://www.irs.gov,Internal Revenue Service,Tax collection and enforcement,Revenue,Treasury,USA,federal
+https://www.usa.gov,USAGov,Official government information portal,IT,,USA,federal
+https://www.usajobs.gov,USAJOBS,Official federal job listings,Employment,Labour,USA,federal
+https://www.benefits.gov,Benefits.gov,Government benefits information,SocialWelfare,,USA,federal
+https://www.grants.gov,Grants.gov,Federal grant opportunities,Finance,,USA,federal
+https://www.recreation.gov,Recreation.gov,Camping and recreation reservations,Tourism,Environment,USA,federal
+https://www.medicare.gov,Medicare,Health insurance for seniors,Health,SocialWelfare,USA,federal
+https://www.medicaid.gov,Medicaid,Health insurance for low-income individuals,Health,SocialWelfare,USA,federal
+https://www.healthcare.gov,HealthCare.gov,Health insurance marketplace,Health,,USA,federal
+https://www.socialsecurity.gov,Social Security,Social security information,SocialWelfare,,USA,federal
+https://www.studentaid.gov,Federal Student Aid,Student financial aid,Education,Finance,USA,federal
+https://www.ready.gov,Ready.gov,Emergency preparedness,LawEnforcement,,USA,federal
+https://www.vote.gov,Vote.gov,Voter registration information,Election,,USA,federal
+https://www.data.gov,Data.gov,Open government data portal,IT,Statistics,USA,federal
+https://www.science.gov,Science.gov,Scientific research portal,Science,IT,USA,federal
+https://www.regulations.gov,Regulations.gov,Federal regulation commenting,Legislature,ConsumerAffairs,USA,federal
+https://www.house.gov,United States House of Representatives,Lower chamber of Congress,Legislature,,USA,federal
+https://www.senate.gov,United States Senate,Upper chamber of Congress,Legislature,,USA,federal
+https://www.loc.gov,Library of Congress,Congressional research and library services,Culture,Education,USA,federal
+https://www.gpo.gov,Government Publishing Office,Government publishing and printing,PublicWorks,Legislature,USA,federal
+https://www.cbo.gov,Congressional Budget Office,Budget and economic analysis for Congress,Finance,Treasury,USA,federal
+https://www.gao.gov,Government Accountability Office,Government auditing and accountability,Finance,Legislature,USA,federal
+https://www.aoc.gov,Architect of the Capitol,Capitol building maintenance and operations,PublicWorks,Infrastructure,USA,federal
+https://www.congress.gov,Congress.gov,US legislative information,Legislature,,USA,federal
+https://www.supremecourt.gov,Supreme Court of the United States,Highest federal court,Judiciary,,USA,federal
+https://www.uscourts.gov,United States Courts,Federal court system,Judiciary,,USA,federal
+https://www.federalreserve.gov,Federal Reserve System,Central banking system,Banking,Finance,USA,federal
+https://www.federalreserveonline.org,Federal Reserve Financial Services,Central bank financial services,Banking,Finance,USA,federal
+https://www.fanniemae.com,Fannie Mae,Mortgage finance corporation,Banking,Housing,USA,semi_government
+https://www.freddiemac.com,Freddie Mac,Mortgage finance corporation,Banking,Housing,USA,semi_government
+https://www.ginniemae.gov,Ginnie Mae,Mortgage-backed securities guarantor,Banking,Housing,USA,federal
+https://www.usps.com,United States Postal Service,Postal service,Postal,,USA,semi_government
+https://www.amtrak.com,Amtrak,National passenger rail service,Railways,Tourism,USA,semi_government
+https://www.whitehouse.gov,The White House,Executive Office of the President,,,USA,federal
+https://www.archives.gov,National Archives and Records Administration,Government records and historical documents,Culture,Education,USA,federal
+https://www.faa.gov,Federal Aviation Administration,Aviation safety and regulation,Aviation,,USA,federal
+https://www.fhwa.dot.gov,Federal Highway Administration,Highway infrastructure,RoadTransport,Infrastructure,USA,federal
+https://www.fra.dot.gov,Federal Railroad Administration,Rail safety and policy,Railways,Infrastructure,USA,federal
+https://www.fmcsa.dot.gov,Federal Motor Carrier Safety Administration,Truck and bus safety,RoadTransport,Labour,USA,federal
+https://www.nhtsa.gov,National Highway Traffic Safety Administration,Vehicle safety and regulation,RoadTransport,ConsumerAffairs,USA,federal
+https://www.marad.dot.gov,Maritime Administration,Marine transportation,Ports,Infrastructure,USA,federal
+https://www.census.gov,United States Census Bureau,Population data and statistics,Statistics,Census,USA,federal
+https://www.bea.gov,Bureau of Economic Analysis,Economic accounts data,Finance,Statistics,USA,federal
+https://www.bls.gov,Bureau of Labor Statistics,Labor market data,Statistics,Labour,USA,federal
+https://www.eia.gov,Energy Information Administration,Energy data and statistics,Energy,Statistics,USA,federal
+https://www.nps.gov,National Park Service,National parks and monuments,Tourism,Environment,USA,federal
+https://www.fws.gov,US Fish and Wildlife Service,Wildlife conservation,Environment,Agriculture,USA,federal
+https://www.bia.gov,Bureau of Indian Affairs,Native American services,Interior,SocialWelfare,USA,federal
+https://www.usbr.gov,Bureau of Reclamation,Water management,WaterResources,Infrastructure,USA,federal
+https://www.blm.gov,Bureau of Land Management,Public land management,Interior,Environment,USA,federal
+https://www.fns.usda.gov,Food and Nutrition Service,Nutrition assistance programs,Agriculture,FoodCivilSupplies,USA,federal
+https://www.aphis.usda.gov,Animal and Plant Health Inspection Service,Agriculture health regulation,Agriculture,Environment,USA,federal
+https://www.fsa.usda.gov,Farm Service Agency,Farm assistance programs,Agriculture,Finance,USA,federal
+https://www.nrcs.usda.gov,Natural Resources Conservation Service,Conservation programs,Agriculture,Environment,USA,federal
+https://www.nifa.usda.gov,National Institute of Food and Agriculture,Agricultural research and education,Agriculture,Education,USA,federal
+https://www.navy.mil,United States Navy,Naval warfare branch,Defence,,USA,federal
+https://www.army.mil,United States Army,Land warfare branch,Defence,,USA,federal
+https://www.airforce.com,United States Air Force,Air warfare branch,Defence,Aviation,USA,federal
+https://www.marines.mil,United States Marine Corps,Amphibious warfare branch,Defence,,USA,federal
+https://www.uscg.mil,United States Coast Guard,Coastal defense and maritime security,Defence,LawEnforcement,USA,federal
+https://www.spaceforce.mil,United States Space Force,Space warfare branch,Defence,Space,USA,federal
+https://www.nsa.gov,National Security Agency,Signals intelligence and cybersecurity,Intelligence,IT,USA,federal
+https://www.dia.mil,Defense Intelligence Agency,Military intelligence,Intelligence,Defence,USA,federal
+https://www.nga.mil,National Geospatial-Intelligence Agency,Geospatial intelligence,Intelligence,Defence,USA,federal
+https://www.nro.gov,National Reconnaissance Office,Satellite reconnaissance,Intelligence,Space,USA,federal
+https://www.darpa.mil,Defense Advanced Research Projects Agency,Military technology research,Science,Defence,USA,federal
+https://www.ncua.gov,National Credit Union Administration,Credit union regulation,Banking,Finance,USA,federal
+https://www.fdic.gov,Federal Deposit Insurance Corporation,Bank deposit insurance,Banking,Finance,USA,federal
+https://www.fhfa.gov,Federal Housing Finance Agency,Housing finance regulation,Housing,Banking,USA,federal
+https://www.occ.gov,Office of the Comptroller of the Currency,National bank regulation,Banking,Finance,USA,federal
+https://www.pbgc.gov,Pension Benefit Guaranty Corporation,Pension insurance,Labour,Finance,USA,federal
+https://www.fmc.gov,Federal Maritime Commission,Maritime shipping regulation,Ports,Trade,USA,federal
+https://www.stb.gov,Surface Transportation Board,Rail rate and service regulation,Railways,RoadTransport,USA,federal
+https://www.ca.gov,State of California Official Website,California government portal,,,USA,state
+https://www.ny.gov,State of New York Official Website,New York government portal,,,USA,state
+https://www.tx.gov,State of Texas Official Website,Texas government portal,,,USA,state
+https://www.fl.gov,State of Florida Official Website,Florida government portal,,,USA,state
+https://www.il.gov,State of Illinois Official Website,Illinois government portal,,,USA,state
+https://www.pa.gov,Commonwealth of Pennsylvania Official Website,Pennsylvania government portal,,,USA,state
+https://www.ohio.gov,State of Ohio Official Website,Ohio government portal,,,USA,state
+https://www.michigan.gov,State of Michigan Official Website,Michigan government portal,,,USA,state
+https://www.georgia.gov,State of Georgia Official Website,Georgia government portal,,,USA,state
+https://www.nc.gov,State of North Carolina Official Website,North Carolina government portal,,,USA,state
+https://www.wa.gov,State of Washington Official Website,Washington government portal,,,USA,state
+https://www.az.gov,State of Arizona Official Website,Arizona government portal,,,USA,state
+https://www.mass.gov,Commonwealth of Massachusetts Official Website,Massachusetts government portal,,,USA,state
+https://www.in.gov,State of Indiana Official Website,Indiana government portal,,,USA,state
+https://www.virginia.gov,Commonwealth of Virginia Official Website,Virginia government portal,,,USA,state
+https://www.oregon.gov,State of Oregon Official Website,Oregon government portal,,,USA,state
+https://www.colorado.gov,State of Colorado Official Website,Colorado government portal,,,USA,state
+https://www.ok.gov,State of Oklahoma Official Website,Oklahoma government portal,,,USA,state
+https://www.mn.gov,State of Minnesota Official Website,Minnesota government portal,,,USA,state
+https://www.mo.gov,State of Missouri Official Website,Missouri government portal,,,USA,state
+https://www.wi.gov,State of Wisconsin Official Website,Wisconsin government portal,,,USA,state
+https://www.tn.gov,State of Tennessee Official Website,Tennessee government portal,,,USA,state
+https://www.md.gov,State of Maryland Official Website,Maryland government portal,,,USA,state
+https://www.sc.gov,State of South Carolina Official Website,South Carolina government portal,,,USA,state
+https://www.alabama.gov,State of Alabama Official Website,Alabama government portal,,,USA,state
+https://www.la.gov,State of Louisiana Official Website,Louisiana government portal,,,USA,state
+https://www.ct.gov,State of Connecticut Official Website,Connecticut government portal,,,USA,state
+https://www.dmv.ca.gov,California Department of Motor Vehicles,Driver licensing and vehicle registration,RoadTransport,,USA,state
+https://www.edd.ca.gov,California Employment Development Department,Unemployment and employment services,Employment,Labour,USA,state
+https://www.cdph.ca.gov,California Department of Public Health,Public health services,Health,,USA,state
+https://www.cde.ca.gov,California Department of Education,Education policy and funding,Education,,USA,state
+https://www.calepa.ca.gov,California Environmental Protection Agency,Environmental regulation,Environment,,USA,state
+https://www.parks.ca.gov,California State Parks,State park management,Tourism,Environment,USA,state
+https://dmv.ny.gov,New York Department of Motor Vehicles,Driver licensing and vehicle registration,RoadTransport,,USA,state
+https://www.health.ny.gov,New York State Department of Health,Public health services,Health,,USA,state
+https://www.nysed.gov,New York State Education Department,Education policy and funding,Education,,USA,state
+https://www.dec.ny.gov,New York State Department of Environmental Conservation,Environmental protection,Environment,,USA,state
+https://parks.ny.gov,New York State Parks,State park management,Tourism,Environment,USA,state
+https://www.txdmv.gov,Texas Department of Motor Vehicles,Vehicle registration and driver licensing,RoadTransport,,USA,state
+https://www.dshs.texas.gov,Texas Department of State Health Services,Public health services,Health,,USA,state
+https://tea.texas.gov,Texas Education Agency,Education policy and funding,Education,,USA,state
+https://www.tceq.texas.gov,Texas Commission on Environmental Quality,Environmental regulation,Environment,,USA,state
+https://tpwd.texas.gov,Texas Parks and Wildlife,Parks and wildlife management,Tourism,Environment,USA,state
+https://www.flhsmv.gov,Florida Department of Highway Safety and Motor Vehicles,Vehicle and driver services,RoadTransport,,USA,state
+https://www.floridahealth.gov,Florida Department of Health,Public health services,Health,,USA,state
+https://www.fldoe.org,Florida Department of Education,Education policy and funding,Education,,USA,state
+https://www.dep.state.fl.us,Florida Department of Environmental Protection,Environmental protection,Environment,,USA,state
+https://www.nyc.gov,City of New York Official Website,New York City government portal,Municipal,,USA,local
+https://www.chicago.gov,City of Chicago Official Website,Chicago government portal,Municipal,,USA,local
+https://www.lacity.gov,City of Los Angeles Official Website,Los Angeles government portal,Municipal,,USA,local
+https://www.houstontx.gov,City of Houston Official Website,Houston government portal,Municipal,,USA,local
+https://www.phoenix.gov,City of Phoenix Official Website,Phoenix government portal,Municipal,,USA,local
+https://www.sanantonio.gov,City of San Antonio Official Website,San Antonio government portal,Municipal,,USA,local
+https://www.dallascityhall.com,City of Dallas Official Website,Dallas government portal,Municipal,,USA,local
+https://www.sandiego.gov,City of San Diego Official Website,San Diego government portal,Municipal,,USA,local
+https://www.seattle.gov,City of Seattle Official Website,Seattle government portal,Municipal,,USA,local
+https://www.boston.gov,City of Boston Official Website,Boston government portal,Municipal,,USA,local
+https://www.sfgov.org,City and County of San Francisco Official Website,San Francisco government portal,Municipal,,USA,local
+https://www.dc.gov,District of Columbia Official Website,Washington DC government portal,Municipal,,USA,local
+https://www.denvergov.org,City and County of Denver Official Website,Denver government portal,Municipal,,USA,local
+https://www.federalregister.gov,Federal Register,Government regulations and notices,Legislature,,USA,federal
+https://www.govinfo.gov,GovInfo,Government information portal,IT,Legislature,USA,federal
+https://www.canada.ca,Government of Canada,Official Canadian government portal,IT,,Canada,federal
+https://www.international.gc.ca,Global Affairs Canada,Foreign affairs and diplomacy,ExternalAffairs,Trade,Canada,federal
+https://www.forces.gc.ca,National Defence and Canadian Armed Forces,National defence and military,Defence,,Canada,federal
+https://www.rcmp-grc.gc.ca,Royal Canadian Mounted Police,National police force,LawEnforcement,,Canada,federal
+https://www.cra-arc.gc.ca,Canada Revenue Agency,Tax collection and benefits,Revenue,Treasury,Canada,federal
+https://www.statcan.gc.ca,Statistics Canada,National statistical agency,Statistics,Census,Canada,federal
+https://www.canada.ca/immigration,Immigration Refugees and Citizenship Canada,Immigration and citizenship,Immigration,,Canada,federal
+https://www.canada.ca/transport,Transport Canada,Transportation safety and regulation,RoadTransport,Infrastructure,Canada,federal
+https://www.nrcan.gc.ca,Natural Resources Canada,Natural resources and energy,Energy,Environment,Canada,federal
+https://www.agr.gc.ca,Agriculture and Agri-Food Canada,Agriculture and food,Agriculture,FoodCivilSupplies,Canada,federal
+https://www.ec.gc.ca,Environment and Climate Change Canada,Environmental protection,Environment,,Canada,federal
+https://www.fin.gc.ca,Department of Finance Canada,Government financial management,Finance,Treasury,Canada,federal
+https://www.tbs-sct.gc.ca,Treasury Board of Canada Secretariat,Government spending oversight,Treasury,Finance,Canada,federal
+https://www.publicsafety.gc.ca,Public Safety Canada,National security and emergency management,LawEnforcement,,Canada,federal
+https://www.cbsa-asfc.gc.ca,Canada Border Services Agency,Border security and customs,Immigration,LawEnforcement,Canada,federal
+https://www.veterans.gc.ca,Veterans Affairs Canada,Veterans benefits and services,Health,SocialWelfare,Canada,federal
+https://www.ic.gc.ca,Innovation Science and Economic Development Canada,Economic development and innovation,Trade,IT,Canada,federal
+https://www.justice.gc.ca,Department of Justice Canada,Legal services and justice policy,Judiciary,LegalAffairs,Canada,federal
+https://www.rcaanc-cirnac.gc.ca,Crown-Indigenous Relations and Northern Affairs Canada,Indigenous relations,Interior,SocialWelfare,Canada,federal
+https://www.dfo-mpo.gc.ca,Fisheries and Oceans Canada,Fisheries and marine management,Agriculture,Environment,Canada,federal
+https://www.pc.gc.ca,Parks Canada,National parks and historic sites,Tourism,Environment,Canada,federal
+https://www.cfia-acia.gc.ca,Canadian Food Inspection Agency,Food safety inspection,Agriculture,FoodCivilSupplies,Canada,federal
+https://www.phac-aspc.gc.ca,Public Health Agency of Canada,Public health promotion,Health,,Canada,federal
+https://www.servicecanada.gc.ca,Service Canada,Government services delivery,Employment,SocialWelfare,Canada,federal
+https://www.canada.ca/culture,Canadian Heritage,Culture and arts funding,Culture,Sports,Canada,federal
+https://www.esdc.gc.ca,Employment and Social Development Canada,Employment and social programs,Employment,SocialWelfare,Canada,federal
+https://www.infc.gc.ca,Infrastructure Canada,Infrastructure funding,Infrastructure,UrbanDevelopment,Canada,federal
+https://www.pspc-spc.gc.ca,Public Services and Procurement Canada,Government procurement and property,PublicWorks,Finance,Canada,federal
+https://www.pm.gc.ca,Prime Minister of Canada,Prime Minister office,Legislature,,Canada,federal
+https://www.canada.ca/jobs,Job Bank Canada,Job search and employment,Employment,Labour,Canada,federal
+https://www.canada.ca/benefits,Canada Benefits,Government benefits finder,SocialWelfare,,Canada,federal
+https://www.canada.ca/passport,Passport Canada,Passport applications,Immigration,ExternalAffairs,Canada,federal
+https://www.cbc.ca,Canadian Broadcasting Corporation,National public broadcaster,Culture,IT,Canada,semi_government
+https://www.viarail.ca,VIA Rail Canada,National passenger rail service,Railways,Tourism,Canada,semi_government
+https://www.canadapost.ca,Canada Post,Postal service,Postal,,Canada,semi_government
+https://www.navcanada.ca,NAV CANADA,Civil air navigation,Aviation,Infrastructure,Canada,semi_government
+https://www.cmhc.ca,Canada Mortgage and Housing Corporation,Housing finance and policy,Housing,Banking,Canada,semi_government
+https://www.bdc.ca,Business Development Bank of Canada,Business lending and support,Banking,Trade,Canada,semi_government
+https://www.edc.ca,Export Development Canada,Export financing,Trade,Finance,Canada,semi_government
+https://www.bankofcanada.ca,Bank of Canada,Central banking,Banking,Finance,Canada,federal
+https://www.cdic.ca,Canada Deposit Insurance Corporation,Deposit insurance,Banking,Finance,Canada,semi_government
+https://www.crtc.gc.ca,Canadian Radio-television and Telecommunications Commission,Media and telecom regulation,Telecom,Culture,Canada,regulatory
+https://www.cer-rec.gc.ca,Canada Energy Regulator,Energy pipeline regulation,Energy,Environment,Canada,regulatory
+https://www.cnsc-ccsn.gc.ca,Canadian Nuclear Safety Commission,Nuclear safety regulation,Energy,Science,Canada,regulatory
+https://www.competitionbureau.gc.ca,Competition Bureau Canada,Competition law enforcement,ConsumerAffairs,Trade,Canada,regulatory
+https://www.priv.gc.ca,Office of the Privacy Commissioner of Canada,Privacy rights enforcement,LegalAffairs,IT,Canada,independent
+https://www.oag-bvg.gc.ca,Office of the Auditor General of Canada,Government auditing,Finance,Treasury,Canada,independent
+https://www.lac-bac.gc.ca,Library and Archives Canada,National archives and library,Culture,Education,Canada,federal
+https://www.nfb.ca,National Film Board of Canada,Canadian film production,Culture,IT,Canada,semi_government
+https://www.ontario.ca,Government of Ontario,Ontario government portal,,,Canada,state
+https://www.gov.bc.ca,Government of British Columbia,BC government portal,,,Canada,state
+https://www.quebec.ca,Gouvernement du Quebec,Quebec government portal,,,Canada,state
+https://www.alberta.ca,Government of Alberta,Alberta government portal,,,Canada,state
+https://www.gov.mb.ca,Government of Manitoba,Manitoba government portal,,,Canada,state
+https://www.gov.sk.ca,Government of Saskatchewan,Saskatchewan government portal,,,Canada,state
+https://www.novascotia.ca,Government of Nova Scotia,Nova Scotia government portal,,,Canada,state
+https://www.gnb.ca,Government of New Brunswick,New Brunswick government portal,,,Canada,state
+https://www.gov.nl.ca,Government of Newfoundland and Labrador,NL government portal,,,Canada,state
+https://www.princeedwardisland.ca,Government of Prince Edward Island,PEI government portal,,,Canada,state
+https://www.gov.nu.ca,Government of Nunavut,Nunavut government portal,,,Canada,state
+https://www.gov.nt.ca,Government of Northwest Territories,NWT government portal,,,Canada,state
+https://www.yukon.ca,Government of Yukon,Yukon government portal,,,Canada,state
+https://www.toronto.ca,City of Toronto Official Website,Toronto government portal,Municipal,,Canada,local
+https://vancouver.ca,City of Vancouver Official Website,Vancouver government portal,Municipal,,Canada,local
+https://montreal.ca,Ville de Montreal Official Website,Montreal government portal,Municipal,,Canada,local
+https://www.calgary.ca,City of Calgary Official Website,Calgary government portal,Municipal,,Canada,local
+https://www.edmonton.ca,City of Edmonton Official Website,Edmonton government portal,Municipal,,Canada,local
+https://ottawa.ca,City of Ottawa Official Website,Ottawa government portal,Municipal,,Canada,local
+https://www.winnipeg.ca,City of Winnipeg Official Website,Winnipeg government portal,Municipal,,Canada,local
+https://www.hamilton.ca,City of Hamilton Official Website,Hamilton government portal,Municipal,,Canada,local
+https://www.halifax.ca,Halifax Regional Municipality,Halifax government portal,Municipal,,Canada,local
+https://www.mississauga.ca,City of Mississauga Official Website,Mississauga government portal,Municipal,,Canada,local
+https://www.brampton.ca,City of Brampton Official Website,Brampton government portal,Municipal,,Canada,local
+https://www.london.ca,City of London Ontario Official Website,London Ontario government portal,Municipal,,Canada,local
+https://www.quebeccity.ca,Ville de Quebec Official Website,Quebec City government portal,Municipal,,Canada,local
+https://www.regina.ca,City of Regina Official Website,Regina government portal,Municipal,,Canada,local
+https://www.saskatoon.ca,City of Saskatoon Official Website,Saskatoon government portal,Municipal,,Canada,local
+https://www.health.alberta.ca,Alberta Health,Health services,Health,,Canada,state
+https://www.bchousing.org,BC Housing,Housing services,Housing,,Canada,state
+https://www2.gov.bc.ca,BC Government Services,BC government services portal,IT,,Canada,state
+https://www.canada.ca/en/employment-social-development/programs/ei,Employment Insurance Canada,EI benefits,Employment,SocialWelfare,Canada,federal
+https://www.canada.ca/en/employment-social-development/programs/cpp,Canada Pension Plan,Retirement pension,SocialWelfare,Finance,Canada,federal
+https://www.canada.ca/en/immigration-refugees-citizenship,Immigration Refugees Citizenship Canada,Immigration and citizenship,Immigration,,Canada,federal
+https://ec.europa.eu,European Commission,Executive branch of the European Union,Legislature,Infrastructure,EuropeanUnion,supranational
+https://consilium.europa.eu,Council of the European Union,EU decision-making body,Legislature,ExternalAffairs,EuropeanUnion,supranational
+https://europarl.europa.eu,European Parliament,EU directly elected parliamentary institution,Legislature,Legislature,EuropeanUnion,supranational
+https://curia.europa.eu,Court of Justice of the European Union,EU judicial institution,Judiciary,LegalAffairs,EuropeanUnion,supranational
+https://eca.europa.eu,European Court of Auditors,EU external auditor,Finance,Treasury,EuropeanUnion,supranational
+https://ecb.europa.eu,European Central Bank,Central bank for the euro,Finance,Banking,EuropeanUnion,supranational
+https://eib.org,European Investment Bank,EU climate bank,Finance,Banking,EuropeanUnion,supranational
+https://esm.europa.eu,European Stability Mechanism,Crisis resolution mechanism for euro area,Finance,Treasury,EuropeanUnion,supranational
+https://ema.europa.eu,European Medicines Agency,EU agency for medicines,Health,Science,EuropeanUnion,supranational
+https://echa.europa.eu,European Chemicals Agency,EU agency for chemical safety,Environment,Health,EuropeanUnion,supranational
+https://europol.europa.eu,European Union Agency for Law Enforcement Cooperation,EU law enforcement agency,LawEnforcement,Intelligence,EuropeanUnion,supranational
+https://frontex.europa.eu,European Border and Coast Guard Agency,EU border management agency,Immigration,LawEnforcement,EuropeanUnion,supranational
+https://euipo.europa.eu,European Union Intellectual Property Office,EU IP rights agency,Trade,LegalAffairs,EuropeanUnion,supranational
+https://efsa.europa.eu,European Food Safety Authority,EU agency for food safety,FoodCivilSupplies,Health,EuropeanUnion,supranational
+https://eea.europa.eu,European Environment Agency,EU environment information agency,Environment,Science,EuropeanUnion,supranational
+https://easa.europa.eu,European Union Aviation Safety Agency,EU aviation safety regulator,Aviation,Infrastructure,EuropeanUnion,supranational
+https://emsa.europa.eu,European Maritime Safety Agency,EU maritime safety agency,Maritime,Transport,EuropeanUnion,supranational
+https://eu-lex.europa.eu,EU Law Database,Official EU legal database,LegalAffairs,Legislature,EuropeanUnion,supranational
+https://eurostat.ec.europa.eu,EU Statistical Office,EU statistics provider,Statistics,Finance,EuropeanUnion,supranational
+https://eeas.europa.eu,European External Action Service,EU diplomatic service,ExternalAffairs,Defence,EuropeanUnion,supranational
+https://era.europa.eu,European Union Agency for Railways,EU railway authority,Railways,Transport,EuropeanUnion,supranational
+https://berec.europa.eu,Body of European Regulators for Electronic Communications,EU telecom regulator,Telecom,IT,EuropeanUnion,supranational
+https://enisa.europa.eu,EU Agency for Cybersecurity,EU cybersecurity agency,IT,Defence,EuropeanUnion,supranational
+https://gouvernement.fr,Government of France,French national government portal,Legislature,Infrastructure,France,national
+https://service-public.fr,French Public Services Portal,Official French administration portal,Infrastructure,SocialWelfare,France,national
+https://education.gouv.fr,French Ministry of Education,National education ministry,Education,Science,France,national
+https://sante.gouv.fr,French Ministry of Health,National health ministry,Health,SocialWelfare,France,national
+https://economie.gouv.fr,French Ministry of Economy,National economy and finance ministry,Economy,Finance,France,national
+https://defense.gouv.fr,French Ministry of Defence,National defence ministry,Defence,Aviation,France,national
+https://interieur.gouv.fr,French Ministry of Interior,Interior ministry for internal affairs,Interior,LawEnforcement,France,national
+https://justice.gouv.fr,French Ministry of Justice,National justice ministry,Judiciary,LegalAffairs,France,national
+https://ecologie.gouv.fr,French Ministry of Ecological Transition,Environment and sustainable development ministry,Environment,Energy,France,national
+https://culture.gouv.fr,French Ministry of Culture,National culture ministry,Culture,Culture,France,national
+https://agriculture.gouv.fr,French Ministry of Agriculture,National agriculture ministry,Agriculture,FoodCivilSupplies,France,national
+https://travail.gouv.fr,French Ministry of Labour,Labour and employment ministry,Labour,Employment,France,national
+https://transports.gouv.fr,French Ministry of Transport,National transport ministry,RoadTransport,Railways,France,national
+https://bundesregierung.de,German Federal Government,German national government portal,Legislature,Infrastructure,Germany,national
+https://bundestag.de,German Federal Parliament,German national parliament,Legislature,Legislature,Germany,national
+https://bundesrat.de,German Federal Council,German upper house of parliament,Legislature,Legislature,Germany,national
+https://bmi.bund.de,German Federal Ministry of Interior,Interior ministry,Interior,LawEnforcement,Germany,national
+https://bmvg.de,German Federal Ministry of Defence,Defence ministry,Defence,Aviation,Germany,national
+https://auswaertiges-amt.de,German Federal Foreign Office,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Germany,national
+https://bmbf.de,German Federal Ministry of Education and Research,Education and research ministry,Education,Science,Germany,national
+https://bmwi.de,German Federal Ministry for Economic Affairs,Economic affairs ministry,Finance,Trade,Germany,national
+https://bmg.bund.de,German Federal Ministry of Health,Health ministry,Health,SocialWelfare,Germany,national
+https://bmuv.de,German Federal Ministry for Environment,Environment ministry,Environment,Energy,Germany,national
+https://bmas.bund.de,German Federal Ministry of Labour and Social Affairs,Labour and social affairs,Labour,SocialWelfare,Germany,national
+https://bmel.de,German Federal Ministry of Food and Agriculture,Food and agriculture ministry,Agriculture,FoodCivilSupplies,Germany,national
+https://bmvi.bund.de,German Federal Ministry of Transport,Transport and digital infrastructure,Transport,Infrastructure,Germany,national
+https://governo.it,Italian Government,Italian government presidency portal,Legislature,Infrastructure,Italy,national
+https://camera.it,Italian Chamber of Deputies,Lower house of Italian parliament,Legislature,Legislature,Italy,national
+https://senato.it,Italian Senate,Upper house of Italian parliament,Legislature,Legislature,Italy,national
+https://giustizia.it,Italian Ministry of Justice,Justice ministry,Judiciary,LegalAffairs,Italy,national
+https://difesa.it,Italian Ministry of Defence,Defence ministry,Defence,Aviation,Italy,national
+https://istruzione.it,Italian Ministry of Education,Education ministry,Education,Science,Italy,national
+https://salute.gov.it,Italian Ministry of Health,Health ministry,Health,SocialWelfare,Italy,national
+https://interno.gov.it,Italian Ministry of Interior,Interior ministry,Interior,LawEnforcement,Italy,national
+https://mef.gov.it,Italian Ministry of Economy and Finance,Economy and finance ministry,Economy,Finance,Italy,national
+https://politicheagricole.gov.it,Italian Ministry of Agriculture,Agriculture ministry,Agriculture,FoodCivilSupplies,Italy,national
+https://beniculturali.it,Italian Ministry of Culture,Culture ministry,Culture,Culture,Italy,national
+https://mit.gov.it,Italian Ministry of Transport,Transport ministry,RoadTransport,Railways,Italy,national
+https://mise.gov.it,Italian Ministry of Economic Development,Economic development ministry,Development,Trade,Italy,national
+https://lamoncloa.gob.es,Government of Spain,Spanish government presidency portal,Legislature,Infrastructure,Spain,national
+https://mjusticia.gob.es,Spanish Ministry of Justice,Justice ministry,Judiciary,LegalAffairs,Spain,national
+https://educacion.gob.es,Spanish Ministry of Education,Education ministry,Education,Education,Spain,national
+https://sanidad.gob.es,Spanish Ministry of Health,Health ministry,Health,SocialWelfare,Spain,national
+https://defensa.gob.es,Spanish Ministry of Defence,Defence ministry,Defence,Aviation,Spain,national
+https://interior.gob.es,Spanish Ministry of Interior,Interior ministry,Interior,LawEnforcement,Spain,national
+https://miteco.gob.es,Spanish Ministry for Ecological Transition,Environment and energy ministry,Environment,Energy,Spain,national
+https://mites.gob.es,Spanish Ministry of Labour,Labour ministry,Labour,Employment,Spain,national
+https://fomento.gob.es,Spanish Ministry of Transport,Transport and urban agenda,RoadTransport,Infrastructure,Spain,national
+https://exteriores.gob.es,Spanish Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Spain,national
+https://hacienda.gob.es,Spanish Ministry of Finance,Finance ministry,Finance,Treasury,Spain,national
+https://government.nl,Government of the Netherlands,Dutch national government portal,Legislature,Infrastructure,Netherlands,national
+https://rijksoverheid.nl,Netherlands Central Government,Cental Dutch government information,Legislature,Infrastructure,Netherlands,national
+https://regeringen.se,Government of Sweden,Swedish government portal,Legislature,Infrastructure,Sweden,national
+https://riksdagen.se,Swedish Parliament,Swedish national parliament,Legislature,Legislature,Sweden,national
+https://admin.ch,Swiss Federal Administration,Swiss government portal,Legislature,Infrastructure,Switzerland,national
+https://parlament.ch,Swiss Parliament,Swiss federal parliament,Legislature,Legislature,Switzerland,national
+https://bk.admin.ch,Swiss Federal Chancellery,Swiss chancellery,Legislature,Infrastructure,Switzerland,national
+https://eda.admin.ch,Swiss Federal Department of Foreign Affairs,Foreign affairs department,ExternalAffairs,ExternalAffairs,Switzerland,national
+https://ejpd.admin.ch,Swiss Federal Department of Justice,Justice and police department,Judiciary,LawEnforcement,Switzerland,national
+https://vbs.admin.ch,Swiss Federal Department of Defence,Defence department,Defence,Aviation,Switzerland,national
+https://regjeringen.no,Government of Norway,Norwegian government portal,Legislature,Infrastructure,Norway,national
+https://stortinget.no,Parliament of Norway,Norwegian national parliament,Legislature,Legislature,Norway,national
+https://regeringen.dk,Government of Denmark,Danish government portal,Legislature,Infrastructure,Denmark,national
+https://ft.dk,Folketinget,Danish national parliament,Legislature,Legislature,Denmark,national
+https://valtioneuvosto.fi,Finnish Government,Finnish government portal,Legislature,Infrastructure,Finland,national
+https://eduskunta.fi,Parliament of Finland,Finnish national parliament,Legislature,Legislature,Finland,national
+https://un.org,United Nations,International organization portal,Development,ExternalAffairs,International,international
+https://unep.org,UN Environment Programme,UN environmental agency,Environment,Science,International,international
+https://undp.org,UN Development Programme,UN development agency,Development,SocialWelfare,International,international
+https://unesco.org,UNESCO,UN educational scientific and cultural organization,Education,Culture,International,international
+https://unicef.org,UNICEF,UN childrens fund,SocialWelfare,Health,International,international
+https://who.int,World Health Organization,UN health agency,Health,Science,International,international
+https://wipo.int,World Intellectual Property Organization,UN IP agency,Trade,LegalAffairs,International,international
+https://upu.int,Universal Postal Union,UN postal agency,Postal,Infrastructure,International,international
+https://imo.org,International Maritime Organization,UN maritime agency,Maritime,Transport,International,international
+https://icao.int,International Civil Aviation Organization,UN aviation agency,Aviation,Transport,International,international
+https://unido.org,UN Industrial Development Organization,UN industrial development agency,Development,Trade,International,international
+https://iaea.org,International Atomic Energy Agency,UN nuclear energy agency,Energy,Science,International,international
+https://fao.org,Food and Agriculture Organization,UN food and agriculture agency,Agriculture,FoodCivilSupplies,International,international
+https://ifad.org,International Fund for Agricultural Development,UN agricultural development fund,Agriculture,Development,International,international
+https://ilo.org,International Labour Organization,UN labour agency,Labour,Employment,International,international
+https://worldbank.org,World Bank Group,International financial institution,Finance,Development,International,international
+https://imf.org,International Monetary Fund,International financial institution,Finance,Banking,International,international
+https://wto.org,World Trade Organization,International trade organization,Trade,Development,International,international
+https://oecd.org,Organisation for Economic Co-operation and Development,International economic organization,Economy,Development,International,international
+https://nato.int,North Atlantic Treaty Organization,Military alliance,Defence,ExternalAffairs,International,international
+https://osce.org,Organization for Security and Co-operation in Europe,European security organization,ExternalAffairs,LawEnforcement,International,international
+https://coe.int,Council of Europe,European human rights organization,HumanRights,LegalAffairs,International,international
+https://echr.coe.int,European Court of Human Rights,International human rights court,Judiciary,HumanRights,International,international
+https://icrc.org,International Committee of the Red Cross,International humanitarian organization,HumanRights,SocialWelfare,International,international
+https://ifrc.org,International Federation of Red Cross and Red Crescent Societies,International humanitarian network,SocialWelfare,Health,International,international
+https://interpol.int,International Criminal Police Organization,International police cooperation agency,LawEnforcement,Intelligence,International,international
+https://opec.org,Organization of the Petroleum Exporting Countries,International oil cartel,Energy,Trade,International,international
+https://kantei.go.jp,Prime Minister of Japan and Cabinet,Japanese government executive portal,Legislature,Infrastructure,Japan,national
+https://cas.go.jp,Japanese Cabinet Secretariat,Cabinet secretariat coordinating policy,Legislature,Infrastructure,Japan,national
+https://mofa.go.jp,Japanese Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Japan,national
+https://mod.go.jp,Japanese Ministry of Defence,Defence ministry,Defence,Aviation,Japan,national
+https://mext.go.jp,Japanese Ministry of Education Sports Science Technology,Education and science ministry,Education,Science,Japan,national
+https://mhlw.go.jp,Japanese Ministry of Health Labour and Welfare,Health labour and welfare ministry,Health,Labour,Japan,national
+https://meti.go.jp,Japanese Ministry of Economy Trade and Industry,Economy trade and industry ministry,Economy,Trade,Japan,national
+https://mlit.go.jp,Japanese Ministry of Land Infrastructure Transport and Tourism,Infrastructure transport tourism ministry,Infrastructure,RoadTransport,Japan,national
+https://moj.go.jp,Japanese Ministry of Justice,Justice ministry,Judiciary,LegalAffairs,Japan,national
+https://npa.go.jp,Japanese National Police Agency,National police agency,LawEnforcement,Interior,Japan,national
+https://maff.go.jp,Japanese Ministry of Agriculture Forestry and Fisheries,Agriculture forestry fisheries ministry,Agriculture,FoodCivilSupplies,Japan,national
+https://env.go.jp,Japanese Ministry of Environment,Environment ministry,Environment,Energy,Japan,national
+https://mof.go.jp,Japanese Ministry of Finance,Finance ministry,Finance,Treasury,Japan,national
+https://soumu.go.jp,Japanese Ministry of Internal Affairs and Communications,Internal affairs and communications ministry,IT,Telecom,Japan,national
+https://courts.go.jp,Japanese Courts,Japanese judicial system portal,Judiciary,LegalAffairs,Japan,national
+https://www.kantei.go.jp,Japanese Prime Minister Office,PM office Japan,Legislature,Infrastructure,Japan,national
+https://gov.cn,Chinese Government,Chinese central government portal,Legislature,Infrastructure,China,national
+https://npc.gov.cn,National Peoples Congress,Chinese national legislature,Legislature,Legislature,China,national
+https://mod.gov.cn,Chinese Ministry of Defence,Defence ministry,Defence,Aviation,China,national
+https://mfa.gov.cn,Chinese Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,China,national
+https://moe.gov.cn,Chinese Ministry of Education,Education ministry,Education,Science,China,national
+https://moh.gov.cn,Chinese Ministry of Health,Health ministry,Health,SocialWelfare,China,national
+https://mps.gov.cn,Chinese Ministry of Public Security,Public security ministry,LawEnforcement,Interior,China,national
+https://mof.gov.cn,Chinese Ministry of Finance,Finance ministry,Finance,Treasury,China,national
+https://mofcom.gov.cn,Chinese Ministry of Commerce,Commerce ministry,Trade,Economy,China,national
+https://miit.gov.cn,Chinese Ministry of Industry and Information Technology,Industry and IT ministry,IT,Industry,China,national
+https://mohurd.gov.cn,Chinese Ministry of Housing and Urban-Rural Development,Housing and urban development ministry,Housing,UrbanDevelopment,China,national
+https://mot.gov.cn,Chinese Ministry of Transport,Transport ministry,RoadTransport,Railways,China,national
+https://court.gov.cn,Chinese Supreme Peoples Court,Supreme court,Judiciary,LegalAffairs,China,national
+https://korea.go.kr,Republic of Korea Government Portal,South Korean government portal,Legislature,Infrastructure,SouthKorea,national
+https://moef.go.kr,South Korean Ministry of Economy and Finance,Economy and finance ministry,Finance,Economy,SouthKorea,national
+https://msit.go.kr,South Korean Ministry of Science and ICT,Science and ICT ministry,Science,IT,SouthKorea,national
+https://mofa.go.kr,South Korean Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,SouthKorea,national
+https://mnd.go.kr,South Korean Ministry of National Defence,Defence ministry,Defence,Aviation,SouthKorea,national
+https://moe.go.kr,South Korean Ministry of Education,Education ministry,Education,Science,SouthKorea,national
+https://moel.go.kr,South Korean Ministry of Employment and Labour,Employment and labour ministry,Labour,Employment,SouthKorea,national
+https://me.go.kr,South Korean Ministry of Environment,Environment ministry,Environment,Energy,SouthKorea,national
+https://mafra.go.kr,South Korean Ministry of Agriculture Food and Rural Affairs,Agriculture ministry,Agriculture,FoodCivilSupplies,SouthKorea,national
+https://molit.go.kr,South Korean Ministry of Land Infrastructure and Transport,Infrastructure ministry,Infrastructure,RoadTransport,SouthKorea,national
+https://www.moj.go.kr,South Korean Ministry of Justice,Justice ministry,Judiciary,LegalAffairs,SouthKorea,national
+https://scourt.go.kr,South Korean Supreme Court,Supreme court,Judiciary,LegalAffairs,SouthKorea,national
+https://nps.go.kr,South Korean National Police Agency,National police agency,LawEnforcement,Interior,SouthKorea,national
+https://u.ae,UAE Government Portal,United Arab Emirates government portal,Legislature,Infrastructure,UAE,national
+https://mofaic.gov.ae,UAE Ministry of Foreign Affairs and International Cooperation,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,UAE,national
+https://mohap.gov.ae,UAE Ministry of Health,Health ministry,Health,SocialWelfare,UAE,national
+https://moe.gov.ae,UAE Ministry of Education,Education ministry,Education,Science,UAE,national
+https://saudi.gov.sa,Saudi Government Portal,Saudi Arabia national government portal,Legislature,Infrastructure,SaudiArabia,national
+https://my.gov.sa,Saudi Digital Government,Saudi digital government services,IT,Infrastructure,SaudiArabia,national
+https://moi.gov.sa,Saudi Ministry of Interior,Interior ministry,Interior,LawEnforcement,SaudiArabia,national
+https://mof.gov.sa,Saudi Ministry of Finance,Finance ministry,Finance,Treasury,SaudiArabia,national
+https://moh.gov.sa,Saudi Ministry of Health,Health ministry,Health,SocialWelfare,SaudiArabia,national
+https://malaysia.gov.my,Malaysia Government Portal,Malaysian national government portal,Legislature,Infrastructure,Malaysia,national
+https://moe.gov.my,Malaysian Ministry of Education,Education ministry,Education,Science,Malaysia,national
+https://moh.gov.my,Malaysian Ministry of Health,Health ministry,Health,SocialWelfare,Malaysia,national
+https://mof.gov.my,Malaysian Ministry of Finance,Finance ministry,Finance,Treasury,Malaysia,national
+https://indonesia.go.id,Indonesia Government Portal,Indonesian national government portal,Legislature,Infrastructure,Indonesia,national
+https://kemdikbud.go.id,Indonesian Ministry of Education Culture Research Technology,Education and culture ministry,Education,Culture,Indonesia,national
+https://kemkes.go.id,Indonesian Ministry of Health,Health ministry,Health,SocialWelfare,Indonesia,national
+https://kemlu.go.id,Indonesian Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Indonesia,national
+https://kemhan.go.id,Indonesian Ministry of Defence,Defence ministry,Defence,Aviation,Indonesia,national
+https://thaigov.go.th,Thailand Government Portal,Thai national government portal,Legislature,Infrastructure,Thailand,national
+https://moe.go.th,Thailand Ministry of Education,Education ministry,Education,Science,Thailand,national
+https://moh.go.th,Thailand Ministry of Health,Health ministry,Health,SocialWelfare,Thailand,national
+https://mfa.go.th,Thailand Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Thailand,national
+https://mod.go.th,Thailand Ministry of Defence,Defence ministry,Defence,Aviation,Thailand,national
+https://bangladesh.gov.bd,Bangladesh Government Portal,Bangladeshi national government portal,Legislature,Infrastructure,Bangladesh,national
+https://moedu.gov.bd,Bangladesh Ministry of Education,Education ministry,Education,Science,Bangladesh,national
+https://mohfw.gov.bd,Bangladesh Ministry of Health,Health ministry,Health,SocialWelfare,Bangladesh,national
+https://mof.gov.bd,Bangladesh Ministry of Finance,Finance ministry,Finance,Treasury,Bangladesh,national
+https://pakistan.gov.pk,Pakistan Government Portal,Pakistani national government portal,Legislature,Infrastructure,Pakistan,national
+https://mod.gov.pk,Pakistan Ministry of Defence,Defence ministry,Defence,Aviation,Pakistan,national
+https://mofa.gov.pk,Pakistan Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Pakistan,national
+https://moh.gov.pk,Pakistan Ministry of Health,Health ministry,Health,SocialWelfare,Pakistan,national
+https://gov.lk,Sri Lanka Government Portal,Sri Lankan national government portal,Legislature,Infrastructure,SriLanka,national
+https://education.gov.lk,Sri Lanka Ministry of Education,Education ministry,Education,Science,SriLanka,national
+https://health.gov.lk,Sri Lanka Ministry of Health,Health ministry,Health,SocialWelfare,SriLanka,national
+https://nepal.gov.np,Nepal Government Portal,Nepali national government portal,Legislature,Infrastructure,Nepal,national
+https://opmcm.gov.np,Nepal Office of Prime Minister and Council of Ministers,PM and cabinet office,Legislature,Infrastructure,Nepal,national
+https://gov.ph,Philippines Government Portal,Philippine national government portal,Legislature,Infrastructure,Philippines,national
+https://deped.gov.ph,Philippines Department of Education,Education department,Education,Science,Philippines,national
+https://doh.gov.ph,Philippines Department of Health,Health department,Health,SocialWelfare,Philippines,national
+https://dnd.gov.ph,Philippines Department of National Defence,Defence department,Defence,Aviation,Philippines,national
+https://gov.br,Brazil Government Portal,Brazilian national government portal,Legislature,Infrastructure,Brazil,national
+https://planalto.gov.br,Brazil Presidency,Brazilian presidency portal,Legislature,Legislature,Brazil,national
+https://mj.gov.br,Brazil Ministry of Justice,Justice ministry,Judiciary,LegalAffairs,Brazil,national
+https://defesa.gov.br,Brazil Ministry of Defence,Defence ministry,Defence,Aviation,Brazil,national
+https://saude.gov.br,Brazil Ministry of Health,Health ministry,Health,SocialWelfare,Brazil,national
+https://mec.gov.br,Brazil Ministry of Education,Education ministry,Education,Science,Brazil,national
+https://mre.gov.br,Brazil Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Brazil,national
+https://www.gov.br/fazenda,Brazil Ministry of Finance,Finance ministry,Finance,Treasury,Brazil,national
+https://gob.mx,Mexico Government Portal,Mexican national government portal,Legislature,Infrastructure,Mexico,national
+https://presidencia.gob.mx,Mexico Presidency,Presidency portal,Legislature,Legislature,Mexico,national
+https://sre.gob.mx,Mexico Ministry of Foreign Affairs,Foreign affairs ministry,ExternalAffairs,ExternalAffairs,Mexico,national
+https://sedena.gob.mx,Mexico Ministry of Defence,Defence ministry,Defence,Aviation,Mexico,national
+https://salud.gob.mx,Mexico Ministry of Health,Health ministry,Health,SocialWelfare,Mexico,national
+https://sep.gob.mx,Mexico Ministry of Education,Education ministry,Education,Science,Mexico,national
+https://argentina.gob.ar,Argentina Government Portal,Argentine national government portal,Legislature,Infrastructure,Argentina,national
+https://gov.za,South Africa Government Portal,South African national government portal,Legislature,Infrastructure,SouthAfrica,national
+https://parliament.gov.za,Parliament of South Africa,South African parliament,Legislature,Legislature,SouthAfrica,national
+https://justice.gov.za,South Africa Department of Justice,Justice department,Judiciary,LegalAffairs,SouthAfrica,national
+https://education.gov.za,South Africa Department of Basic Education,Education department,Education,Science,SouthAfrica,national
+https://health.gov.za,South Africa Department of Health,Health department,Health,SocialWelfare,SouthAfrica,national
+https://nigeria.gov.ng,Nigeria Government Portal,Nigerian national government portal,Legislature,Infrastructure,Nigeria,national
+https://nass.gov.ng,National Assembly of Nigeria,Nigerian national assembly,Legislature,Legislature,Nigeria,national
+https://justice.gov.ng,Nigeria Ministry of Justice,Justice ministry,Judiciary,LegalAffairs,Nigeria,national
+https://education.gov.ng,Nigeria Federal Ministry of Education,Education ministry,Education,Science,Nigeria,national
+https://kenya.go.ke,Kenya Government Portal,Kenyan national government portal,Legislature,Infrastructure,Kenya,national
+https://parliament.go.ke,Parliament of Kenya,Kenyan parliament,Legislature,Legislature,Kenya,national
+https://education.go.ke,Kenya Ministry of Education,Education ministry,Education,Science,Kenya,national
+https://health.go.ke,Kenya Ministry of Health,Health ministry,Health,SocialWelfare,Kenya,national
+https://ghana.gov.gh,Ghana Government Portal,Ghanaian national government portal,Legislature,Infrastructure,Ghana,national
+https://gov.rw,Rwanda Government Portal,Rwandan national government portal,Legislature,Infrastructure,Rwanda,national
+https://ethiopia.gov.et,Ethiopia Government Portal,Ethiopian national government portal,Legislature,Infrastructure,Ethiopia,national
+https://unhcr.org,UN Refugee Agency,Global refugee protection agency,HumanRights,SocialWelfare,International,international
+https://unodc.org,UN Office on Drugs and Crime,UN drug and crime agency,LawEnforcement,Intelligence,International,international
+https://www.ohchr.org,UN Human Rights Office,UN human rights agency,HumanRights,LegalAffairs,International,international
+https://wmo.int,World Meteorological Organization,UN weather agency,Environment,Science,International,international
+https://www.unwto.org,UN World Tourism Organization,UN tourism agency,Tourism,Culture,International,international
+https://g20.org,Group of Twenty,International economic forum,Finance,Economy,International,international
+https://www.icj-cij.org,International Court of Justice,UN principal judicial organ,Judiciary,LegalAffairs,International,international
+https://www.icc-cpi.int,International Criminal Court,International criminal court,Judiciary,LegalAffairs,International,international
+https://www.oas.org,Organization of American States,Regional human rights and development organization,Development,ExternalAffairs,International,international
+https://au.int,African Union,Continental organization for Africa,Development,ExternalAffairs,International,international
+https://asean.org,Association of Southeast Asian Nations,Regional organization for Southeast Asia,Development,Trade,International,international
+https://www.adb.org,Asian Development Bank,Regional development bank,Finance,Development,International,international
+https://www.iadb.org,Inter-American Development Bank,Regional development bank for Americas,Finance,Development,International,international
+https://www.afdb.org,African Development Bank,Regional development bank for Africa,Finance,Development,International,international
+https://www.ebrd.com,European Bank for Reconstruction and Development,Regional development bank for Europe,Finance,Development,International,international
+https://www.unhabitat.org,UN Human Settlements Programme,UN urban development agency,Housing,UrbanDevelopment,International,international
+https://www.unwomen.org,UN Entity for Gender Equality,Womens empowerment agency,SocialWelfare,HumanRights,International,international
+https://www.wfp.org,World Food Programme,UN food assistance agency,FoodCivilSupplies,SocialWelfare,International,international
+https://www.unitar.org,UN Institute for Training and Research,UN training and research agency,Education,Development,International,international
+https://www.itu.int,International Telecommunication Union,UN ICT agency,IT,Telecom,International,international
+https://www.unops.org,UN Office for Project Services,UN project services agency,Infrastructure,Development,International,international
+https://www.unrwa.org,UN Relief and Works Agency,UN Palestinian refugee agency,SocialWelfare,HumanRights,International,international
+https://www.unfpa.org,UN Population Fund,UN sexual and reproductive health agency,Health,SocialWelfare,International,international
+https://www.unece.org,UN Economic Commission for Europe,UN regional economic commission,Economy,Development,International,international
+https://www.unescap.org,UN Economic and Social Commission for Asia and the Pacific,UN regional commission for Asia,Development,Economy,International,international
+https://www.unescwa.org,UN Economic and Social Commission for Western Asia,UN regional commission for West Asia,Development,Economy,International,international
+https://www.uneca.org,UN Economic Commission for Africa,UN regional commission for Africa,Development,Economy,International,international
+https://www.fatf-gafi.org,Financial Action Task Force,Global money laundering watchdog,Finance,Treasury,International,international
+https://www.gavi.org,Gavi the Vaccine Alliance,Global vaccine access alliance,Health,SocialWelfare,International,international
+https://www.theglobalfund.org,Global Fund to Fight AIDS TB and Malaria,Global health financing organization,Health,SocialWelfare,International,international
+https://www.unccd.int,UN Convention to Combat Desertification,UN desertification convention,Environment,Agriculture,International,international
+https://www.unfccc.int,UN Framework Convention on Climate Change,UN climate change convention,Environment,Energy,International,international
+https://www.ipcc.ch,Intergovernmental Panel on Climate Change,UN climate science body,Environment,Science,International,international
+https://www.iucn.org,International Union for Conservation of Nature,Global conservation organization,Environment,Science,International,international
+https://www.cbd.int,Convention on Biological Diversity,UN biodiversity convention,Environment,Agriculture,International,international

@@ -1,0 +1,234 @@
+url,title,description,primary_category,secondary_category,country,gov_level,predicted_category,predicted_subcategory
+india.gov.in,India National Portal,Indian citizen services and information portal,IT,,India,federal,scheme,others
+finmin.nic.in,Ministry of Finance India,Indian finance and economic policy,Finance,,India,federal,scheme,others
+incometaxindia.gov.in,Income Tax Department India,Indian income tax assessment and collection,Revenue,,India,federal,scheme,others
+home.gov.in,Ministry of Home Affairs India,Indian internal security and domestic policy,Interior,,India,federal,scheme,others
+mha.gov.in,Ministry of Home Affairs,Indian home ministry portal,Interior,LawEnforcement,India,central,scheme,others
+finmin.nic.in,Ministry of Finance,Indian finance ministry portal,Finance,Treasury,India,central,scheme,others
+minorityaffairs.gov.in,Ministry of Minority Affairs,Indian minority affairs ministry portal,MinorityAffairs,SocialWelfare,India,central,scheme,others
+tribal.gov.in,Ministry of Tribal Affairs,Indian tribal affairs ministry portal,TribalAffairs,SocialWelfare,India,central,scheme,others
+socialjustice.gov.in,Ministry of Social Justice,Indian social justice ministry portal,SocialWelfare,Labour,India,central,scheme,others
+power.gov.in,Ministry of Power,Indian power ministry portal,Energy,Infrastructure,India,central,scheme,others
+steel.gov.in,Ministry of Steel,Indian steel ministry portal,Infrastructure,Mining,India,central,scheme,others
+mines.gov.in,Ministry of Mines,Indian mines ministry portal,Mining,Infrastructure,India,central,scheme,others
+commerce.gov.in,Ministry of Commerce and Industry,Indian commerce ministry portal,Trade,CorporateAffairs,India,central,scheme,others
+rural.nic.in,Ministry of Rural Development,Indian rural development ministry portal,PublicWorks,SocialWelfare,India,central,scheme,others
+mohua.gov.in,Ministry of Housing and Urban Affairs,Indian housing ministry portal,Housing,UrbanDevelopment,India,central,scheme,others
+jalshakti-dowr.gov.in,Ministry of Jal Shakti,Indian water resources ministry portal,WaterResources,Environment,India,central,scheme,others
+yas.gov.in,Ministry of Youth Affairs and Sports,Indian youth affairs ministry portal,YouthAffairs,Sports,India,central,scheme,others
+mygov.in,MyGov India,Citizen engagement platform,IT,PublicGrievances,India,central,scheme,others
+irdai.gov.in,Insurance Regulatory and Development Authority of India,Indian insurance regulator,Insurance,Finance,India,regulatory,scheme,others
+sidbi.in,Small Industries Development Bank of India,Indian small industries bank,Banking,Finance,India,regulatory,scheme,others
+pfrda.org.in,Pension Fund Regulatory and Development Authority,Indian pension regulator,Finance,SocialWelfare,India,regulatory,scheme,others
+bhel.com,Bharat Heavy Electricals Limited,Indian heavy electrical equipment PSU,Energy,Infrastructure,India,psu,scheme,others
+ongcindia.com,Oil and Natural Gas Corporation,Indian oil and gas PSU,Energy,Mining,India,psu,scheme,others
+ntpc.co.in,NTPC Limited,Indian power generation PSU,Energy,Infrastructure,India,psu,scheme,others
+gailonline.com,GAIL India Limited,Indian natural gas PSU,Energy,Infrastructure,India,psu,scheme,others
+bemlindia.com,BEML Limited,Indian defence and mining equipment PSU,Defence,Infrastructure,India,psu,scheme,others
+nmdc.co.in,National Mineral Development Corporation Limited,Indian iron ore mining PSU,Mining,Infrastructure,India,psu,scheme,others
+moil.nic.in,MOIL Limited,Indian manganese mining PSU,Mining,Infrastructure,India,psu,scheme,others
+rinl.co.in,Rashtriya Ispat Nigam Limited,Indian steel PSU,Infrastructure,Mining,India,psu,scheme,others
+nbccindia.gov.in,National Buildings Construction Corporation Limited,Indian construction PSU,Housing,PublicWorks,India,psu,scheme,others
+hudco.org,Housing and Urban Development Corporation Limited,Indian housing finance PSU,Housing,UrbanDevelopment,India,psu,scheme,others
+ap.gov.in,Andhra Pradesh Government Portal,Andhra Pradesh state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+arunachalpradesh.gov.in,Arunachal Pradesh Government Portal,Arunachal Pradesh state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+assam.gov.in,Assam Government Portal,Assam state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+bihar.gov.in,Bihar Government Portal,Bihar state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+cg.gov.in,Chhattisgarh Government Portal,Chhattisgarh state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+goa.gov.in,Goa Government Portal,Goa state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+gujarat.gov.in,Gujarat Government Portal,Gujarat state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+haryana.gov.in,Haryana Government Portal,Haryana state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+himachal.nic.in,Himachal Pradesh Government Portal,Himachal Pradesh state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+jharkhand.gov.in,Jharkhand Government Portal,Jharkhand state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+karnataka.gov.in,Karnataka Government Portal,Karnataka state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+kerala.gov.in,Kerala Government Portal,Kerala state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+mp.gov.in,Madhya Pradesh Government Portal,Madhya Pradesh state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+maharashtra.gov.in,Maharashtra Government Portal,Maharashtra state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+manipur.gov.in,Manipur Government Portal,Manipur state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+meghalaya.gov.in,Meghalaya Government Portal,Meghalaya state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+mizoram.gov.in,Mizoram Government Portal,Mizoram state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+nagaland.gov.in,Nagaland Government Portal,Nagaland state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+odisha.gov.in,Odisha Government Portal,Odisha state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+punjab.gov.in,Punjab Government Portal,Punjab state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+rajasthan.gov.in,Rajasthan Government Portal,Rajasthan state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+sikkim.gov.in,Sikkim Government Portal,Sikkim state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+tn.gov.in,Tamil Nadu Government Portal,Tamil Nadu state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+telangana.gov.in,Telangana Government Portal,Telangana state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+tripura.gov.in,Tripura Government Portal,Tripura state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+up.gov.in,Uttar Pradesh Government Portal,Uttar Pradesh state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+uk.gov.in,Uttarakhand Government Portal,Uttarakhand state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+wb.gov.in,West Bengal Government Portal,West Bengal state government portal,Planning,UrbanDevelopment,India,state,scheme,others
+and.nic.in,Andaman and Nicobar Administration,Andaman and Nicobar UT portal,Planning,UrbanDevelopment,India,local,scheme,others
+chandigarh.gov.in,Chandigarh Administration,Chandigarh UT portal,Planning,UrbanDevelopment,India,local,scheme,others
+ddd.gov.in,DNH and DD Administration,Dadra Nagar Haveli and Daman Diu UT portal,Planning,UrbanDevelopment,India,local,scheme,others
+jk.gov.in,Jammu and Kashmir Government,Jammu and Kashmir UT portal,Planning,UrbanDevelopment,India,state,scheme,others
+ladakh.nic.in,Ladakh Administration,Ladakh UT portal,Planning,UrbanDevelopment,India,local,scheme,others
+lakshadweep.gov.in,Lakshadweep Administration,Lakshadweep UT portal,Planning,UrbanDevelopment,India,local,scheme,others
+py.gov.in,Puducherry Government,Puducherry UT portal,Planning,UrbanDevelopment,India,local,scheme,others
+allahabadhighcourt.in,Allahabad High Court,Allahabad high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+bombayhighcourt.nic.in,Bombay High Court,Bombay high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+calcuttahighcourt.gov.in,Calcutta High Court,Calcutta high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+delhihighcourt.nic.in,Delhi High Court,Delhi high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+hcmadras.tn.nic.in,Madras High Court,Madras high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+karnatakajudiciary.kar.nic.in,Karnataka High Court,Karnataka high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+ghconline.gov.in,Gujarat High Court,Gujarat high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+mpbhighcourt.nic.in,Madhya Pradesh High Court,MP high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+rajasthanhighcourt.nic.in,Rajasthan High Court,Rajasthan high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+pbhihighcourt.gov.in,Punjab and Haryana High Court,Punjab and Haryana high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+hckerala.gov.in,Kerala High Court,Kerala high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+odishahighcourt.nic.in,Odisha High Court,Odisha high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+patnahighcourt.gov.in,Patna High Court,Patna high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+tshc.gov.in,Telangana High Court,Telangana high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+jhr.nic.in,Jharkhand High Court,Jharkhand high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+hphighcourt.nic.in,Himachal Pradesh High Court,HP high court portal,Judiciary,LegalAffairs,India,statutory,scheme,others
+digilocker.gov.in,DigiLocker,Indian digital document wallet,IT,Education,India,autonomous,scheme,others
+ncw.nic.in,National Commission for Women,Indian women rights body,SocialWelfare,LegalAffairs,India,statutory,scheme,others
+ncsc.nic.in,National Commission for Scheduled Castes,Indian SC rights body,SocialWelfare,LegalAffairs,India,statutory,scheme,others
+ncbc.nic.in,National Commission for Backward Classes,Indian OBC rights body,SocialWelfare,LegalAffairs,India,statutory,scheme,others
+ncm.nic.in,National Commission for Minorities,Indian minority rights body,MinorityAffairs,SocialWelfare,India,statutory,scheme,others
+ncpcr.gov.in,National Commission for Protection of Child Rights,Indian child rights body,SocialWelfare,LegalAffairs,India,statutory,scheme,others
+cisf.gov.in,Central Industrial Security Force,Indian industrial security force,LawEnforcement,Interior,India,central,scheme,others
+bsf.gov.in,Border Security Force,Indian border guarding force,LawEnforcement,Defence,India,central,scheme,others
+ssb.nic.in,Sashastra Seema Bal,Indian border security force,LawEnforcement,Interior,India,central,scheme,others
+delhipolice.nic.in,Delhi Police,Delhi police force,LawEnforcement,Interior,India,state,scheme,others
+ncrb.gov.in,National Crime Records Bureau,Indian crime statistics agency,LawEnforcement,Statistics,India,central,scheme,others
+iitism.ac.in,IIT ISM Dhanbad,Indian Institute of Technology ISM Dhanbad,Education,Mining,India,autonomous,scheme,others
+nitw.ac.in,NIT Warangal,National Institute of Technology Warangal,Education,Science,India,autonomous,scheme,others
+nitt.edu,NIT Trichy,National Institute of Technology Tiruchirappalli,Education,Science,India,autonomous,scheme,others
+nitk.ac.in,NIT Surathkal,National Institute of Technology Karnataka,Education,Science,India,autonomous,scheme,others
+nitc.ac.in,NIT Calicut,National Institute of Technology Calicut,Education,Science,India,autonomous,scheme,others
+nitrkl.ac.in,NIT Rourkela,National Institute of Technology Rourkela,Education,Science,India,autonomous,scheme,others
+mnnit.ac.in,MNNIT Allahabad,Motilal Nehru National Institute of Technology Allahabad,Education,Science,India,autonomous,scheme,others
+nits.ac.in,NIT Silchar,National Institute of Technology Silchar,Education,Science,India,autonomous,scheme,others
+nitp.ac.in,NIT Patna,National Institute of Technology Patna,Education,Science,India,autonomous,scheme,others
+nitsrinagar.ac.in,NIT Srinagar,National Institute of Technology Srinagar,Education,Science,India,autonomous,scheme,others
+nitgoa.ac.in,NIT Goa,National Institute of Technology Goa,Education,Science,India,autonomous,scheme,others
+nitpuducherry.ac.in,NIT Puducherry,National Institute of Technology Puducherry,Education,Science,India,autonomous,scheme,others
+nitdelhi.ac.in,NIT Delhi,National Institute of Technology Delhi,Education,Science,India,autonomous,scheme,others
+nitmanipur.ac.in,NIT Manipur,National Institute of Technology Manipur,Education,Science,India,autonomous,scheme,others
+nitmeghalaya.ac.in,NIT Meghalaya,National Institute of Technology Meghalaya,Education,Science,India,autonomous,scheme,others
+nitsikkim.ac.in,NIT Sikkim,National Institute of Technology Sikkim,Education,Science,India,autonomous,scheme,others
+nitmz.ac.in,NIT Mizoram,National Institute of Technology Mizoram,Education,Science,India,autonomous,scheme,others
+nitap.ac.in,NIT Arunachal Pradesh,National Institute of Technology Arunachal Pradesh,Education,Science,India,autonomous,scheme,others
+nios.ac.in,National Institute of Open Schooling,NIOS Indian open school board,Education,Legislature,India,autonomous,scheme,others
+sac.gov.in,Space Applications Centre,ISRO applications centre,Space,IT,India,autonomous,scheme,others
+pnbindia.in,Punjab National Bank,Indian public sector bank,Banking,Finance,India,psu,scheme,others
+canarabank.com,Canara Bank,Indian public sector bank,Banking,Finance,India,psu,scheme,others
+iob.in,Indian Overseas Bank,Indian public sector bank,Banking,Finance,India,psu,scheme,others
+licindia.in,Life Insurance Corporation of India,Indian life insurance PSU,Insurance,Finance,India,psu,scheme,others
+gicre.in,General Insurance Corporation of India,Indian reinsurance PSU,Insurance,Finance,India,psu,scheme,others
+newindia.co.in,New India Assurance Company,Indian general insurance PSU,Insurance,Finance,India,psu,scheme,others
+niacl.com,National Insurance Company Limited,Indian general insurance PSU,Insurance,Finance,India,psu,scheme,others
+orientalinsurance.org.in,Oriental Insurance Company,Indian general insurance PSU,Insurance,Finance,India,psu,scheme,others
+uiic.co.in,United India Insurance Company,Indian general insurance PSU,Insurance,Finance,India,psu,scheme,others
+dial.co.in,Delhi International Airport Limited,Delhi airport operator,CivilAviation,Aviation,India,psu,scheme,others
+mial.in,Mumbai International Airport Limited,Mumbai airport operator,CivilAviation,Aviation,India,psu,scheme,others
+gst.gov.in,Goods and Services Tax Portal,Indian GST portal,Revenue,Trade,India,central,scheme,others
+incometax.gov.in,Income Tax Department,Indian income tax portal,Revenue,Finance,India,central,scheme,others
+sezindia.nic.in,Special Economic Zones India,Indian SEZ authority,Trade,Infrastructure,India,central,scheme,others
+skilldevelopment.gov.in,Ministry of Skill Development,Indian skill development ministry,Employment,Education,India,central,scheme,others
+msme.gov.in,Ministry of Micro Small and Medium Enterprises,Indian MSME ministry,Trade,Employment,India,central,scheme,others
+dof.gov.in,Department of Fisheries,Indian fisheries department,Fisheries,Agriculture,India,central,scheme,others
+indiabudget.gov.in,India Budget Portal,Indian union budget portal,Finance,Revenue,India,central,scheme,others
+cbdt.gov.in,Central Board of Direct Taxes,Indian direct tax authority,Revenue,Finance,India,central,scheme,others
+pgportal.gov.in,CPGRAMS,Indian public grievance portal,PublicGrievances,IT,India,central,scheme,others
+ghmc.gov.in,Greater Hyderabad Municipal Corporation,Hyderabad municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+bbmp.gov.in,Bruhat Bengaluru Mahanagara Palike,Bangalore municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+kmcgov.in,Kolkata Municipal Corporation,Kolkata municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+chennaicorporation.gov.in,Greater Chennai Corporation,Chennai municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+ahmedabadcity.gov.in,Ahmedabad Municipal Corporation,Ahmedabad municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+punecorporation.org,Pune Municipal Corporation,Pune municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+nagpurcorporation.gov.in,Nagpur Municipal Corporation,Nagpur municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+suratmunicipal.gov.in,Surat Municipal Corporation,Surat municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+jaipurmc.org,Jaipur Municipal Corporation,Jaipur municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+lko.nic.in,Lucknow Municipal Corporation,Lucknow municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+patnanagarnigam.in,Patna Municipal Corporation,Patna municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+bhopalmunicipal.com,Bhopal Municipal Corporation,Bhopal municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+indoremunicipalcorporation.in,Indore Municipal Corporation,Indore municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+vadodaracity.com,Vadodara Municipal Corporation,Vadodara municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+kochicorporation.in,Kochi Municipal Corporation,Kochi municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+trivandrumcorporation.in,Thiruvananthapuram Municipal Corporation,Thiruvananthapuram municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+coimbatorecorporation.com,Coimbatore Municipal Corporation,Coimbatore municipal corporation,Municipal,UrbanDevelopment,India,local,scheme,others
+mumbaiport.gov.in,Mumbai Port Trust,Mumbai port authority,Ports,Infrastructure,India,psu,scheme,others
+chennaiport.gov.in,Chennai Port Trust,Chennai port authority,Ports,Infrastructure,India,psu,scheme,others
+kolkataporttrust.gov.in,Kolkata Port Trust,Kolkata port authority,Ports,Infrastructure,India,psu,scheme,others
+jnport.gov.in,Jawaharlal Nehru Port Trust,Mumbai Nhava Sheva port authority,Ports,Infrastructure,India,psu,scheme,others
+paradipport.gov.in,Paradip Port Trust,Paradip port authority,Ports,Infrastructure,India,psu,scheme,others
+vizagport.com,Visakhapatnam Port Trust,Visakhapatnam port authority,Ports,Infrastructure,India,psu,scheme,others
+keralaports.in,Kerala Ports Department,Kerala state ports,Ports,Infrastructure,India,state,scheme,others
+newmangaloreport.gov.in,New Mangalore Port Authority,Mangalore port authority,Ports,Infrastructure,India,psu,scheme,others
+vocport.gov.in,VO Chidambaranar Port Trust,Tuticorin port authority,Ports,Infrastructure,India,psu,scheme,others
+mormugao.gov.in,Mormugao Port Trust,Goa port authority,Ports,Infrastructure,India,psu,scheme,others
+cpwd.gov.in,Central Public Works Department,Indian public works department,PublicWorks,Infrastructure,India,central,scheme,others
+startupindia.gov.in,Startup India Portal,Indian startup ecosystem platform,IT,Trade,India,central,scheme,others
+dbtbharat.gov.in,Direct Benefit Transfer Portal,Indian DBT platform,Finance,SocialWelfare,India,central,scheme,others
+keralatourism.org,Kerala Tourism,Kerala tourism department portal,Tourism,Culture,India,state,scheme,others
+tamilnadutourism.org,Tamil Nadu Tourism,Tamil Nadu tourism department portal,Tourism,Culture,India,state,scheme,others
+maharashtratourism.gov.in,Maharashtra Tourism,Maharashtra tourism department portal,Tourism,Culture,India,state,scheme,others
+rajasthantourism.gov.in,Rajasthan Tourism,Rajasthan tourism department portal,Tourism,Culture,India,state,scheme,others
+gujarattourism.com,Gujarat Tourism,Gujarat tourism department portal,Tourism,Culture,India,state,scheme,others
+wbtourism.gov.in,West Bengal Tourism,West Bengal tourism department portal,Tourism,Culture,India,state,scheme,others
+uptourism.gov.in,Uttar Pradesh Tourism,UP tourism department portal,Tourism,Culture,India,state,scheme,others
+mptourism.com,Madhya Pradesh Tourism,MP tourism department portal,Tourism,Culture,India,state,scheme,others
+goatourism.gov.in,Goa Tourism,Goa tourism department portal,Tourism,Culture,India,state,scheme,others
+hptourism.gov.in,Himachal Pradesh Tourism,HP tourism department portal,Tourism,Culture,India,state,scheme,others
+mpsc.gov.in,Maharashtra Public Service Commission,Maharashtra PSC,Employment,Education,India,state,scheme,others
+tnpsc.gov.in,Tamil Nadu Public Service Commission,Tamil Nadu PSC,Employment,Education,India,state,scheme,others
+kpsc.ac.in,Karnataka Public Service Commission,Karnataka PSC,Employment,Education,India,state,scheme,others
+apspsc.gov.in,Andhra Pradesh Public Service Commission,AP PSC,Employment,Education,India,state,scheme,others
+rpsc.gov.in,Rajasthan Public Service Commission,Rajasthan PSC,Employment,Education,India,state,scheme,others
+bpsc.bih.nic.in,Bihar Public Service Commission,Bihar PSC,Employment,Education,India,state,scheme,others
+uppsc.ac.in,Uttar Pradesh Public Service Commission,UP PSC,Employment,Education,India,state,scheme,others
+gpsc.gujarat.gov.in,Gujarat Public Service Commission,Gujarat PSC,Employment,Education,India,state,scheme,others
+wbpsc.gov.in,West Bengal Public Service Commission,West Bengal PSC,Employment,Education,India,state,scheme,others
+psc.pb.gov.in,Punjab Public Service Commission,Punjab PSC,Employment,Education,India,state,scheme,others
+hpsc.gov.in,Haryana Public Service Commission,Haryana PSC,Employment,Education,India,state,scheme,others
+investindia.gov.in,Invest India,Indian investment promotion agency,Trade,Finance,India,statutory,scheme,others
+dipp.gov.in,Department for Promotion of Industry and Internal Trade,Indian industry promotion department,Trade,CorporateAffairs,India,central,scheme,others
+mponline.gov.in,MP Online,Madhya Pradesh online services portal,IT,PublicGrievances,India,state,scheme,others
+aponline.gov.in,AP Online,Andhra Pradesh online services portal,IT,PublicGrievances,India,state,scheme,others
+mu.ac.in,University of Mumbai,Mumbai university Maharashtra,Education,Science,India,state,scheme,others
+caluniv.ac.in,University of Calcutta,Calcutta university West Bengal,Education,Science,India,state,scheme,others
+nift.ac.in,National Institute of Fashion Technology,Indian fashion design institute,Education,Trade,India,autonomous,scheme,others
+nid.edu,National Institute of Design,Indian design institute,Education,Culture,India,autonomous,scheme,others
+spa.ac.in,School of Planning and Architecture,Indian planning and architecture institute,Education,Housing,India,autonomous,scheme,others
+rgukt.ac.in,Rajiv Gandhi University of Knowledge Technologies,IIIT Andhra Pradesh,Education,Science,India,state,scheme,others
+string;,string;,string; | Eligibility: string; | Benefits: string; | Deadline: string;,Others,'scheme' | 'job';,India,central,scheme,others
+training-example-0001,Training Example - 'scheme' | 'job';/'education' | 'health' | 'agriculture' | 'others';,string;,Others,'scheme' | 'job';,India,training,scheme,others
+https://www.pmaymis.gov.in,Pradhan Mantri Awas Yojana (PMAY-Urban & Rural),"Housing scheme providing pucca houses to all eligible beneficiaries in urban and rural areas. | Eligibility: Households with no pucca house, economically weaker sections | Benefits: Up to ₹2.67 lakh subsidy for home construction | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.pmuy.gov.in,Pradhan Mantri Ujjwala Yojana (PMUY),Scheme providing free LPG connections to below-poverty-line households. | Eligibility: BPL families with no existing LPG connection | Benefits: Free LPG connection + first refill + stove | Deadline: Ongoing,Others,Scheme,India,central,scheme,others
+https://www.saubhagya.gov.in,Saubhagya Yojana (Pradhan Mantri Sahaj Bijli Har Ghar Yojana),Scheme for electrification of all unelectrified households in rural and urban areas. | Eligibility: All unelectrified households in India | Benefits: Free electricity connection | Deadline: Ongoing,Others,Scheme,India,central,scheme,others
+https://www.mudra.org.in,Pradhan Mantri Mudra Yojana (PMMY),"Loan scheme for micro-enterprises and small businesses without collateral. | Eligibility: Small business owners, entrepreneurs, women entrepreneurs | Benefits: Loans up to ₹10 lakh in three categories | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.startupindia.gov.in,Startup India Scheme,"Initiative to promote innovation and entrepreneurship across India with tax benefits and funding. | Eligibility: Indian startups registered as private limited, LLP, or partnership | Benefits: Tax holiday for 3 years, ₹1 lakh crore fund of funds | Deadline: Ongoing registration",Others,Scheme,India,central,scheme,others
+https://www.standupmitra.in,Stand-Up India Scheme,"Scheme promoting entrepreneurship among SC, ST, and women with bank loans for greenfield enterprises. | Eligibility: SC/ST and women entrepreneurs above 18 years | Benefits: Bank loans between ₹10 lakh to ₹1 crore | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.digitalindia.gov.in,Digital India Programme,Flagship programme to transform India into a digitally empowered society and knowledge economy. | Eligibility: All Indian citizens and residents | Benefits: Free digital services and infrastructure | Deadline: Ongoing,Others,Scheme,India,central,scheme,others
+https://www.pmkvyofficial.org,Skill India Mission (PMKVY),"Scheme for skill development and vocational training of youth across various sectors. | Eligibility: Indian youth aged 15-45 years, school/college dropouts | Benefits: Free skill training with certification stipend up to ₹8,000 | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.pmjdy.gov.in,Pradhan Mantri Jan Dhan Yojana (PMJDY),"Financial inclusion scheme providing bank accounts, insurance, and pension to all households. | Eligibility: All Indian citizens without a bank account | Benefits: Free overdraft up to ₹10,000, accidental insurance cover ₹2 lakh | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.atalpensionyojana.in,Atal Pension Yojana (APY),"Universal pension scheme for unorganized sector workers providing guaranteed pension after 60. | Eligibility: Indian citizens aged 18-40 years, bank account holders | Benefits: Pension from ₹1,000 to ₹5,000 per month after 60 | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.nsi.gov.in,Sukanya Samriddhi Yojana (SSY),"Small savings scheme for girl child education and marriage expenses with tax benefits. | Eligibility: Parents/guardians of girl child below 10 years of age | Benefits: Interest rate 8.2% p.a., tax-free returns | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.nsap.nic.in,National Social Assistance Programme (NSAP),"Welfare scheme providing monthly pension to elderly, widows, and disabled persons. | Eligibility: BPL elderly (60+), widows, and disabled persons | Benefits: ₹200-500 per month pension | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+https://www.food.gov.in,Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY),Free food grain distribution scheme for poor households under NFSA. | Eligibility: Priority households under National Food Security Act | Benefits: Free 5 kg food grains per person per month | Deadline: Ongoing,Others,Scheme,India,central,scheme,others
+https://www.ncs.gov.in,National Career Service (NCS) Portal,"Online portal connecting job seekers with employers and providing career guidance. | Eligibility: All job seekers and employers in India | Benefits: Free registration, job matching, and career counseling | Deadline: Ongoing",Others,Scheme,India,central,scheme,others
+training-example-0001,Training Example - scheme/education,string;,Education,Scheme,India,training,scheme,others
+training-example-0046,Training Example - scheme/others,housing pucca houses rural urban economically weaker sections subsidy home construction,Others,Scheme,India,training,scheme,others
+training-example-0047,Training Example - scheme/others,free LPG connections below poverty line households cooking gas cylinder,Others,Scheme,India,training,scheme,others
+training-example-0048,Training Example - scheme/others,electrification unelectrified households rural urban free electricity connection,Others,Scheme,India,training,scheme,others
+training-example-0049,Training Example - scheme/others,loans micro enterprises small businesses without collateral Mudra,Others,Scheme,India,training,scheme,others
+training-example-0050,Training Example - scheme/others,startup innovation entrepreneurship tax benefits funding registration,Others,Scheme,India,training,scheme,others
+training-example-0051,Training Example - scheme/others,entrepreneurship SC ST women bank loans greenfield enterprises,Others,Scheme,India,training,scheme,others
+training-example-0052,Training Example - scheme/others,digital empowerment knowledge economy digital services infrastructure,Others,Scheme,India,training,scheme,others
+training-example-0053,Training Example - scheme/others,skill development vocational training youth certification stipend,Others,Scheme,India,training,scheme,others
+training-example-0054,Training Example - scheme/others,financial inclusion bank accounts insurance pension households Jan Dhan,Others,Scheme,India,training,scheme,others
+training-example-0055,Training Example - scheme/others,pension unorganized sector workers guaranteed pension after age 60 Atal,Others,Scheme,India,training,scheme,others
+training-example-0056,Training Example - scheme/others,savings scheme girl child education marriage expenses tax benefits Sukanya,Others,Scheme,India,training,scheme,others
+training-example-0057,Training Example - scheme/others,pension elderly widows disabled persons BPL social assistance,Others,Scheme,India,training,scheme,others
+training-example-0058,Training Example - scheme/others,free food grains poor households priority under food security act,Others,Scheme,India,training,scheme,others
+training-example-0059,Training Example - scheme/others,skill training Industry 4.0 emerging technologies placement assistance,Others,Scheme,India,training,scheme,others
+training-example-0060,Training Example - scheme/others,job seekers employers career guidance online portal matching,Others,Scheme,India,training,scheme,others
+training-example-0126,Training Example - scheme/others,PM Awas Yojana housing for all pucca house subsidy urban rural poor,Others,Scheme,India,training,scheme,others
+training-example-0127,Training Example - scheme/others,PM Ujjwala Yojana free LPG connection BPL households cooking gas,Others,Scheme,India,training,scheme,others
+training-example-0128,Training Example - scheme/others,PM Mudra Yojana loans micro enterprises small business without collateral,Others,Scheme,India,training,scheme,others
+training-example-0129,Training Example - scheme/others,Startup India tax holiday fund of funds innovation entrepreneurship,Others,Scheme,India,training,scheme,others
+training-example-0130,Training Example - scheme/others,PM Jan Dhan Yojana bank accounts insurance overdraft financial inclusion,Others,Scheme,India,training,scheme,others
+training-example-0152,Training Example - job/others,Indian Army soldier recruitment general duty technical,Others,Job,India,training,scheme,others
+training-example-0154,Training Example - job/others,India post recruitment postman mail guard sorting assistant,Others,Job,India,training,scheme,others

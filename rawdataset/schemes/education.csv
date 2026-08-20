@@ -1,0 +1,84 @@
+url,title,description,primary_category,secondary_category,country,gov_level,predicted_category,predicted_subcategory
+education.gov.in,Ministry of Education India,Education policy and school system India,Education,,India,federal,scheme,education
+education.gov.in,Ministry of Education,Indian education ministry portal,Education,Science,India,central,scheme,education
+nitj.ac.in,NIT Jalandhar,NIT Jalandhar,Education,Science,India,autonomous,scheme,education
+jnu.ac.in,Jawaharlal Nehru University,JNU Delhi central university,Education,Science,India,autonomous,scheme,education
+du.ac.in,University of Delhi,Delhi University central university,Education,Science,India,autonomous,scheme,education
+bhu.ac.in,Banaras Hindu University,BHU central university,Education,Science,India,autonomous,scheme,education
+amu.ac.in,Aligarh Muslim University,AMU central university,Education,Science,India,autonomous,scheme,education
+jmi.ac.in,Jamia Millia Islamia,Jamia central university,Education,Science,India,autonomous,scheme,education
+uohyd.ac.in,University of Hyderabad,HCU central university,Education,Science,India,autonomous,scheme,education
+tezu.ernet.in,Tezpur University,Tezpur central university,Education,Science,India,autonomous,scheme,education
+niser.ac.in,National Institute of Science Education and Research,NISER Bhubaneswar,Education,Science,India,autonomous,scheme,education
+iisertvm.ac.in,IISER Thiruvananthapuram,IISER Trivandrum,Education,Science,India,autonomous,scheme,education
+cbse.gov.in,Central Board of Secondary Education,CBSE Indian school board,Education,Legislature,India,autonomous,scheme,education
+cuk.ac.in,Central University of Karnataka,Central University of Karnataka,Education,Science,India,autonomous,scheme,education
+cujammu.ac.in,Central University of Jammu,Central University of Jammu,Education,Science,India,autonomous,scheme,education
+cutn.ac.in,Central University of Tamil Nadu,Central University of Tamil Nadu,Education,Science,India,autonomous,scheme,education
+curaj.ac.in,Central University of Rajasthan,Central University of Rajasthan,Education,Science,India,autonomous,scheme,education
+cug.ac.in,Central University of Gujarat,Central University of Gujarat,Education,Science,India,autonomous,scheme,education
+cuh.ac.in,Central University of Haryana,Central University of Haryana,Education,Science,India,autonomous,scheme,education
+cukashmir.ac.in,Central University of Kashmir,Central University of Kashmir,Education,Science,India,autonomous,scheme,education
+cuet.ac.in,Central University of English and Foreign Languages,Central University of English and Foreign Languages,Education,Science,India,autonomous,scheme,education
+cup.edu.in,Central University of Punjab,Central University of Punjab,Education,Science,India,autonomous,scheme,education
+msbte.org.in,Maharashtra State Board of Technical Education,Maharashtra technical education board,Education,Employment,India,state,scheme,education
+unipune.ac.in,Savitribai Phule Pune University,Pune university Maharashtra,Education,Science,India,state,scheme,education
+sanskrit.nic.in,Rashtriya Sanskrit Sansthan,Indian Sanskrit education institute,Education,Culture,India,autonomous,scheme,education
+ignou.ac.in,Indira Gandhi National Open University,IGNOU distance education university,Education,Culture,India,autonomous,scheme,education
+iiit.ac.in,IIIT Hyderabad,IIIT Hyderabad,Education,IT,India,autonomous,scheme,education
+iiitb.ac.in,IIIT Bangalore,IIIT Bangalore,Education,IT,India,autonomous,scheme,education
+iiitm.ac.in,ABV IIITM Gwalior,ABV IIITM Gwalior,Education,IT,India,autonomous,scheme,education
+iiita.ac.in,IIIT Allahabad,IIIT Allahabad,Education,IT,India,autonomous,scheme,education
+iiitdm.ac.in,IIITDM Kancheepuram,IIITDM Kancheepuram,Education,IT,India,autonomous,scheme,education
+iiitdmj.ac.in,IIITDM Jabalpur,IIITDM Jabalpur,Education,IT,India,autonomous,scheme,education
+iiitkottayam.ac.in,IIIT Kottayam,IIIT Kottayam,Education,IT,India,autonomous,scheme,education
+iiitmanipur.ac.in,IIIT Manipur,IIIT Manipur,Education,IT,India,autonomous,scheme,education
+iiitsricity.ac.in,IIIT Sri City,IIIT Sri City,Education,IT,India,autonomous,scheme,education
+iiitvadodara.ac.in,IIIT Vadodara,IIIT Vadodara,Education,IT,India,autonomous,scheme,education
+iiitkalyani.ac.in,IIIT Kalyani,IIIT Kalyani,Education,IT,India,autonomous,scheme,education
+iiitlucknow.ac.in,IIIT Lucknow,IIIT Lucknow,Education,IT,India,autonomous,scheme,education
+iiitpune.ac.in,IIIT Pune,IIIT Pune,Education,IT,India,autonomous,scheme,education
+iiitranchi.ac.in,IIIT Ranchi,IIIT Ranchi,Education,IT,India,autonomous,scheme,education
+iiitnagpur.ac.in,IIIT Nagpur,IIIT Nagpur,Education,IT,India,autonomous,scheme,education
+iiseratirupati.ac.in,IISER Tirupati,IISER Tirupati,Education,Science,India,autonomous,scheme,education
+iiserbpr.ac.in,IISER Berhampur,IISER Berhampur,Education,Science,India,autonomous,scheme,education
+https://scholarships.gov.in,National Scholarship Portal,"Central sector scheme for meritorious students from economically weaker sections to pursue higher education. | Eligibility: Students with family income below ₹8 lakh/year, minimum 60% marks in previous exam | Benefits: Up to ₹20,000 per annum | Deadline: 31 October 2026",Education,Scheme,India,central,scheme,education
+https://www.vidyalakshmi.co.in,PM Vidya Lakshmi Portal,Single window portal for students to access information and apply for educational loans and scholarships. | Eligibility: Indian students admitted to recognized higher education institutions | Benefits: Education loans up to ₹50 lakh | Deadline: Rolling basis,Education,Scheme,India,central,scheme,education
+https://www.education.gov.in/scholarships,Central Sector Scheme of Scholarships for College and University Students,"Merit-cum-means scholarship for students who cannot continue education due to financial constraints. | Eligibility: Top 20% in Class XII, family income below ₹8 lakh/year | Benefits: ₹10,000 per annum for graduation | Deadline: 15 November 2026",Education,Scheme,India,central,scheme,education
+https://www.aicte-india.org/bureaus/swanath,AICTE Pragati Scholarship for Girls,"Scholarship for girl students pursuing technical education at AICTE approved institutions. | Eligibility: Girl students in AICTE approved technical programs, family income below ₹8 lakh/year | Benefits: ₹50,000 per annum + tuition fee | Deadline: 31 December 2026",Education,Scheme,India,autonomous,scheme,education
+https://www.ugc.ac.in/igssc.aspx,PG Indira Gandhi Scholarship for Single Girl Child,"Scholarship for single girl child pursuing Post Graduate studies in any recognized institution. | Eligibility: Single girl child only child of parents, up to 30 years of age | Benefits: ₹3,100 per month for 2 years | Deadline: 31 January 2027",Education,Scheme,India,autonomous,scheme,education
+https://www.education.gov.in/ishan-uday,Ishan Uday Scholarship for North Eastern Students,"Scholarship for students from North Eastern states pursuing higher education across India. | Eligibility: Domicile of North Eastern states, family income below ₹4.5 lakh/year | Benefits: Up to ₹7,800 per month | Deadline: 31 October 2026",Education,Scheme,India,central,scheme,education
+https://www.minorityaffairs.gov.in,Begum Hazrat Mahal National Scholarship,"Scholarship for meritorious girls belonging to minority communities. | Eligibility: Girl students from minority communities studying in Class IX-XII | Benefits: ₹12,000 per annum | Deadline: 30 November 2026",Education,Scheme,India,central,scheme,education
+https://www.education.gov.in/nmms,National Means cum Merit Scholarship (NMMS),"Scholarship to arrest dropout of meritorious students from economically weaker sections at Class VIII. | Eligibility: Students with 55% marks in Class VII, family income below ₹3.5 lakh/year | Benefits: ₹12,000 per annum | Deadline: 31 August 2026",Education,Scheme,India,central,scheme,education
+https://www.maef.nic.in,Maulana Azad National Scholarship for Girls,"Merit-cum-means scholarship for girls from minority communities pursuing higher education. | Eligibility: Girls from minority communities, family income below ₹2 lakh/year | Benefits: ₹5,000 per month | Deadline: 31 December 2026",Education,Scheme,India,autonomous,scheme,education
+https://www.pmrf.in,Prime Minister Research Fellowship (PMRF),"Fellowship for meritorious students pursuing PhD at IITs, IIMs, IISc, and central universities. | Eligibility: BTech/MTech graduates with excellent academic record from recognized institutions | Benefits: ₹70,000-80,000 per month | Deadline: 15 March 2027",Education,Scheme,India,central,scheme,education
+https://www.sitaramjindalfoundation.org,Sitaram Jindal Foundation Scholarship,"Merit-based scholarship for students from Class I to professional courses. | Eligibility: Students with 60%+ marks, family income below ₹2.5 lakh/year | Benefits: ₹500-2,000 per month | Deadline: 31 October 2026",Education,Scheme,India,autonomous,scheme,education
+https://www.justice.gov.in,OBE Scholarships for Overseas Education,Scholarship for students from SC/OBC/ST/EBC categories to pursue overseas higher education. | Eligibility: SC/OBC/ST/EBC students with 60%+ marks in graduation | Benefits: Tuition fee + living expenses up to ₹30 lakh | Deadline: 31 March 2027,Education,Scheme,India,central,scheme,education
+https://www.tribal.gov.in,National Fellowship for Higher Education (NFHE),"Fellowship for ST students pursuing MPhil/PhD in sciences, humanities and social sciences. | Eligibility: ST students who have cleared NET-JRF or equivalent | Benefits: ₹35,000-45,000 per month | Deadline: 31 December 2026",Education,Scheme,India,central,scheme,education
+https://www.education.gov.in/state-scholarships,State Merit Scholarship (Various States),"Merit-based scholarship for state domicile students pursuing higher education within the state. | Eligibility: State domicile with 70%+ marks in Class XII | Benefits: ₹15,000-25,000 per annum | Deadline: 30 September 2026",Education,Scheme,India,central,scheme,education
+training-example-0002,Training Example - scheme/education,scholarship for meritorious students economically weaker sections higher education central sector scheme,Education,Scheme,India,training,scheme,education
+training-example-0003,Training Example - scheme/education,educational loans scholarships single window portal students higher education institutions finance,Education,Scheme,India,training,scheme,education
+training-example-0004,Training Example - scheme/education,merit cum means scholarship college university students financial constraints continue education,Education,Scheme,India,training,scheme,education
+training-example-0005,Training Example - scheme/education,scholarship girl students technical education AICTE approved institutions women empowerment,Education,Scheme,India,training,scheme,education
+training-example-0006,Training Example - scheme/education,scholarship differently abled students technical education AICTE approved programs disability support,Education,Scheme,India,training,scheme,education
+training-example-0007,Training Example - scheme/education,scholarship single girl child postgraduate studies recognized institution,Education,Scheme,India,training,scheme,education
+training-example-0008,Training Example - scheme/education,scholarship north eastern states students higher education across India,Education,Scheme,India,training,scheme,education
+training-example-0009,Training Example - scheme/education,scholarship meritorious girls minority communities Class IX to XII,Education,Scheme,India,training,scheme,education
+training-example-0010,Training Example - scheme/education,merit scholarship economically weaker sections Class VIII arrest dropout,Education,Scheme,India,training,scheme,education
+training-example-0011,Training Example - scheme/education,fellowship PhD research IITs IIMs IISc central universities prime minister research,Education,Scheme,India,training,scheme,education
+training-example-0012,Training Example - scheme/education,merit scholarship students Class I to professional courses foundation,Education,Scheme,India,training,scheme,education
+training-example-0013,Training Example - scheme/education,scholarship overseas higher education SC OBC ST EBC categories,Education,Scheme,India,training,scheme,education
+training-example-0014,Training Example - scheme/education,fellowship higher education ST students MPhil PhD sciences humanities social sciences tribal,Education,Scheme,India,training,scheme,education
+training-example-0015,Training Example - scheme/education,merit scholarship state domicile students pursuing higher education state,Education,Scheme,India,training,scheme,education
+training-example-0106,Training Example - scheme/education,central sector scholarship college university students merit cum means top 20% class XII,Education,Scheme,India,training,scheme,education
+training-example-0107,Training Example - scheme/education,AICTE Pragati scholarship girl child technical education tuition fee women,Education,Scheme,India,training,scheme,education
+training-example-0108,Training Example - scheme/education,Saksham scholarship differently abled 40 percent disability technical courses AICTE,Education,Scheme,India,training,scheme,education
+training-example-0109,Training Example - scheme/education,Indira Gandhi scholarship single girl child postgraduate studies UGC,Education,Scheme,India,training,scheme,education
+training-example-0110,Training Example - scheme/education,Ishan Uday scholarship north east students higher education MDoNER,Education,Scheme,India,training,scheme,education
+training-example-0111,Training Example - scheme/education,Begum Hazrat Mahal national scholarship minority community girls class 9 to 12,Education,Scheme,India,training,scheme,education
+training-example-0112,Training Example - scheme/education,NMMS means cum merit scholarship class 8 economically weaker sections,Education,Scheme,India,training,scheme,education
+training-example-0113,Training Example - scheme/education,PM Research Fellowship PhD IIT IISc central university 70000 per month,Education,Scheme,India,training,scheme,education
+training-example-0114,Training Example - scheme/education,overseas scholarship SC OBC ST EBC higher education abroad tuition living,Education,Scheme,India,training,scheme,education
+training-example-0115,Training Example - scheme/education,national fellowship ST students MPhil PhD higher education tribal affairs,Education,Scheme,India,training,scheme,education
+training-example-0132,Training Example - job/education,KVS teacher recruitment Kendriya Vidyalaya Sangathan principal PGT TGT PRT,Education,Job,India,training,scheme,education
+training-example-0133,Training Example - job/education,UGC NET JRF December 2025 assistant professor junior research fellowship,Education,Job,India,training,scheme,education

@@ -1,0 +1,199 @@
+url,title,description,primary_category,secondary_category,country,gov_level,predicted_category,predicted_subcategory
+gov.in,Government of India,India government portal and services,Interior,,India,federal,job,others
+mospi.gov.in,MoSPI,Ministry of Statistics and Programme Implementation India,Statistics,,India,federal,job,others
+mea.gov.in,Ministry of External Affairs India,Indian diplomacy and foreign policy,ExternalAffairs,,India,federal,job,others
+mod.gov.in,Ministry of Defence India,Indian defence and armed forces,Defence,,India,federal,job,others
+lawmin.gov.in,Ministry of Law and Justice India,Indian legal affairs and justice,LegalAffairs,,India,federal,job,others
+rbiorg.in,RBI,Reserve Bank of India central bank,Finance,,India,independent,job,others
+parliamentofindia.nic.in,Parliament of India,Indian Parliament Lok Sabha and Rajya Sabha,Legislature,,India,federal,job,others
+sci.gov.in,Supreme Court of India,Highest court in India,Judiciary,,India,independent,job,others
+isro.gov.in,ISRO,Indian Space Research Organisation space agency,Space,,India,federal,job,others
+niti.gov.in,NITI Aayog,Indian policy think tank and government innovation,Interior,,India,federal,job,others
+mod.gov.in,Ministry of Defence,Indian defence ministry portal,Defence,Interior,India,central,job,others
+mea.gov.in,Ministry of External Affairs,Indian external affairs ministry,ExternalAffairs,Interior,India,central,job,others
+railways.gov.in,Ministry of Railways,Indian railways ministry portal,Railways,Transport,India,central,job,others
+civilaviation.gov.in,Ministry of Civil Aviation,Indian civil aviation ministry portal,CivilAviation,Aviation,India,central,job,others
+lawmin.gov.in,Ministry of Law and Justice,Indian law ministry portal,LegalAffairs,Judiciary,India,central,job,others
+labour.gov.in,Ministry of Labour and Employment,Indian labour ministry portal,Labour,Employment,India,central,job,others
+coal.gov.in,Ministry of Coal,Indian coal ministry portal,Mining,Energy,India,central,job,others
+petroleum.nic.in,Ministry of Petroleum,Indian petroleum ministry portal,Energy,Mining,India,central,job,others
+textiles.gov.in,Ministry of Textiles,Indian textiles ministry portal,Trade,Commerce,India,central,job,others
+envfor.nic.in,Ministry of Environment Forest and Climate Change,Indian environment ministry portal,Environment,Agriculture,India,central,job,others
+mib.gov.in,Ministry of Information and Broadcasting,Indian information ministry portal,InformationBroadcasting,Culture,India,central,job,others
+dot.gov.in,Department of Telecommunications,Indian telecom department portal,Telecom,IT,India,central,job,others
+culture.gov.in,Ministry of Culture,Indian culture ministry portal,Culture,Tourism,India,central,job,others
+tourism.gov.in,Ministry of Tourism,Indian tourism ministry portal,Tourism,Culture,India,central,job,others
+isro.gov.in,Indian Space Research Organisation,Indian space research agency,Space,Science,India,autonomous,job,others
+drdo.gov.in,Defence Research and Development Organisation,Indian defence research agency,Defence,Science,India,autonomous,job,others
+csir.res.in,Council of Scientific and Industrial Research,Indian scientific research body,Science,Biotechnology,India,autonomous,job,others
+dae.gov.in,Department of Atomic Energy,Indian atomic energy department,Energy,Science,India,central,job,others
+dst.gov.in,Department of Science and Technology,Indian science and technology department,Science,IT,India,central,job,others
+dbtindia.gov.in,Department of Biotechnology,Indian biotechnology department,Biotechnology,Science,India,central,job,others
+rbi.org.in,Reserve Bank of India,Indian central bank,Banking,Finance,India,regulatory,job,others
+sebi.gov.in,Securities and Exchange Board of India,Indian securities market regulator,Finance,Banking,India,regulatory,job,others
+trai.gov.in,Telecom Regulatory Authority of India,Indian telecom regulator,Telecom,IT,India,regulatory,job,others
+cci.gov.in,Competition Commission of India,Indian competition regulator,Trade,Finance,India,regulatory,job,others
+ibbi.gov.in,Insolvency and Bankruptcy Board of India,Indian insolvency regulator,CorporateAffairs,Finance,India,regulatory,job,others
+sail.co.in,Steel Authority of India Limited,Indian steel PSU,Infrastructure,Mining,India,psu,job,others
+coalindia.in,Coal India Limited,Indian coal mining PSU,Mining,Energy,India,psu,job,others
+iocl.com,Indian Oil Corporation Limited,Indian oil marketing PSU,Energy,Trade,India,psu,job,others
+hal-india.co.in,Hindustan Aeronautics Limited,Indian aerospace defence PSU,Defence,Aviation,India,psu,job,others
+bel-india.com,Bharat Electronics Limited,Indian defence electronics PSU,Defence,IT,India,psu,job,others
+bsnl.co.in,Bharat Sanchar Nigam Limited,Indian telecom PSU,Telecom,IT,India,psu,job,others
+mtnl.net.in,Mahanagar Telephone Nigam Limited,Indian telecom PSU Mumbai Delhi,Telecom,IT,India,psu,job,others
+powergrid.in,Power Grid Corporation of India Limited,Indian power transmission PSU,Energy,Infrastructure,India,psu,job,others
+nhpcindia.com,NHPC Limited,Indian hydropower PSU,Energy,WaterResources,India,psu,job,others
+nlcindia.com,NLC India Limited,Indian lignite mining and power PSU,Energy,Mining,India,psu,job,others
+bpcl.co.in,Bharat Petroleum Corporation Limited,Indian oil marketing PSU,Energy,Trade,India,psu,job,others
+hpcl.com,Hindustan Petroleum Corporation Limited,Indian oil marketing PSU,Energy,Trade,India,psu,job,others
+oil-india.com,Oil India Limited,Indian oil exploration PSU,Energy,Mining,India,psu,job,others
+mdlindia.com,Mazagon Dock Shipbuilders Limited,Indian shipbuilding defence PSU,Defence,Ports,India,psu,job,others
+grse.nic.in,Garden Reach Shipbuilders and Engineers,Indian shipbuilding PSU,Defence,Ports,India,psu,job,others
+concorindia.com,Container Corporation of India Limited,Indian logistics PSU,Railways,Trade,India,psu,job,others
+railtelindia.com,RailTel Corporation of India Limited,Indian telecom PSU,Railways,Telecom,India,psu,job,others
+delhi.gov.in,Government of NCT of Delhi,Delhi government portal,Planning,UrbanDevelopment,India,state,job,others
+supremecourtofindia.nic.in,Supreme Court of India,Indian supreme court portal,Judiciary,LegalAffairs,India,central,job,others
+eci.gov.in,Election Commission of India,Indian election commission portal,Election,Legislature,India,statutory,job,others
+uidai.gov.in,Unique Identification Authority of India,Aadhaar issuing authority,IT,SocialWelfare,India,autonomous,job,others
+niti.gov.in,NITI Aayog,Indian national policy think tank,Planning,Statistics,India,central,job,others
+censusindia.gov.in,Census of India,Indian census organization,Statistics,Planning,India,central,job,others
+mospi.gov.in,Ministry of Statistics and Programme Implementation,Indian statistics ministry,Statistics,Planning,India,central,job,others
+prasarbharati.gov.in,Prasar Bharati,Indian public service broadcaster,InformationBroadcasting,Culture,India,autonomous,job,others
+ddindia.gov.in,Doordarshan,Indian public television broadcaster,InformationBroadcasting,Culture,India,statutory,job,others
+newsonair.gov.in,All India Radio,Indian public radio broadcaster,InformationBroadcasting,Culture,India,statutory,job,others
+nhrc.nic.in,National Human Rights Commission,Indian human rights body,LegalAffairs,SocialWelfare,India,statutory,job,others
+cbi.gov.in,Central Bureau of Investigation,Indian federal investigation agency,LawEnforcement,LegalAffairs,India,central,job,others
+nia.gov.in,National Investigation Agency,Indian anti-terror agency,LawEnforcement,Interior,India,central,job,others
+crpf.gov.in,Central Reserve Police Force,Indian central police force,LawEnforcement,Interior,India,central,job,others
+itbp.gov.in,Indo Tibetan Border Police,Indian border police force,LawEnforcement,Defence,India,central,job,others
+nsg.gov.in,National Security Guard,Indian special forces unit,LawEnforcement,Defence,India,central,job,others
+assamrifles.gov.in,Assam Rifles,Indian paramilitary force,LawEnforcement,Defence,India,central,job,others
+mahapolice.gov.in,Maharashtra Police,Maharashtra state police,LawEnforcement,Interior,India,state,job,others
+tamilnadupolice.gov.in,Tamil Nadu Police,Tamil Nadu state police,LawEnforcement,Interior,India,state,job,others
+uppolice.gov.in,Uttar Pradesh Police,UP state police,LawEnforcement,Interior,India,state,job,others
+karnatakapolice.gov.in,Karnataka Police,Karnataka state police,LawEnforcement,Interior,India,state,job,others
+keralapolice.gov.in,Kerala Police,Kerala state police,LawEnforcement,Interior,India,state,job,others
+appolice.gov.in,Andhra Pradesh Police,AP state police,LawEnforcement,Interior,India,state,job,others
+biharpolice.bihar.gov.in,Bihar Police,Bihar state police,LawEnforcement,Interior,India,state,job,others
+bprd.nic.in,Bureau of Police Research and Development,Indian police research body,LawEnforcement,Science,India,central,job,others
+iitb.ac.in,IIT Bombay,Indian Institute of Technology Bombay,Education,Science,India,autonomous,job,others
+iitd.ac.in,IIT Delhi,Indian Institute of Technology Delhi,Education,Science,India,autonomous,job,others
+iitk.ac.in,IIT Kanpur,Indian Institute of Technology Kanpur,Education,Science,India,autonomous,job,others
+iitm.ac.in,IIT Madras,Indian Institute of Technology Madras,Education,Science,India,autonomous,job,others
+iitkgp.ac.in,IIT Kharagpur,Indian Institute of Technology Kharagpur,Education,Science,India,autonomous,job,others
+iitr.ac.in,IIT Roorkee,Indian Institute of Technology Roorkee,Education,Science,India,autonomous,job,others
+iitg.ac.in,IIT Guwahati,Indian Institute of Technology Guwahati,Education,Science,India,autonomous,job,others
+iith.ac.in,IIT Hyderabad,Indian Institute of Technology Hyderabad,Education,Science,India,autonomous,job,others
+iitj.ac.in,IIT Jodhpur,Indian Institute of Technology Jodhpur,Education,Science,India,autonomous,job,others
+iitp.ac.in,IIT Patna,Indian Institute of Technology Patna,Education,Science,India,autonomous,job,others
+iitbhu.ac.in,IIT BHU Varanasi,Indian Institute of Technology BHU Varanasi,Education,Science,India,autonomous,job,others
+iiti.ac.in,IIT Indore,Indian Institute of Technology Indore,Education,Science,India,autonomous,job,others
+iitmandi.ac.in,IIT Mandi,Indian Institute of Technology Mandi,Education,Science,India,autonomous,job,others
+iitpal.ac.in,IIT Palakkad,Indian Institute of Technology Palakkad,Education,Science,India,autonomous,job,others
+iittp.ac.in,IIT Tirupati,Indian Institute of Technology Tirupati,Education,Science,India,autonomous,job,others
+iitdh.ac.in,IIT Dharwad,Indian Institute of Technology Dharwad,Education,Science,India,autonomous,job,others
+iitbbs.ac.in,IIT Bhubaneswar,Indian Institute of Technology Bhubaneswar,Education,Science,India,autonomous,job,others
+iimahd.ernet.in,IIM Ahmedabad,Indian Institute of Management Ahmedabad,Education,CorporateAffairs,India,autonomous,job,others
+iimb.ac.in,IIM Bangalore,Indian Institute of Management Bangalore,Education,CorporateAffairs,India,autonomous,job,others
+iimcal.ac.in,IIM Calcutta,Indian Institute of Management Calcutta,Education,CorporateAffairs,India,autonomous,job,others
+iiml.ac.in,IIM Lucknow,Indian Institute of Management Lucknow,Education,CorporateAffairs,India,autonomous,job,others
+iimk.ac.in,IIM Kozhikode,Indian Institute of Management Kozhikode,Education,CorporateAffairs,India,autonomous,job,others
+iimindore.ac.in,IIM Indore,Indian Institute of Management Indore,Education,CorporateAffairs,India,autonomous,job,others
+iimshillong.ac.in,IIM Shillong,Indian Institute of Management Shillong,Education,CorporateAffairs,India,autonomous,job,others
+iimraipur.ac.in,IIM Raipur,Indian Institute of Management Raipur,Education,CorporateAffairs,India,autonomous,job,others
+iimtrichy.ac.in,IIM Trichy,Indian Institute of Management Tiruchirappalli,Education,CorporateAffairs,India,autonomous,job,others
+iimkashipur.ac.in,IIM Kashipur,Indian Institute of Management Kashipur,Education,CorporateAffairs,India,autonomous,job,others
+iimu.ac.in,IIM Udaipur,Indian Institute of Management Udaipur,Education,CorporateAffairs,India,autonomous,job,others
+iimranchi.ac.in,IIM Ranchi,Indian Institute of Management Ranchi,Education,CorporateAffairs,India,autonomous,job,others
+iimnagpur.ac.in,IIM Nagpur,Indian Institute of Management Nagpur,Education,CorporateAffairs,India,autonomous,job,others
+iimsirmaur.ac.in,IIM Sirmaur,Indian Institute of Management Sirmaur,Education,CorporateAffairs,India,autonomous,job,others
+iimjammu.ac.in,IIM Jammu,Indian Institute of Management Jammu,Education,CorporateAffairs,India,autonomous,job,others
+iisc.ac.in,Indian Institute of Science,IISc Bangalore premier research institute,Education,Science,India,autonomous,job,others
+iiserpune.ac.in,IISER Pune,Indian Institute of Science Education and Research Pune,Education,Science,India,autonomous,job,others
+iiserkol.ac.in,IISER Kolkata,Indian Institute of Science Education and Research Kolkata,Education,Science,India,autonomous,job,others
+iisermohali.ac.in,IISER Mohali,Indian Institute of Science Education and Research Mohali,Education,Science,India,autonomous,job,others
+iiserb.ac.in,IISER Bhopal,Indian Institute of Science Education and Research Bhopal,Education,Science,India,autonomous,job,others
+barc.gov.in,Bhabha Atomic Research Centre,Indian nuclear research centre,Energy,Science,India,autonomous,job,others
+igcar.gov.in,Indira Gandhi Centre for Atomic Research,Indian atomic research centre,Energy,Science,India,autonomous,job,others
+vssc.gov.in,Vikram Sarabhai Space Centre,ISRO space research centre,Space,Science,India,autonomous,job,others
+nrsc.gov.in,National Remote Sensing Centre,Indian remote sensing centre,Space,Environment,India,autonomous,job,others
+shar.gov.in,Satish Dhawan Space Centre,ISRO launch centre,Space,Science,India,autonomous,job,others
+cag.gov.in,Comptroller and Auditor General of India,Indian audit authority,Finance,Treasury,India,central,job,others
+cvc.gov.in,Central Vigilance Commission,Indian anti-corruption body,LawEnforcement,LegalAffairs,India,central,job,others
+lokpal.gov.in,Lokpal of India,Indian ombudsman,LegalAffairs,LawEnforcement,India,central,job,others
+parliamentofindia.nic.in,Parliament of India,Indian parliament portal,Legislature,Judiciary,India,central,job,others
+loksabha.nic.in,Lok Sabha,Indian lower house of parliament,Legislature,Election,India,central,job,others
+rajyasabha.nic.in,Rajya Sabha,Indian upper house of parliament,Legislature,Election,India,central,job,others
+upsc.gov.in,Union Public Service Commission,Indian civil services exam body,Employment,Education,India,statutory,job,others
+sbi.co.in,State Bank of India,Indian largest public sector bank,Banking,Finance,India,psu,job,others
+bankofbaroda.in,Bank of Baroda,Indian public sector bank,Banking,Finance,India,psu,job,others
+unionbankofindia.co.in,Union Bank of India,Indian public sector bank,Banking,Finance,India,psu,job,others
+indianbank.in,Indian Bank,Indian public sector bank,Banking,Finance,India,psu,job,others
+centralbankofindia.co.in,Central Bank of India,Indian public sector bank,Banking,Finance,India,psu,job,others
+bankofmaharashtra.in,Bank of Maharashtra,Indian public sector bank,Banking,Finance,India,psu,job,others
+indianrailways.gov.in,Indian Railways Portal,Indian railways official portal,Railways,Transport,India,central,job,others
+irctc.co.in,IRCTC,Indian railway ticketing portal,Railways,Tourism,India,psu,job,others
+irctc.com,IRCTC Corporate,Indian railway ticketing corporate,Railways,Tourism,India,psu,job,others
+aai.aero,Airports Authority of India,Indian airport management PSU,CivilAviation,Aviation,India,psu,job,others
+indiapost.gov.in,India Post,Indian postal service,Postal,IT,India,central,job,others
+cbic.gov.in,Central Board of Indirect Taxes and Customs,Indian indirect tax authority,Revenue,Finance,India,central,job,others
+epfindia.gov.in,Employees Provident Fund Organisation,Indian EPF organization,Labour,SocialWelfare,India,statutory,job,others
+nic.in,National Informatics Centre,Indian IT organization,IT,Science,India,central,job,others
+fci.gov.in,Food Corporation of India,Indian food grain distribution PSU,FoodCivilSupplies,Agriculture,India,psu,job,others
+dgft.gov.in,Directorate General of Foreign Trade,Indian foreign trade authority,Trade,Revenue,India,central,job,others
+teaboard.gov.in,Tea Board of India,Indian tea industry regulator,Trade,Agriculture,India,statutory,job,others
+coffeeboard.gov.in,Coffee Board of India,Indian coffee industry regulator,Trade,Agriculture,India,statutory,job,others
+rubberboard.org.in,Rubber Board of India,Indian rubber industry regulator,Trade,Agriculture,India,statutory,job,others
+spiceindia.gov.in,Spices Board of India,Indian spice industry regulator,Trade,Agriculture,India,statutory,job,others
+mca.gov.in,Ministry of Corporate Affairs,Indian corporate affairs ministry,CorporateAffairs,Finance,India,central,job,others
+nclat.nic.in,National Company Law Appellate Tribunal,Indian corporate law tribunal,CorporateAffairs,LegalAffairs,India,statutory,job,others
+nclt.gov.in,National Company Law Tribunal,Indian corporate law tribunal,CorporateAffairs,LegalAffairs,India,statutory,job,others
+consumeraffairs.nic.in,Department of Consumer Affairs,Indian consumer affairs department,ConsumerAffairs,Trade,India,central,job,others
+dahd.nic.in,Department of Animal Husbandry and Dairying,Indian animal husbandry department,Agriculture,Fisheries,India,central,job,others
+chemicals.nic.in,Department of Chemicals and Petrochemicals,Indian chemicals department,Energy,Trade,India,central,job,others
+mnre.gov.in,Ministry of New and Renewable Energy,Indian renewable energy ministry,Energy,Environment,India,central,job,others
+panchayat.gov.in,Ministry of Panchayati Raj,Indian panchayati raj ministry,Local,UrbanDevelopment,India,central,job,others
+moes.gov.in,Ministry of Earth Sciences,Indian earth sciences ministry,Science,Environment,India,central,job,others
+mcgm.gov.in,Municipal Corporation of Greater Mumbai,Mumbai municipal corporation,Municipal,UrbanDevelopment,India,local,job,others
+nhai.gov.in,National Highways Authority of India,Indian highway authority,RoadTransport,Infrastructure,India,central,job,others
+surveyofindia.gov.in,Survey of India,Indian mapping agency,Science,Infrastructure,India,central,job,others
+upsc.gov.in,Union Public Service Commission,Indian civil services exam body,Employment,Education,India,statutory,job,others
+ssc.nic.in,Staff Selection Commission,Indian government recruitment body,Employment,Education,India,statutory,job,others
+https://www.upsc.gov.in,UPSC Civil Services Examination,"National level examination for recruitment to IAS, IPS, IFS, and other Group A services. | Eligibility: Bachelor\'s degree in any discipline, 21-32 years age limit | Benefits: Level 10 (₹56,100-1,32,000) + allowances for IAS officers | Deadline: 15 August 2026 (Prelims application)",Others,Job,India,statutory,job,others
+https://www.ssc.nic.in,SSC Combined Graduate Level (CGL) Exam,"Recruitment of graduates for Group B and C posts in various government departments. | Eligibility: Bachelor\'s degree in any discipline, 20-30 years age limit | Benefits: Level 6-8 (₹35,400-1,42,400) per month | Deadline: 31 October 2026",Others,Job,India,statutory,job,others
+https://www.sbi.co.in/careers,SBI PO Recruitment,"Recruitment of probationary officers for State Bank of India across all branches. | Eligibility: Graduate in any discipline, 21-30 years age limit | Benefits: ₹55,000-65,000 per month + allowances & perks | Deadline: 31 August 2026",Others,Job,India,state,job,others
+https://www.rbi.org.in,RBI Grade B Officer,"Recruitment of grade B officers for Reserve Bank of India in various streams. | Eligibility: Graduate/PG with minimum 60% marks, 21-30 years age limit | Benefits: ₹67,000-75,000 per month + allowances | Deadline: 15 July 2026",Others,Job,India,central,job,others
+https://www.joinindianarmy.nic.in,Defence Forces Recruitment (Army/Navy/Air Force),"Recruitment of officers and soldiers in Indian Armed Forces through various entries. | Eligibility: Class 12/Graduate as per entry level, 17-25 years age limit | Benefits: Level 3-10 (₹21,700-1,82,400) + military service pay & allowances | Deadline: Various dates per entry",Others,Job,India,central,job,others
+https://www.indiapost.gov.in,Indian Postal Circle Recruitment,"Recruitment of postmen, mail guards, and sorting assistants in Indian Postal Department. | Eligibility: Class 10/12/Graduate as per post, 18-27 years age limit | Benefits: Level 1-3 (₹18,000-69,100) per month | Deadline: 15 September 2026",Others,Job,India,central,job,others
+https://www.incometax.gov.in,Income Tax Inspector & Officer Recruitment,"Recruitment of income tax inspectors and officers under CBDT through SSC/UPSC. | Eligibility: Bachelor\'s degree in any discipline, 18-30 years age limit | Benefits: Level 8-10 (₹47,600-1,82,400) per month | Deadline: 30 November 2026",Others,Job,India,central,job,others
+https://www.police.gov.in,State Police Recruitment (Constable & SI),"Recruitment of police constables and sub-inspectors across various state police forces. | Eligibility: Class 12/Graduate, age 18-25 for constable, 21-28 for SI | Benefits: Level 3-6 (₹21,700-81,100) per month | Deadline: Various per state",Others,Job,India,central,job,others
+https://www.psu.gov.in,Public Sector Undertaking (PSU) Management Trainee,"Recruitment of management trainees across various central PSUs like GAIL, ONGC, NTPC, SAIL. | Eligibility: Engineering/MBA graduates with 60%+ marks, 21-30 years age limit | Benefits: ₹50,000-80,000 per month + PSU perks | Deadline: Various per PSU",Others,Job,India,psu,job,others
+https://www.isical.ac.in,Indian Statistical Institute (ISI) Recruitment,"Recruitment of faculty and research positions in statistics, mathematics, and data science. | Eligibility: PhD/MTech in Statistics/Mathematics/CS from recognized institute | Benefits: Level 10-14 (₹57,700-2,09,200) per month | Deadline: 30 September 2026",Others,Job,India,central,job,others
+https://www.eci.gov.in,Election Commission of India Recruitment,"Recruitment of officers and staff for Election Commission of India at various levels. | Eligibility: Graduate/PG in any discipline, age varies by post | Benefits: Level 6-10 (₹35,400-1,82,400) per month | Deadline: Various dates",Others,Job,India,statutory,job,others
+https://www.coalindia.in,Mining Engineering Recruitment (Coal India/SCCL),"Recruitment of mining engineers and management trainees in coal mining PSUs. | Eligibility: B.E./B.Tech in Mining Engineering, valid DGMS certificate | Benefits: Level 10 (₹57,700-1,82,400) per month + mining allowances | Deadline: 31 October 2026",Others,Job,India,psu,job,others
+https://www.nhrc.nic.in,National Human Rights Commission (NHRC) Recruitment,"Recruitment of investigation officers, law officers, and administrative staff at NHRC. | Eligibility: LLB/LLM/PG in Social Sciences as per post requirements | Benefits: Level 7-10 (₹44,900-1,82,400) per month | Deadline: 31 December 2026",Others,Job,India,central,job,others
+https://www.forests.gov.in,Forest Service Recruitment (IFoS & State Forest),"Recruitment of Indian Forest Service officers through UPSC and state forest officers. | Eligibility: Bachelor\'s degree in Science/Engineering, 21-32 years for UPSC IFoS | Benefits: Level 10 (₹56,100-1,32,000) + forest allowance | Deadline: 15 August 2026",Others,Job,India,central,job,others
+https://www.isro.gov.in,Atomic Energy & Space Research Positions,"Recruitment of scientists and engineers for DAE, ISRO, and BARC research establishments. | Eligibility: B.E./B.Tech/M.Sc. with GATE score in relevant discipline | Benefits: Level 10-12 (₹57,700-1,82,400) per month + research allowances | Deadline: 31 July 2026",Others,Job,India,central,job,others
+training-example-0091,Training Example - job/others,civil services examination IAS IPS IFS group A services UPSC bachelors degree,Others,Job,India,training,job,others
+training-example-0092,Training Example - job/others,combined graduate level exam group B C posts government departments SSC CGL,Others,Job,India,training,job,others
+training-example-0093,Training Example - job/others,probationary officer public sector banks IBPS PO graduate any discipline,Others,Job,India,training,job,others
+training-example-0094,Training Example - job/others,probationary officer State Bank of India SBI PO graduate,Others,Job,India,training,job,others
+training-example-0095,Training Example - job/others,grade B officer Reserve Bank of India RBI graduate postgraduate,Others,Job,India,training,job,others
+training-example-0096,Training Example - job/others,level 1 recruitment technical non technical posts Indian Railways group D,Others,Job,India,training,job,others
+training-example-0097,Training Example - job/others,graduate non technical popular categories Indian Railways NTPC,Others,Job,India,training,job,others
+training-example-0098,Training Example - job/others,officers soldiers Indian Armed Forces Army Navy Air Force defence,Others,Job,India,training,job,others
+training-example-0099,Training Example - job/others,state civil services group A B posts state government state PSC,Others,Job,India,training,job,others
+training-example-0100,Training Example - job/others,postmen mail guards sorting assistants Indian Postal Department,Others,Job,India,training,job,others
+training-example-0101,Training Example - job/others,income tax inspector officer CBDT SSC UPSC bachelors degree,Others,Job,India,training,job,others
+training-example-0102,Training Example - job/others,police constable sub inspector state police forces class 12 graduate,Others,Job,India,training,job,others
+training-example-0103,Training Example - job/others,management trainee public sector undertakings GAIL ONGC NTPC SAIL engineering MBA,Others,Job,India,training,job,others
+training-example-0104,Training Example - job/others,faculty research positions statistics mathematics data science ISI,Others,Job,India,training,job,others
+training-example-0105,Training Example - job/others,officers staff Election Commission of India graduate postgraduate,Others,Job,India,training,job,others
+training-example-0146,Training Example - job/others,UPSC civil services examination IAS IPS IFS prelims mains interview,Others,Job,India,training,job,others
+training-example-0147,Training Example - job/others,SSC CGL combined graduate level tier 1 2 3 government jobs,Others,Job,India,training,job,others
+training-example-0148,Training Example - job/others,IBPS PO probationary officer public sector banks 2025 2026,Others,Job,India,training,job,others
+training-example-0149,Training Example - job/others,SBI PO recruitment probationary officer State Bank of India graduate,Others,Job,India,training,job,others
+training-example-0150,Training Example - job/others,RBI grade B officer Reserve Bank of India notification,Others,Job,India,training,job,others
+training-example-0151,Training Example - job/others,railway group D recruitment level 1 Indian Railways class 10,Others,Job,India,training,job,others
+training-example-0153,Training Example - job/others,state PSC civil services Group A B state government posts,Others,Job,India,training,job,others
+training-example-0155,Training Example - job/others,PSU management trainee GAIL ONGC NTPC SAIL engineer MBA graduate,Others,Job,India,training,job,others
