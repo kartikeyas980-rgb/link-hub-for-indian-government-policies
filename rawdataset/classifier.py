@@ -540,7 +540,8 @@ def cv_on_labeled_csv(labeled_entries):
     true_cats = [e[1] for e in labeled_entries]
     true_subs = [e[2] for e in labeled_entries]
 
-    texts = [build_text(r, include_secondary=False) for r in rows]
+    # primary_category holds the subcategory label, so keep it out of the input
+    texts = [build_text({**r, 'primary_category': ''}, include_secondary=False) for r in rows]
 
     kf = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
     vectorizer = TfidfVectorizer(max_features=3000, ngram_range=(1, 3), min_df=1)
